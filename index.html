@@ -223,6 +223,18 @@ details p{padding-bottom:16px;color:var(--text-sub);font-size:var(--fs-sm)}
 footer{margin-top:72px;padding:48px 0;background:var(--surface);border-top:var(--border-w) solid var(--line);color:var(--text-sub);font-size:var(--fs-sm)}
 footer .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
 footer b{display:block;color:var(--text);margin-bottom:8px}
+nav a,.btn{white-space:nowrap}
+@media (max-width:1000px){
+  :root{--gutter:20px}
+  .mini-search,.icon-btn{display:none}
+  header .wrap{gap:16px} nav{gap:14px;overflow-x:auto}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:36px 28px} .hero h1{font-size:30px}
+  .search{flex-wrap:wrap} .search input{min-width:180px}
+  .cols2,.form{grid-template-columns:1fr}
+  .row-wrap[style*=space-between]{gap:12px}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
 footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid var(--line);color:var(--text-mute);font-size:var(--fs-xs)}
 </style>
 </head>
