@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* parknshop */
+:root{
+  --primary:#3fa7f3;
+  --on-primary:#ffffff;
+  --text:#3d3d3d /* foreground */;
+  --text-sub:#575757 /* secondary-foreground */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f2f2f3 /* category-ground */;
+  --line:#eeeeee /* secondary-fill */;
+  --link:#4871d6 /* delivery-fill */;
+  --accent:#ffc400 /* announcement-foreground */;
+  --hero-bg:#133395 /* search-surface */;
+  --on-hero:#fefeff;
+  --r-sm:25px /* action */;
+  --r-md:20px /* search-wrapper */;
+  --r-lg:0px;
+  --r-hero:0px;
+  --primary-hover:#3792d5;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"PARKnSHOP";
+}

@@ -1,0 +1,12 @@
+/* Uniqlo, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --surface-inv:#1a1a1a;   /* canvas/gray-50/heading */
+  --text:#1a1a1a; --text-sub:#666666; --text-mute:#999999;   /* heading/secondary/muted */
+  --line:#e0e0e0; --line-strong:#1a1a1a;   /* border/border-strong */
+  --primary:#ed1d24; --primary-hover:#c8161c; --on-primary:#ffffff; --primary-soft:#eeeeee;   /* gray-100 */
+  --accent:#ed1d24; --danger:#d0021b; --success:#1a8917; --info:#0070c9;
+  --font:"TT Commons Pro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:2px; --r-lg:4px; --r-hero:4px;
+  --shadow:none; --shadow-sm:none; --section-gap:56px;   /* 섹션 48-64px */
+  --brand:"Uniqlo";
+}

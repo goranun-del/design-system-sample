@@ -1,0 +1,19 @@
+/* ichef : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;
+  --text:#1f1f1f;
+  --text-sub:#555555;
+  --text-mute:#888888;
+  --line:#e6e6e6;
+  --primary:#e8552d;
+  --primary-hover:#d14a26;
+  --primary-soft:#fdede7;
+  --on-primary:#ffffff;
+  --accent:#e8552d;
+  --font:"PingFang TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --success:#1fa463; --warning:#f5a623; --danger:#e0353b; --info:#2b82e0; --line-strong:#d4d4d4;
+  --brand:"iCHEF";
+}

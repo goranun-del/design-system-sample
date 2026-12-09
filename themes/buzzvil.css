@@ -1,0 +1,19 @@
+/* buzzvil Buzzvil, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#f44336; /* primary */
+  --primary-hover:#d63a2f; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1c2b36; /* ink-slate */
+  --text-sub:#3e5463; /* secondary */
+  --text-mute:#7a909e; /* muted-alt */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f2f5f7; /* surface */
+  --line:#dce3e8; /* mist */
+  --accent:#0e171f; /* navy */
+  --surface-inv:#0e171f; /* navy */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:32px;
+  --header-h:75px; /* fixed header 75px */
+  --brand:"Buzzvil";
+}

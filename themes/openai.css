@@ -1,0 +1,13 @@
+/* OpenAI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f8; --surface-inv:#0d0d0d;   /* canvas/gray-50/ink */
+  --text:#0d0d0d; --text-sub:#6e6e80; --text-mute:#9b9b9b;   /* ink/gray-600/gray-500 */
+  --line:#e5e5e5; --line-strong:#d1d1d1;   /* gray-200/300 */
+  --primary:#0d0d0d; --primary-hover:#2d2d2d; --on-primary:#ffffff; --primary-soft:#ececec;   /* button-primary/gray-800/gray-100 */
+  --accent:#10a37f; --info:#4d6bfe; --danger:#ef4146; --warning:#f5a623;
+  --font:"OpenAI Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:16px;
+  --hero-bg:#ffffff; --on-hero:#0d0d0d; --hero-align:center; --section-gap:96px;   /* 96-128px 마케팅 리듬 */
+  --brand:"OpenAI";
+}
+.chip{background:#f7f7f8;color:#0d0d0d}

@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* Studysapuri */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f0f8ff; --text:#24243f; --text-sub:#808d96; --text-mute:#adb8be; --line:#e9eeef;
+  --primary:#0b41a0; --primary-hover:#093788; --primary-press:#093788; --primary-soft:#e3eefa; --on-primary:#ffffff;
+  --link:#1c80e7; --accent:#0ca5e6; --danger:#f0307d;
+  --r-sm:8px; --r-md:8px; --r-lg:10px; --r-hero:10px;
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Studysapuri";
+}

@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* syosetu Shosetsuka ni Narou, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#18b7cd; /* accent */
+  --primary-hover:#15a1b4; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#333333; /* foreground */
+  --text-mute:#999999; /* muted */
+  --bg:#f1f3f5; /* background */
+  --surface:#ffffff; /* surface */
+  --line:#dee2e6; /* border */
+  --accent:#ff922b; /* registration */
+  --link:#1b8ef3; /* link */
+  --surface-inv:#1f4247; /* dark-surface */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:3px; --r-lg:3px; --r-hero:3px;
+  --header-h:56px;
+  --brand:"Shosetsuka ni Narou";
+}

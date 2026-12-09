@@ -1,0 +1,18 @@
+/* Eslite, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#212529;
+  --text-mute:#999999;
+  --line:#cccccc;
+  --primary:#917e57;
+  --accent:#917e57;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --input-h:40px;
+  --primary-hover:#7f6e4c;
+  --on-primary:#ffffff;
+  --brand:"Eslite";
+}

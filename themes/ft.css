@@ -1,0 +1,24 @@
+/* ft : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#fff1e5;
+  --surface:#fff7ef;
+  --surface-2:#fff1e5;
+  --text:#33302e;
+  --text-sub:#4d4845;
+  --text-mute:#807973;
+  --line:#e6d9ce;
+  --primary:#0d7680;
+  --primary-hover:#0a5e66;
+  --primary-press:#052f33;
+  --primary-soft:#f2dfce;
+  --on-primary:#ffffff;
+  --link:#0f5499;
+  --accent:#990f3d;
+  --hero-bg:#262a33;
+  --on-hero:#ffffff;
+  --font:"Metric","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:3px; --r-lg:4px; --r-hero:4px;
+  --container:1220px; --success:#00572c; --line-strong:#ccc1b7;
+  --brand:"Financial Times";
+}
+h1,h2,h3{font-family:"Financier Display",Georgia,serif}

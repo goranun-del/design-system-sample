@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* studio Studio, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#222222; /* primary */
+  --primary-hover:#1d1d1d; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* white */
+  --text:#222222; /* foreground */
+  --text-sub:#555555; /* secondary-ink */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f7f7f7; /* off-white */
+  --line:#e2e2e2; /* observed-border */
+  --line-strong:#eeeeee; /* grey-300 */
+  --accent:#222222; /* primary */
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:6px; --r-hero:8px;
+  --header-h:62px; /* 고정 헤더 62px */
+  --brand:"Studio";
+}

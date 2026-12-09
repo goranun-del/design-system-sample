@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@600;700&display=swap");
+/* doctolib */
+:root{
+  --primary:#045fae /* brand */;
+  --on-primary:#ffffff;
+  --text:#00264c /* foreground */;
+  --text-sub:#294056 /* text-secondary */;
+  --text-mute:#7599bd /* mute */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f1f7fe /* surface-subtle */;
+  --primary-soft:#d0e9fb /* brand-subtle */;
+  --line:#c9d9e8 /* border-subtle */;
+  --accent:#107aca /* brand-chrome */;
+  --danger:#e5004c;
+  --success:#00806a /* positive */;
+  --warning:#aa6709;
+  --info:#007ab3 /* informative */;
+  --font-head:"Montserrat","Roboto",sans-serif;
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:12px;
+  --r-hero:32px /* search */;
+  --primary-hover:#035399;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Doctolib";
+}

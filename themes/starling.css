@@ -1,0 +1,14 @@
+/* Starling Bank, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f5f0; --surface-inv:#321e37;   /* canvas/surface-warm/brand-dark */
+  --text:#321e37; --text-sub:#706273; --text-mute:#a3a9ba;   /* ink/muted-purple/footer-muted */
+  --line:#d6d2d7; --line-strong:#d6d2d7;   /* hairline */
+  --primary:#50ffeb; --primary-hover:#321e37; --on-primary:#321e37; --primary-soft:#f6efea;   /* surface-cream */
+  --accent:#6935d3; --link:#6935d3;   /* interactive */
+  --hero-bg:#50ffeb; --on-hero:#321e37; --hero-align:center;
+  --font:"Avantt","Inter Tight","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --btn-px:16px;
+  --brand:"Starling Bank";
+}
+.chip{background:rgba(50,30,55,.1);color:#321e37}

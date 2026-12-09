@@ -1,0 +1,21 @@
+/* nhn */
+:root{
+  --primary:#212126;
+  --primary-hover:#36363d /* foreground */;
+  --on-primary:#ffffff;
+  --text:#36363d /* foreground */;
+  --text-sub:#57575b /* muted */;
+  --text-mute:#aaaaae /* hint */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f8f8f8 /* surface */;
+  --line:#e5e7eb /* hairline */;
+  --accent:#212126;
+  --r-sm:50px /* pill */;
+  --r-md:0px;
+  --r-lg:0px;
+  --r-hero:0px;
+  --shadow:none /* flat corporate */;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"NHN";
+}

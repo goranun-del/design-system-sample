@@ -1,0 +1,22 @@
+/* CGV, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f4f4f4;
+  --text:#121212;
+  --text-sub:#454545;
+  --text-mute:#707070;
+  --line:#d9d9d9;
+  --primary:#121212;
+  --accent:#fc5555;
+  --danger:#fc5555;
+  --font:"Pretendard";
+  --r-sm:20px;
+  --r-md:16px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --primary-hover:#0f0f0f;
+  --on-primary:#ffffff;
+  --brand:"CGV";
+}
+.chip{border-radius:25px}

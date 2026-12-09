@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* Hua Nan Bank */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --text:#141a26; --line:#dee2e6;
+  --primary:#b3000e; --primary-hover:#df0011; --primary-soft:#ffeff0; --on-primary:#ffffff; --link:#b3000e; --accent:#b3000e;
+  --r-sm:0px; --r-md:0px; --r-lg:16px; --r-hero:0px;
+  --font:Roboto,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Hua Nan Bank";
+}

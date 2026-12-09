@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap");
+/* JANDI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#333333;
+  --text-mute:#a2a2a2;
+  --primary:#00c473;
+  --on-primary:#041911;
+  --accent:#00c473;
+  --font:"Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px;
+  --r-md:10px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --fs-hero:56px;
+  --fw-head:700;
+  --primary-hover:#00ac65;
+  --brand:"JANDI";
+}

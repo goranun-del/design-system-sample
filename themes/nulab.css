@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* nulab Nulab, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#7a6abf; /* brand */
+  --primary-hover:#6e5fac; /* brand-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#17171c; /* foreground */
+  --text-sub:#5d5e6f; /* text-secondary */
+  --text-mute:#9e9eae; /* text-inactive */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f7; /* surface */
+  --line:#d5d5de; /* border */
+  --primary-soft:#cbc2e8; /* outline */
+  --accent:#319b77; /* backlog */
+  --link:#7a6abf; /* brand */
+  --danger:#e50000; /* error */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:16px; --r-hero:16px;
+  --brand:"Nulab";
+}

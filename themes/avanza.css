@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* Avanza */
+:root{
+  --bg:#f9fbfb; --surface:#ffffff; --surface-2:#f9fbfb; --text:#0d1112; --text-sub:#5a6569;
+  --line:#e8edee; --primary:#0d1112; --primary-hover:#243133; --primary-press:#243133; --primary-soft:#d9f6eb; --on-primary:#f9fbfb;
+  --link:#08729b; --accent:#068e6a; --success:#068e6a; --danger:#d0184d; --info:#2970c2;
+  --r-sm:500px; --r-md:12px; --r-lg:16px; --r-hero:24px;
+  --font:Roboto,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Avanza";
+}

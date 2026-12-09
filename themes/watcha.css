@@ -1,0 +1,30 @@
+/* watcha */
+:root{
+  --primary:#f82f62;
+  --primary-hover:#ff3d6e;
+  --primary-press:#f6285c /* primary-pressed */;
+  --on-primary:#ffffff;
+  --bg:#000000 /* canvas */;
+  --surface:#191a1c /* surface-raised-1 */;
+  --surface-2:#28292a /* surface-raised-2 */;
+  --text:#ffffff /* foreground */;
+  --text-sub:#babac1 /* foreground-secondary */;
+  --text-mute:#84868d /* foreground-tertiary */;
+  --line:#38393d /* divider-alt */;
+  --primary-soft:#40032e /* purple-10 */;
+  --surface-inv:#28292a /* surface-raised-2 */;
+  --accent:#3da7ff /* blue-10 */;
+  --success:#0aca9e /* green-10 */;
+  --danger:#e73e3e /* red-10 */;
+  --warning:#fbc02d /* yellow-10 */;
+  --r-sm:4px /* button */;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --header-h:72px /* fixed header */;
+  --container:1440px /* 40px page margin */;
+  --gutter:40px /* page-inline */;
+  --cols:6 /* six poster rows */;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Watcha";
+}

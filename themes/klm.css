@@ -1,0 +1,21 @@
+/* klm */
+:root{
+  --primary:#0070c2;
+  --primary-hover:#005496;
+  --primary-press:#003d6d /* primary-pressed */;
+  --on-primary:#ffffff;
+  --text:#002746 /* foreground */;
+  --text-sub:#536069 /* text-muted */;
+  --text-mute:#889096 /* text-disabled */;
+  --bg:#f6f7f8 /* background */;
+  --surface:#ffffff /* canvas */;
+  --surface-inv:#001527 /* navy-900 */;
+  --primary-soft:#eaf4fb /* primary-50 */;
+  --line-strong:#aab0b5 /* border-strong */;
+  --accent:#009fda /* signature */;
+  --danger:#ad0029 /* critical */;
+  --font-head:"Universal Sans Display","Universal Sans Text",sans-serif;
+  --r-sm:4px;
+  --font:"Universal Sans Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"KLM";
+}

@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;700&display=swap");
+/* Satispay */
+:root{
+  --bg:#fffbef; --surface:#ffffff; --surface-2:#f6f6f6; --surface-inv:#290402; /* off-white, canvas, surface-elevated, foreground */
+  --text:#290402; --text-sub:#3e3e3e; --text-mute:#707272; --line:#dcdcdc; --line-strong:#979797; /* foreground, text-body, text-muted, stroke, placeholder */
+  --primary:#290402; --primary-hover:#1c0301; --primary-soft:#ededed; --on-primary:#fffbef; /* secondary */
+  --link:#ff3d00; --accent:#ff3d00; --danger:#ff1414; --success:#56ab2b; --info:#a493f6; /* brand, mint, lilac */
+  --hero-bg:#ff3d00; --on-hero:#ffffff;
+  --font:"Bricolage Grotesque","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fw-med:500;
+  --r-sm:12px; --r-md:12px; --r-lg:16px; --r-hero:24px;
+  --shadow:0 2px 8px rgba(41,4,2,.08); --shadow-sm:none; --btn-h:48px; --btn-px:16px;
+  --brand:"Satispay";
+}
+.chip{background:rgba(255,255,255,.2);color:#fff}

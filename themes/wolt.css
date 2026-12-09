@@ -1,0 +1,24 @@
+/* Wolt, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f5f1ed;  /* surface */
+  --text:#272b42;  /* foreground */
+  --line:#ded9d4;  /* border-subdued */
+  --line-strong:#c3beb9;  /* border */
+  --primary:#66cbf0;  /* brand */
+  --primary-hover:#56bee3;  /* brand-hovered */
+  --primary-press:#4ab1d5;  /* brand-pressed */
+  --primary-soft:#dcf7ff;  /* brand-surface */
+  --on-primary:#08303e;  /* brand-deep */
+  --accent:#145367;  /* brand-text */
+  --success:#77d377;  /* positive */
+  --warning:#ffad52;  /* warning */
+  --danger:#c83527;  /* negative */
+  --info:#009de0;  /* input-hover */
+  --surface-inv:#151727;  /* fill */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:20px; --r-hero:20px;
+  --header-h:70px;  /* main-header-height */
+  --brand:"Wolt";
+}

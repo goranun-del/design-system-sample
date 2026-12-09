@@ -1,0 +1,27 @@
+/* readmoo */
+:root{
+  --primary:#40c8f7;
+  --primary-hover:#0092c2;
+  --on-primary:#ffffff;
+  --text:#212529 /* ink */;
+  --text-sub:#4a4a4a /* body */;
+  --text-mute:#808080 /* muted-grey */;
+  --bg:#fafafa /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f2f2f2 /* surface-grey */;
+  --surface-inv:#013253 /* navy */;
+  --primary-soft:#c2f0ff /* primary-tint */;
+  --line:#dddfe1 /* hairline */;
+  --accent:#e98192 /* secondary */;
+  --danger:#dc3545 /* sale */;
+  --success:#28a745;
+  --warning:#f8b62d /* highlight */;
+  --hero-bg:#013253 /* navy */;
+  --on-hero:#ffffff;
+  --r-sm:25px /* pill CTA */;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --font:"PingFangTC-Regular","Microsoft JhengHei","Helvetica Neue","Heiti TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Readmoo";
+}

@@ -1,0 +1,24 @@
+/* trenbe */
+:root{
+  --primary:#7620F6;
+  --on-primary:#FFFFFF;
+  --text:#2F2E2B /* text01 */;
+  --text-sub:#4F4E4B /* text02 */;
+  --text-mute:#6F6E6B /* text03 */;
+  --bg:#FFFFFF /* canvas */;
+  --surface:#FFFFFF;
+  --surface-2:#F7F6F5 /* surface */;
+  --line:#CFCECB /* border */;
+  --accent:#EC5151 /* secondary */;
+  --success:#1EB789;
+  --warning:#FFAB1E /* caution */;
+  --r-sm:2px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --container:1200px /* pc breakpoint */;
+  --cols:4 /* 3-4 columns desktop */;
+  --primary-hover:#671cd8;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Trenbe";
+}

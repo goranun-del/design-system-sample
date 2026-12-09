@@ -1,0 +1,12 @@
+/* PUBLY, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --surface-inv:#111213;   /* canvas/slate-100/slate-950 */
+  --text:#0f172a; --text-sub:#575b5c; --text-mute:#77797b;   /* ink/slate-600/slate-500 */
+  --line:#e2e8f0; --line-strong:#ced0d1;   /* slate-200/300 */
+  --primary:#7a3bff; --primary-hover:#6429e6; --on-primary:#ffffff; --primary-soft:#f1ebff;
+  --accent:#7a3bff; --danger:#ef4444; --success:#16a34a;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --container:1080px; --card-pad:24px;   /* 최대폭 ~1080 */
+  --brand:"PUBLY";
+}

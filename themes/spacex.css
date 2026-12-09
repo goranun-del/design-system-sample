@@ -1,0 +1,19 @@
+/* SpaceX, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#000000;  /* canvas */
+  --surface:#0b0b0b;
+  --surface-2:#141414;
+  --text:#f0f0fa;  /* foreground */
+  --text-sub:rgba(240,240,250,.75);  /* foreground at opacity */
+  --text-mute:rgba(240,240,250,.55);  /* foreground at opacity */
+  --line:rgba(240,240,250,.2);  /* foreground at opacity */
+  --primary:#f0f0fa;  /* primary */
+  --primary-hover:#ffffff;  /* tab-selected */
+  --primary-soft:#141414;
+  --on-primary:#000000;  /* canvas */
+  --accent:#f0f0fa;  /* foreground */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none;--shadow-sm:none;
+  --brand:"SpaceX";
+}

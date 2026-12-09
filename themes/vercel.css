@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap");
+/* Vercel */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#171717; /* canvas, surface, foreground */
+  --text:#171717; --text-sub:#4d4d4d; --text-mute:#666666; --line:#ebebeb; --line-strong:#ebebeb; /* foreground, body, muted, border */
+  --primary:#171717; --primary-hover:#000000; --primary-soft:#fafafa; --on-primary:#ffffff;
+  --link:#171717; --accent:#171717;
+  --font:"Geist","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:64px; --fw-head:400; --ls-head:-0.06em;
+  --r-sm:6px; --r-md:6px; --r-lg:6px; --r-hero:6px; /* control */
+  --shadow:0 0 0 1px #ebebeb; --shadow-sm:none; --btn-h:36px; --btn-px:10px;
+  --brand:"Vercel";
+}

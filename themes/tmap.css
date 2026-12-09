@@ -1,0 +1,9 @@
+/* TMAP Mobility */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1f8ff; --text:#000000; --text-sub:#585858; --text-mute:#777777; --line:#e5e5e5;
+  --primary:#0064ff; --primary-hover:#0052d1; --primary-soft:#f1f8ff; --on-primary:#ffffff; --link:#0064ff; --accent:#0064ff;
+  --r-sm:4px; --r-md:9.6px; --r-lg:19.2px; --r-hero:19.2px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"TMAP Mobility";
+}
+.chip{border-radius:43px}

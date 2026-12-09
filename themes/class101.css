@@ -1,0 +1,19 @@
+/* Class101, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#0c0c0c;
+  --text-sub:#373737;
+  --primary:#ff5d00;
+  --accent:#ff5d00;
+  --font:"Pretendard Variable";
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --fs-hero:40px;
+  --fw-head:800;
+  --primary-hover:#e05100;
+  --on-primary:#ffffff;
+  --brand:"Class101";
+}

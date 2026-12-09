@@ -1,0 +1,20 @@
+/* Oura, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f7f1e8;  /* cream */
+  --text:#000000;  /* foreground */
+  --text-sub:#4a4741;  /* sandstone-ink */
+  --text-mute:#a8a5a0;  /* gray-350 */
+  --line:#ececec;  /* border */
+  --primary:#2a72de;  /* primary */
+  --primary-hover:#2056a6;  /* primary-hover */
+  --primary-soft:#eee6dc;  /* cream-100 */
+  --on-primary:#ffffff;
+  --accent:#27455c;  /* slate */
+  --danger:#d22c15;  /* red */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:10px; --r-lg:16px; --r-hero:16px;
+  --hero-bg:#27455c;--on-hero:#ffffff;  /* slate band */
+  --brand:"Oura";
+}

@@ -1,0 +1,12 @@
+/* momo, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f2f2f2; --surface:#fafafa; --surface-2:#fafafa;   /* canvas/surface */
+  --text:#404040; --text-sub:#727272; --text-mute:#727272;   /* foreground/muted */
+  --line:#ededed; --line-strong:#b3b3b3;   /* hairline/border-medium */
+  --primary:#d62872; --primary-hover:#d9006c; --on-primary:#ffffff;
+  --accent:#e5047e; --link:#027bff; --danger:#dd2222; --warning:#ffaa3b;   /* brand/accent-link/accent-rank */
+  --font:"Microsoft JhengHei UI","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --header-h:44px; --cols:5; --gap:12px;   /* 44px 헤더, 4-6열 카드 */
+  --brand:"momo";
+}

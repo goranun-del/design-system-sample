@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* shopline : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f2f7fc;
+  --text:#00142d;
+  --line:#d6d6d6;
+  --primary:#356dff;
+  --primary-hover:#2e5fe0;
+  --primary-soft:#edf4fd;
+  --on-primary:#ffffff;
+  --accent:#356dff;
+  --hero-bg:#00142d;
+  --on-hero:#ffffff;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:6px; --r-lg:9px; --r-hero:9px;
+  --hero-align:center;
+  --brand:"SHOPLINE";
+}
+.btn{border-radius:30px}
+.hero{text-align:center}
+.hero .search{margin:0 auto}

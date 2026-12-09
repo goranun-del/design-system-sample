@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@400;500;700&display=swap");
+/* Pega UX Design System, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#050505;
+  --primary:#03102e;
+  --primary-soft:#e8f3fb;
+  --accent:#0b6dd3;
+  --font:"Roboto Flex","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:32px;
+  --r-md:2px;
+  --r-lg:0;
+  --r-hero:0;
+  --hero-bg:#1a3a5c;
+  --on-hero:#ffffff;
+  --primary-hover:#020e28;
+  --on-primary:#ffffff;
+  --brand:"Pega UX Design System";
+}
+header{background:#1a3a5c}
+.logo,nav a{color:#fff}
+nav a.on,nav a:hover{color:#fff;border-color:#fff}

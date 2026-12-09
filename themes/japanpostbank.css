@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+/* japanpostbank : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#333333;
+  --text-sub:#505050;
+  --primary:#009900;
+  --primary-hover:#008600;
+  --primary-press:#1d6414;
+  --primary-soft:#e5f7cd;
+  --on-primary:#ffffff;
+  --accent:#f66300;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:3px; --r-lg:5px; --r-hero:0px;
+  --danger:#ff3333;
+  --brand:"Japan Post Bank";
+}

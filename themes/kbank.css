@@ -1,0 +1,14 @@
+/* K bank, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#000000;  /* foreground */
+  --primary:#0114a7;  /* primary */
+  --primary-hover:#011296;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#4262ff;  /* secondary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:10px; --r-md:8px; --r-lg:10px; --r-hero:10px;
+  
+  --brand:"K bank";
+}

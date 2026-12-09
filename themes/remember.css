@@ -1,0 +1,15 @@
+/* Remember */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f2f2; --surface-inv:#000000; /* surface, input-surface, action-black */
+  --text:#222222; --text-sub:#222222; --text-mute:#808080; --line:#d4d4d4; --line-strong:#d4d4d4; /* foreground, muted, hairline */
+  --primary:#000000; --primary-hover:#1a1a1a; --primary-soft:#f2f2f2; --on-primary:#ffffff;
+  --link:#fc5d11; --accent:#fc5d11; /* corporate-orange */
+  --hero-bg:#000000; --on-hero:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-xl:20px; --fw-head:600;
+  --r-sm:6px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --shadow:0 4px 12px rgba(0,0,0,.1); --shadow-sm:none; --input-h:52px; --gap:16px;
+  --dur:.1s;
+  --brand:"Remember";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

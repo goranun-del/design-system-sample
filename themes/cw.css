@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap");
+/* CommonWealth Magazine */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#171717; --text-sub:#48545d; --line:#eeeeee;
+  --primary:#d60c18; --primary-hover:#9d0505; --primary-soft:#feebec; --on-primary:#ffffff;
+  --link:#003a9f; --accent:#d60c18; --info:#003a9f; --surface-inv:#000000;
+  --font-head:"Noto Serif TC",serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px; --shadow:none;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"CommonWealth Magazine";
+}

@@ -1,0 +1,14 @@
+/* NS */
+:root{
+  --bg:#f7f7f9; --surface:#ffffff; --surface-2:#f7f7f9; --surface-inv:#003082; /* background-base, canvas, brand-blue */
+  --text:#252528; --text-sub:#404144; --text-mute:#75767c; --line:#e4e5e8; --line-strong:#93949a; /* text-strong, text-subdued, text-subtle, border */
+  --primary:#0063d3; --primary-hover:#004ba0; --primary-press:#004ba0; --on-primary:#ffffff; /* action-blue, action-blue-shade */
+  --link:#0063d3; --accent:#ffc917; --success:#008672; --warning:#d44504; --danger:#e2103d; --info:#0063d3; /* brand-yellow */
+  --hero-bg:#003082; --on-hero:#ffffff;
+  --font:"NS Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:18px; --fw-head:700;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none; --shadow-sm:none; --btn-h:45px; --btn-px:18px;
+  --brand:"NS";
+}
+.chip{background:#ffc917;color:#003082}

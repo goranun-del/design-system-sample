@@ -1,0 +1,23 @@
+/* SmartNews, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f9f9f9;  /* surface */
+  --text:#1c1c1c;  /* gray-900 */
+  --text-sub:#4c4c4c;  /* gray-700 */
+  --text-mute:#606060;  /* gray-600 */
+  --line:#e0e0e0;  /* gray-300 */
+  --primary:#0099eb;  /* primary */
+  --primary-hover:#008ad4;  /* derived from primary */
+  --primary-soft:#f3f7fb;  /* blue-100 */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#fd4749;  /* red */
+  --success:#00cc8b;  /* green */
+  --warning:#fb9200;  /* orange */
+  --danger:#fd4749;  /* red */
+  --info:#329fe7;  /* blue */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  
+  --brand:"SmartNews";
+}

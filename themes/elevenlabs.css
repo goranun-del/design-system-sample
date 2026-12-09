@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* elevenlabs ElevenLabs, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#000000; /* primary */
+  --primary-hover:#000000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* foreground */
+  --text-mute:#777169; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f3f1; /* surface */
+  --line:#e5e5e5; /* hairline */
+  --accent:#000000; /* primary */
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --brand:"ElevenLabs";
+}

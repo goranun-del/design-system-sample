@@ -1,0 +1,13 @@
+/* Genie Music */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f6f6; --surface-inv:#27282d; /* white, surface, heading */
+  --text:#27282d; --text-sub:#444444; --text-mute:#8b8b8b; --line:#cccccc; --line-strong:#a6afb6; /* heading, body, muted, border, outline */
+  --primary:#0096ff; --primary-hover:#0080db; --primary-soft:#f7f8f9; --on-primary:#ffffff;
+  --link:#0096ff; --accent:#d62952; --danger:#d62952; /* rank-toggle */
+  --font:"Malgun Gothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-xs:11px; --fs-sm:12px; --fs-md:14px; --fs-lg:18px; --fw-head:700; --ls-head:0;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none; --shadow-sm:none; --btn-h:38px; --input-h:38px; --btn-px:14px; --gap:14px; --card-pad:16px;
+  --dur:.25s;
+  --brand:"Genie Music";
+}

@@ -1,0 +1,26 @@
+/* fastcampus */
+:root{
+  --primary:#fc1c49;
+  --primary-hover:#c9032a /* primary-darken */;
+  --on-primary:#ffffff;
+  --text:#252729 /* heading */;
+  --text-sub:#747678 /* muted */;
+  --text-mute:#a0a2a3 /* disabled-text */;
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f5f6;
+  --line:#e7e7e8 /* divider */;
+  --line-strong:#cfd0d1 /* border-light */;
+  --primary-soft:#ffdad8 /* primary-low */;
+  --accent:#3b83ff /* blue */;
+  --danger:#c5213b /* error */;
+  --success:#43a047 /* green */;
+  --warning:#f8930f /* orange */;
+  --info:#3b83ff;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:19px;
+  --r-hero:19px;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Fastcampus";
+}

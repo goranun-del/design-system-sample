@@ -1,0 +1,19 @@
+/* heydealer */
+:root{
+  --primary:#396eff;
+  --on-primary:#ffffff;
+  --text:#0c0d11 /* ink */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-inv:#101115 /* dark */;
+  --accent:#396eff;
+  --r-sm:4px /* base */;
+  --r-md:8px /* card */;
+  --r-lg:8px;
+  --r-hero:16px /* switch */;
+  --btn-px:24px;
+  --card-pad:16px;
+  --primary-hover:#3260e0;
+  --font:"spoqaHanSansNeo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Heydealer";
+}

@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap");
+/* Panasonic, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f2f2f2; --surface:#ffffff;   /* canvas */
+  --text:#1a1a1a; --text-sub:#666666; --text-mute:#666666;   /* foreground/muted */
+  --line:#cccccc; --line-strong:#4d4d4d;   /* navigation */
+  --primary:#0041c0; --primary-hover:#003399; --on-primary:#ffffff;   /* link */
+  --link:#0041c0; --accent:#0041c0;
+  --font:"Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:2px; --r-lg:0px; --r-hero:0px;   /* square/cookie-control */
+  --shadow:none; --shadow-sm:none;
+  --brand:"Panasonic";
+}

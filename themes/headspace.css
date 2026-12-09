@@ -1,0 +1,12 @@
+/* Headspace */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f9f4f2; --text:#2d2c2b; --text-sub:#44423f; --text-mute:#4b4c4d;
+  --line:#e2ded9; --line-strong:#d2d5de; --primary:#0061ef; --primary-hover:#0040ea; --primary-press:#0000db; --primary-soft:#e5e7ec; --on-primary:#ffffff;
+  --link:#0061ef; --accent:#ffce00;
+  --hero-bg:#f9f4f2; --on-hero:#2d2c2b; --hero-align:center;
+  --r-sm:8px; --r-md:16px; --r-lg:16px; --r-hero:24px; --shadow:none;
+  --font:"Headspace Apercu","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Headspace";
+}
+.btn{border-radius:32px}
+.chip{background:#ffffff}

@@ -1,0 +1,13 @@
+/* Appier, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f6fa; --surface-inv:#101130;   /* canvas/surface-soft/ink */
+  --text:#101130; --text-sub:#4a4e69; --text-mute:#8a8fa3;   /* ink/body/muted */
+  --line:#e6e8f0; --line-strong:#d1d5e3;   /* hairline/border */
+  --primary:#1d2eff; --primary-hover:#1626d9; --on-primary:#ffffff; --primary-soft:#ebedff;
+  --accent:#00d4ff;
+  --success:#16a34a; --warning:#f59e0b; --danger:#dc2626;
+  --font:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --container:1200px;   /* 1200-1280 중앙 마케팅 */
+  --brand:"Appier";
+}

@@ -1,0 +1,10 @@
+/* ABEMA */
+:root{
+  --bg:#000000; --surface:#171717; --surface-2:#212121; --surface-inv:#212121;
+  --text:#e6e6e6; --text-sub:#999999; --text-mute:#767676; --line:#333333; --line-strong:#373737;
+  --primary:#ddaa00; --primary-hover:#dfb015; --primary-press:#dfb015; --primary-soft:#373737; --on-primary:#212121;
+  --link:#c5c5c5; --accent:#f0163a; --success:#16deb5; --danger:#f0163a; --info:#a873ff;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:12px; --btn-h:44px; --shadow:none;
+  --font:"Hiragino Sans","BIZ UDPGothic",Helvetica,Arial,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"ABEMA";
+}

@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;700;900&display=swap");
+/* hangseng : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;
+  --text:#333333;
+  --text-sub:#666666;
+  --line:#e5e5e5;
+  --primary:#008945;
+  --primary-hover:#00783c;
+  --primary-press:#0d6c29;
+  --primary-soft:#f4faf5;
+  --on-primary:#ffffff;
+  --link:#298236;
+  --accent:#34a344;
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:5px; --r-lg:5px; --r-hero:5px;
+  --line-strong:#d9d9d9;
+  --brand:"Hang Seng Bank";
+}

@@ -1,0 +1,14 @@
+/* Wadiz */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafbfd; --surface-inv:#191f28; /* canvas, surface-alt, heading */
+  --text:#191f28; --text-sub:#4e5968; --text-mute:#6b7684; --line:#e3e7ee; --line-strong:#ced4de; /* heading, muted, subtle, divider, border */
+  --primary:#00c4c4; --primary-hover:#07abae; --primary-press:#069497; --primary-soft:#e6fafa; --on-primary:#ffffff; /* tint */
+  --link:#00c4c4; --accent:#fcc500; --success:#00af84; --warning:#fcc500; --danger:#ff5959; --info:#4672f9; /* promo, alert */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:15px; --fs-lg:17px; --fs-hero:48px; --fs-xl:32px; --fw-head:700;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:16px;
+  --shadow:0 16px 16px -1px #0a16461a,0 0 5px #0a16460f; --shadow-sm:0 1px #0000000f;
+  --container:1200px; --cols:4; --gap:24px; --card-pad:16px; --section-gap:64px;
+  --dur:.25s; --ease:ease-in-out;
+  --brand:"Wadiz";
+}

@@ -1,0 +1,23 @@
+/* coconala */
+:root{
+  --primary:#00a38d /* brand */;
+  --primary-hover:#00866e /* brand-hover */;
+  --primary-press:#006650 /* brand-press */;
+  --on-primary:#ffffff;
+  --text:#202a2e /* foreground */;
+  --text-sub:#4d656d /* text-secondary */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f3f4f5 /* surface */;
+  --line:#ced4d6 /* border */;
+  --link:#0977e5;
+  --accent:#ff9900 /* orange-500 */;
+  --danger:#ff3b30;
+  --info:#0098ff;
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:6px;
+  --r-hero:6px;
+  --font:"Hiragino Kaku Gothic ProN","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"coconala";
+}

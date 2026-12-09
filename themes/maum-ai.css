@@ -1,0 +1,15 @@
+/* maum.ai */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f3f7; --surface-inv:#343434; /* white, hover-surface, dark */
+  --text:#111111; --text-sub:#5b636d; --text-mute:#949ca5; --line:#dee4eb; --line-strong:#d2dcea; /* ink, secondary, muted, hairline, underline */
+  --primary:#4262ff; --primary-hover:#3752e0; --primary-press:#2d45c2; --primary-soft:#e2edfc; --on-primary:#ffffff; /* primary, selected-tint */
+  --link:#4262ff; --accent:#292d33; /* nav-selected */
+  --hero-bg:#343434; --on-hero:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif; --font-head:"Jamsil","Pretendard","Noto Sans KR",sans-serif;
+  --fs-hero:72px; --fs-xl:48px; --fw-head:700; --ls-head:-0.02em;
+  --r-sm:12px; --r-md:8px; --r-lg:10px; --r-hero:12px; /* action, menu, card */
+  --shadow:0 1px 0 0 #dee4eb; --shadow-sm:none; --btn-h:56px; --btn-px:32px; --card-pad:20px;
+  --dur:.15s; --ease:cubic-bezier(.4,0,.2,1);
+  --brand:"maum.ai";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

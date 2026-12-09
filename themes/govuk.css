@@ -1,0 +1,34 @@
+/* GOV.UK, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f4f8fb;
+  --text:#0b0c0c;
+  --text-sub:#484949;
+  --line:#cecece;
+  --line-strong:#0b0c0c;
+  --primary:#1d70b8;
+  --primary-hover:#0f385c;
+  --primary-soft:#d2e2f1;
+  --link:#1a65a6;
+  --accent:#0f7a52;
+  --success:#0f7a52;
+  --danger:#ca3535;
+  --font:"GDS Transport","Arial","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --shadow:none;
+  --container:960px;
+  --hero-bg:#1d70b8;
+  --on-hero:#ffffff;
+  --ls-head:0;
+  --on-primary:#ffffff;
+  --brand:"GOV.UK";
+}
+header{background:#0b0c0c;border-bottom:10px solid #1d70b8}
+.logo,nav a{color:#fff}
+nav a.on,nav a:hover{color:#fff;border-color:#fff}
+.btn-p{background:#0f7a52;box-shadow:0 2px 0 #083d29}
+.chip{background:#d2e2f1;color:#0f385c}

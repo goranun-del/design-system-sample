@@ -1,0 +1,9 @@
+/* FunNow */
+:root{
+  --bg:#f4f4f5; --surface:#ffffff; --text:#252729; --text-mute:#a7a7a9;
+  --primary:#ff5537; --primary-hover:#e64a2e; --primary-soft:#ffeeeb; --on-primary:#ffffff;
+  --link:#ff5537; --accent:#4dcbcb; --info:#5a69eb; --warning:#ffb107;
+  --r-sm:4px; --r-md:5px; --r-lg:5px; --r-hero:5px;
+  --font:"Helvetica Neue","PingFang TC","Microsoft JhengHei","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"FunNow";
+}

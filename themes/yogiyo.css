@@ -1,0 +1,12 @@
+/* Yogiyo, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa;   /* canvas/surface */
+  --text:#333333; --text-sub:#555555; --text-mute:#818181;   /* heading/input-foreground/footer-foreground */
+  --line:#d9d9d9; --line-strong:#d9d9d9;   /* border */
+  --primary:#fa0050; --primary-hover:#d9003f; --on-primary:#ffffff;
+  --accent:#ff8a00; --danger:#ea7266;   /* search-action/login-border */
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;   /* address-control/none */
+  --cols:4; --container:1000px;   /* 4열 카테고리, 1000px 폭 */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Yogiyo";
+}

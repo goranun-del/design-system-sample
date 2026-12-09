@@ -1,0 +1,16 @@
+/* Ferrari, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#181818;
+  --primary:#da291c;
+  --accent:#da291c;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --shadow:none;
+  --primary-hover:#bf2418;
+  --on-primary:#ffffff;
+  --brand:"Ferrari";
+}

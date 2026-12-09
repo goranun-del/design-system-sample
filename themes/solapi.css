@@ -1,0 +1,12 @@
+/* SOLAPI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8fafc; --surface-inv:#111827;   /* canvas/surface/slate-ink */
+  --text:#222222; --text-sub:#64748b; --text-mute:#828282;   /* ink/slate-muted/muted */
+  --line:#e5e8eb; --line-strong:#e2e8f0;   /* hairline/border-slate */
+  --primary:#4541ff; --primary-hover:#3733e0; --on-primary:#ffffff;
+  --accent:#a788ff; --link:#2563eb; --success:#28c840;   /* primary-light */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:100px; --r-md:8px; --r-lg:12px; --r-hero:20px;   /* pill/md/base/card */
+  --btn-px:32px;   /* 14px 32px CTA */
+  --brand:"SOLAPI";
+}

@@ -1,0 +1,11 @@
+/* Pet Friends, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fff1f5; --surface-inv:#2d3035;   /* surface-pink/ink */
+  --text:#2d3035; --text-sub:#9ca1aa; --text-mute:#9ca1aa;   /* ink/muted */
+  --line:#e9ebec; --line-strong:#e9ebec;   /* hairline */
+  --primary:#ff4081; --primary-hover:#ea306f; --on-primary:#ffffff; --primary-soft:#fff1f5;   /* magenta */
+  --accent:#f33f46; --danger:#f33f46;   /* discount */
+  --font:"Lific","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:48px; --r-md:8px; --r-lg:16px; --r-hero:16px;   /* cta/tile/tab */
+  --brand:"Pet Friends";
+}

@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+/* nec : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#282d3c;
+  --text-sub:#3c4155;
+  --text-mute:#a7b1c7;
+  --line:#cadbff;
+  --primary:#2c69ff;
+  --primary-hover:#0f1ed2;
+  --primary-soft:#eaf0ff;
+  --on-primary:#ffffff;
+  --accent:#2c69ff;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --container:1280px; --header-h:87px;
+  --brand:"NEC";
+}

@@ -1,0 +1,22 @@
+/* megastudy */
+:root{
+  --primary:#057eff /* action-blue */;
+  --on-primary:#ffffff;
+  --text:#333333 /* label-ink */;
+  --text-sub:#666666 /* muted-ink */;
+  --text-mute:#606060 /* foreground */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f4f4f4 /* rail-surface */;
+  --surface-inv:#101010 /* navigation-ink */;
+  --line:#dadada /* control-border */;
+  --line-strong:#c9c9c9 /* rail-border */;
+  --accent:#00bd8a /* selectGrade go2 */;
+  --r-sm:8px /* category */;
+  --r-md:8px;
+  --r-lg:10px /* rail */;
+  --r-hero:10px;
+  --primary-hover:#046ee0;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Megastudy";
+}

@@ -1,0 +1,9 @@
+/* PayPal */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1efea; --text:#000000;
+  --primary:#000000; --primary-hover:#333333; --primary-press:#4d4d4d; --primary-soft:#edf0f2; --on-primary:#ffffff;
+  --link:#0066f5; --accent:#002991; --info:#60cdff; --hero-align:center; --r-sm:1000px;
+  --font:"PayPal Pro","PayPal Pro Text VF","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"PayPal";
+}
+.btn{border-radius:1000px}

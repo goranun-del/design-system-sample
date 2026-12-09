@@ -1,0 +1,8 @@
+/* LaundryGo */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#212121; --text-sub:#60646a; --text-mute:#b5bcc0; --line:#dfdfdf;
+  --primary:#0ac290; --primary-hover:#13ab82; --primary-soft:#dbf5ee; --on-primary:#ffffff; --link:#13ab82; --accent:#0ac290;
+  --r-sm:10px; --r-md:10px; --r-lg:14px; --r-hero:33px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"LaundryGo";
+}

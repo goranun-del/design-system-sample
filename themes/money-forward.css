@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* money-forward */
+:root{
+  --primary:#3b7de9;
+  --primary-hover:#0054ac;
+  --on-primary:#ffffff;
+  --text:#333333 /* foreground */;
+  --text-mute:#999999 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#ecf2fd /* surface */;
+  --line:#d4d8dd /* hairline */;
+  --accent:#3b7de9 /* brand */;
+  --danger:#d0021b /* error */;
+  --success:#65ab51;
+  --warning:#8a6d3b /* warning-text */;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Money Forward";
+}

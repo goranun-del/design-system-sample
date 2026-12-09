@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* expo Expo, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#000000; /* primary */
+  --primary-hover:#000000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1c2024; /* foreground */
+  --text-sub:#60646c; /* muted */
+  --text-mute:#80838d; /* subtle */
+  --bg:#f0f0f3; /* canvas */
+  --surface:#ffffff; /* surface */
+  --line:#e0e1e6; /* hairline */
+  --line-strong:#d9d9e0; /* control-border */
+  --accent:#0d74ce; /* link */
+  --link:#0d74ce; /* link */
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --brand:"Expo";
+}

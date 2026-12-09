@@ -1,0 +1,16 @@
+/* ECPay, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#333333;  /* foreground */
+  --line:#e1e3e6;  /* service-border */
+  --line-strong:#dce2ec;  /* solution-border */
+  --primary:#00783c;  /* primary */
+  --primary-hover:#408a00;  /* nav-hover */
+  --on-primary:#ffffff;
+  --accent:#588c3f;  /* service-fill */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  
+  --brand:"ECPay";
+}

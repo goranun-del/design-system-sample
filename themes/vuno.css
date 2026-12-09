@@ -1,0 +1,20 @@
+/* VUNO, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* white */
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;  /* surface */
+  --text:#222222;  /* charcoal */
+  --text-sub:#555555;  /* secondary */
+  --text-mute:#707070;  /* caption */
+  --line:#dddddd;  /* hairline */
+  --primary:#40e2de;  /* primary */
+  --primary-hover:#3acbc8;  /* derived from primary */
+  --on-primary:#102135;  /* on-primary */
+  --accent:#102135;  /* navy */
+  --surface-inv:#102135;  /* navy */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --hero-bg:#102135;--on-hero:#ffffff;  /* navy ground */
+  --dur:.2s;--ease:linear;
+  --brand:"VUNO";
+}

@@ -1,0 +1,18 @@
+/* cohere : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#212121;
+  --text-mute:#75758a;
+  --line:#e5e7eb;
+  --primary:#17171c;
+  --primary-hover:#141418;
+  --on-primary:#ffffff;
+  --accent:#17171c;
+  --hero-bg:#17171c;
+  --on-hero:#fafafa;
+  --font:"Unica77 Cohere Web","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:22px; --r-hero:22px;
+  --brand:"Cohere";
+}

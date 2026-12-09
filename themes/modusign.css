@@ -1,0 +1,23 @@
+/* modusign Modusign, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#fed05f; /* primary */
+  --primary-hover:#ffd80a; /* primary-hover */
+  --on-primary:#111111; /* headline */
+  --text:#111111; /* headline */
+  --text-sub:#333333; /* body */
+  --text-mute:#707070; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#fafafa; /* surface */
+  --line:#e6e6e6; /* hairline */
+  --line-strong:#cccccc; /* hairline-strong */
+  --primary-soft:#fff8e6; /* primary-tint */
+  --accent:#217aff; /* plan-blue */
+  --link:#217aff; /* plan-blue */
+  --surface-inv:#1a1a1a; /* dark-fill */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --on-hero:#111111;
+  --brand:"Modusign";
+}
+.chip{background:rgba(0,0,0,.1)}

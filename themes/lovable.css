@@ -1,0 +1,15 @@
+/* Lovable, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#fafafa;  /* canvas */
+  --surface:#ffffff;
+  --text:#030303;  /* ink */
+  --line:#eceae4;  /* border */
+  --line-strong:#e7e7e6;  /* overlay-border */
+  --primary:#030303;  /* ink */
+  --primary-hover:#353535;  /* derived from primary */
+  --on-primary:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  
+  --brand:"Lovable";
+}

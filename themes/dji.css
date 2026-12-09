@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* dji DJI, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0070d5; /* accent */
+  --primary-hover:#2490e3; /* accent-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* black */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#ededed; /* image-backing */
+  --line:#ededed; /* image-backing */
+  --line-strong:#6c7073; /* input-border */
+  --accent:#0070d5; /* accent */
+  --surface-inv:#272727; /* footer */
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --brand:"DJI";
+}

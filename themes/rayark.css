@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap");
+/* Rayark */
+:root{
+  --bg:#1a1c1d; --surface:rgba(255,255,255,.06); --surface-2:rgba(255,255,255,.1); --surface-inv:rgba(255,255,255,.1);
+  --text:#ffffff; --text-sub:rgba(255,255,255,.7); --text-mute:rgba(255,255,255,.45); --line:rgba(255,255,255,.14); --line-strong:rgba(255,255,255,.3);
+  --primary:#5fe0ee; --primary-hover:#4cc9d7; --primary-soft:rgba(95,224,238,.16); --on-primary:#000000; --link:#5fe0ee; --accent:#5fe0ee;
+  --r-sm:3px; --r-md:3px; --r-lg:3px; --r-hero:3px; --shadow:none;
+  --font:"Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Rayark";
+}

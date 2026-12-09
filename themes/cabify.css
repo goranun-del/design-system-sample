@@ -1,0 +1,13 @@
+/* Cabify, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f8fe; --surface-inv:#1f123f;   /* canvas/subdued/aubergine */
+  --text:#1a1a1c; --text-sub:#5e6088; --text-mute:#5e6088;   /* foreground/text-secondary */
+  --line:#dbdce8; --line-strong:#c0c2d8;   /* border/border-hover */
+  --primary:#7145d6; --primary-hover:#8a6ee4; --on-primary:#ffffff; --primary-soft:#f2f2fd;   /* surface */
+  --accent:#a697ed;   /* ring */
+  --focus-ring:0 0 0 3px rgba(166,151,237,.45);
+  --font:"Cabify Ciudad Text","Cabify Ciudad","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --btn-h:50px;   /* 버튼 40/50px */
+  --brand:"Cabify";
+}

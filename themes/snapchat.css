@@ -1,0 +1,15 @@
+/* Snapchat */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f0f1f2; --surface-inv:#3a3e41; /* canvas, surface-grey, surface-dark */
+  --text:#121314; --text-sub:#53575b; --text-mute:#c7c7cc; --line:#f0f1f2; --line-strong:#c7c7cc; /* ink, body, muted */
+  --primary:#fffc00; --primary-hover:#e6e300; --primary-press:#ccc900; --primary-soft:#f0f1f2; --on-primary:#000000;
+  --link:#0096e5; --accent:#0096e5; /* interactive */
+  --hero-bg:#fffc00; --on-hero:#000000; --hero-align:center;
+  --font:"Avenir Next","Ghost Sans",Helvetica,"Pretendard","Noto Sans KR",sans-serif;
+  --fs-hero:44px; --fs-xl:28px; --fw-head:400; --ls-head:-0.01em;
+  --r-sm:64px; --r-md:8px; --r-lg:8px; --r-hero:20px; /* pill, card, lg */
+  --shadow:0 6px 12px 4px rgba(0,0,0,.1); --shadow-sm:none; --container:1200px; --btn-px:31px; --section-gap:64px;
+  --dur:.12s;
+  --brand:"Snapchat";
+}
+.chip{background:#000000;color:#ffffff}

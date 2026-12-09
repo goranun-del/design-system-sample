@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* eMAG, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f4f4f4; --surface:#ffffff; --surface-2:#f1f8fe;   /* background/surface/primary-lightest */
+  --text:#222222; --text-sub:#666666; --text-mute:#7f7f7f;   /* foreground/muted/muted-light */
+  --line:#c4c4c4; --line-strong:#c4c4c4;   /* border */
+  --primary:#0082e6; --primary-hover:#186bd8; --primary-press:#2d5acc; --on-primary:#ffffff; --primary-soft:#c6e3fa;
+  --accent:#ff1d25; --success:#009900; --warning:#f0a600; --info:#0da6e8;   /* brand-red */
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:4px; --r-lg:4px; --r-hero:0px;   /* cart-button/product-image/square */
+  --brand:"eMAG";
+}

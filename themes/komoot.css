@@ -1,0 +1,14 @@
+/* komoot */
+:root{
+  --bg:#faf9f4; --surface:#faf9f4; --surface-2:#ede9de; --surface-inv:#212512; /* background, sand, green-deep */
+  --text:#1c1a18; --line:#edebe5; --line-strong:#e0dbce; /* foreground, border, border-idle */
+  --primary:#4f6814; --primary-hover:#404823; --primary-soft:#e7e8d1; --on-primary:#f5f3ec; /* primary, subtle-green */
+  --link:#4f6814; --accent:#ee6b17; --danger:#b53521; /* accent */
+  --hero-bg:#212512; --on-hero:#f5f3ec;
+  --font:"Satoshi","Pretendard","Noto Sans KR",system-ui,sans-serif; --font-head:"Nohemi","Satoshi","Pretendard",sans-serif;
+  --fs-hero:72px; --fw-head:500; --ls-head:-0.02em;
+  --r-sm:12px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --shadow:none; --shadow-sm:none; --btn-h:43px; --btn-px:16px;
+  --brand:"komoot";
+}
+.chip{background:rgba(245,243,236,.15);color:#f5f3ec}

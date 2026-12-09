@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;900&display=swap");
+/* greencar : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f6f6f6;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6;
+  --text:#000000;
+  --text-sub:#434343;
+  --text-mute:#b4b4b4;
+  --line:#dddddd;
+  --primary:#222222;
+  --primary-hover:#1d1d1d;
+  --on-primary:#ffffff;
+  --accent:#00c88c;
+  --hero-bg:#222222;
+  --on-hero:#ffffff;
+  --font:"Outfit","Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:10px; --r-lg:20px; --r-hero:20px;
+  --danger:#f83333;
+  --brand:"Greencar";
+}

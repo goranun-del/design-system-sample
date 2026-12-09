@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&family=Open+Sans:wght@400;500;700;900&display=swap");
+/* dable : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#efefef;
+  --text:#181818;
+  --text-sub:#3d3d3d;
+  --text-mute:#8a8a8a;
+  --line:#e8e8e8;
+  --primary:#0071ce;
+  --primary-hover:#0063b5;
+  --on-primary:#ffffff;
+  --accent:#56cfc2;
+  --hero-bg:#212121;
+  --on-hero:#ffffff;
+  --font:"Poppins","Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:50px; --r-md:50px; --r-lg:0px; --r-hero:0px;
+  --link:#0b7ed1;
+  --brand:"Dable";
+}
+.btn{border-radius:50px;padding:0 32px}
+.chip{background:#464646}

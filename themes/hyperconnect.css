@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap");
+/* Hyperconnect */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#222222; --text-sub:#858585; --text-mute:#b4b4b4;
+  --primary:#00dd99; --primary-hover:#1cd092; --on-primary:#222222; --link:#1cd092; --accent:#1cd092;
+  --font-head:Poppins,Inter,Pretendard,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --font:Inter,Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Hyperconnect";
+}
+.btn{border-radius:28px}

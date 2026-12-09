@@ -1,0 +1,9 @@
+/* SK */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#1a2232; --text-sub:#3a404e; --text-mute:#595e6b; --line:#d0d1d3;
+  --primary:#3a46cd; --primary-hover:#2e38a4; --on-primary:#ffffff; --link:#3a46cd; --accent:#3a46cd;
+  --font-head:"SKT Sans Display","SKT Sans Text",sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:16px; --r-hero:0px;
+  --font:"SKT Sans Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"SK";
+}

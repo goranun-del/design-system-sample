@@ -1,0 +1,18 @@
+/* lamborghini Lamborghini, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ffc000; /* primary */
+  --primary-hover:#e0a800; /* 계산(primary 어둡게) */
+  --on-primary:#000000; /* on-primary */
+  --text:#202020; /* foreground */
+  --text-mute:#969696; /* muted */
+  --bg:#ffffff; /* surface-light */
+  --surface:#ffffff; /* surface-light */
+  --line:#969696; /* muted */
+  --accent:#917300; /* primary-muted */
+  --font:"LamboType","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --on-hero:#111111;
+  --brand:"Lamborghini";
+}
+.chip{background:rgba(0,0,0,.1)}
+.btn{text-transform:uppercase;letter-spacing:.08em}

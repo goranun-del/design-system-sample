@@ -1,0 +1,27 @@
+/* Kia, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8f8f8;
+  --text:#05141f;
+  --text-sub:#37434b;
+  --text-mute:#697278;
+  --line:#dadbdc;
+  --line-strong:#9fa5a9;
+  --primary:#05141f;
+  --primary-hover:#010e18;
+  --accent:#05141f;
+  --font:"Kia Signature Regular","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Kia Signature Bold";
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --btn-h:48px;
+  --btn-px:24px;
+  --hero-bg:#05141f;
+  --on-hero:#ffffff;
+  --fw-head:400;
+  --on-primary:#ffffff;
+  --brand:"Kia";
+}

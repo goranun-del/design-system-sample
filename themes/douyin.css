@@ -1,0 +1,20 @@
+/* Douyin, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#161823;  /* canvas */
+  --surface:#252632;  /* surface */
+  --surface-2:#20212c;  /* surface-deep */
+  --text:#f9f9f9;  /* foreground */
+  --text-sub:#f2f2f4;  /* text-secondary */
+  --text-mute:rgba(249,249,249,.6);  /* foreground at opacity */
+  --line:#33343f;  /* surface-raised */
+  --line-strong:#2e2f3b;  /* surface-hover */
+  --primary:#fe2c55;  /* brand */
+  --primary-hover:#d21b46;  /* brand-hover */
+  --primary-soft:#292b35;  /* surface-secondary */
+  --on-primary:#ffffff;  /* on-brand */
+  --accent:#00f3e9;  /* accent-cyan */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  
+  --brand:"Douyin";
+}

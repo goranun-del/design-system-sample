@@ -1,0 +1,19 @@
+/* Zigbang, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f3ede9;  /* card */
+  --text:#1a1a1a;  /* heading */
+  --text-sub:#808080;  /* muted */
+  --text-mute:#8e8e8e;  /* foreground */
+  --line:#e6e6e6;  /* border */
+  --primary:#ff681b;  /* primary */
+  --primary-hover:#e65e18;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#ff6905;  /* new-badge */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:12px; --r-lg:12px; --r-hero:12px;
+  --container:1080px;  /* category strip 1080 */
+  --shadow:0 8px 20px rgba(26,26,26,.1);  /* category panel */
+  --brand:"Zigbang";
+}

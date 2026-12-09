@@ -1,0 +1,22 @@
+/* HK01, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f6fa;
+  --text:#000000;
+  --text-sub:#666666;
+  --line:#ebecf0;
+  --line-strong:#e1e2e6;
+  --primary:#0033e8;
+  --primary-hover:#002bc3;
+  --primary-soft:#f5f7fe;
+  --accent:#3d64ee;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --cols:3;
+  --gap:16px;
+  --on-primary:#ffffff;
+  --brand:"HK01";
+}

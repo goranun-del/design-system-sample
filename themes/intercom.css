@@ -1,0 +1,19 @@
+/* intercom Intercom, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#111111; /* off-black */
+  --primary-hover:#0e0e0e; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* white */
+  --text:#111111; /* off-black */
+  --text-sub:#626260; /* black-60 */
+  --text-mute:#7b7b78; /* muted */
+  --bg:#faf9f6; /* canvas */
+  --surface:#faf9f6; /* canvas */
+  --surface-2:#ffffff; /* white */
+  --line:#dedbd6; /* border */
+  --line-strong:#d3cec6; /* warm-sand */
+  --accent:#ff5600; /* fin-orange */
+  --danger:#c41c1c; /* report-red */
+  --font:"Saans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --brand:"Intercom";
+}

@@ -1,0 +1,17 @@
+/* wanted Wanted, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0066ff; /* primary */
+  --primary-hover:#0059e0; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#171719; /* heading */
+  --text-sub:#333333; /* body */
+  --text-mute:#858688; /* secondary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f8f8f8; /* subtle-surface */
+  --line:#e8e9ea; /* hairline */
+  --accent:#0066ff; /* primary */
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:16px;
+  --brand:"Wanted";
+}

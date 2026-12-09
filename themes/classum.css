@@ -1,0 +1,15 @@
+/* Classum, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#f6f6f9;  /* canvas */
+  --surface:#ffffff;  /* surface */
+  --text:#232334;  /* ink */
+  --text-sub:#333333;  /* body */
+  --text-mute:#666b80;  /* muted */
+  --primary:#ff4438;  /* primary */
+  --primary-hover:#e63d32;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:30px; --r-hero:30px;
+  
+  --brand:"Classum";
+}

@@ -1,0 +1,30 @@
+/* xAI, DESIGN.md 토큰 매핑 (text-sub/mute는 흰색 알파) */
+:root{
+  --bg:#1f2228;
+  --surface:#26292f;
+  --surface-2:#2a2d33;
+  --surface-inv:#0a0a0a;
+  --text:#ffffff;
+  --text-sub:rgba(255,255,255,.7);
+  --text-mute:rgba(255,255,255,.5);
+  --line:#2c2f35;
+  --line-strong:#3a3d42;
+  --primary:#ffffff;
+  --primary-hover:#e9e9e9;
+  --on-primary:#0a0a0a;
+  --primary-soft:#2a2d33;
+  --accent:#3b82f6;
+  --font:"universalSans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"GeistMono","Geist Mono","monospace";
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:4px;
+  --r-hero:4px;
+  --container:1200px;
+  --hero-bg:#26292f;
+  --on-hero:#ffffff;
+  --hero-align:center;
+  --fw-head:300;
+  --brand:"xAI";
+}
+.chip{background:#1f2228}

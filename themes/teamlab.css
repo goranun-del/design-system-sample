@@ -1,0 +1,12 @@
+/* teamLab */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f9fa; --surface-inv:#212121; /* canvas, catalog-surface, ink */
+  --text:#212121; --text-sub:#212121; --text-mute:#999999; --line:#f8f9fa; --line-strong:#999999; /* ink, muted */
+  --primary:#212121; --primary-hover:#000000; --on-primary:#ffffff;
+  --link:#212121; --accent:#212121;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:13px; --fw-head:400; --ls-head:0.02em; --lh:1.7;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px; /* crisp */
+  --shadow:none; --shadow-sm:none; --gap:40px;
+  --brand:"teamLab";
+}

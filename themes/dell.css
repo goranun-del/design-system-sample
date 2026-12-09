@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* Dell */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f8fa; --surface-inv:#0e1b2c; --text:#11141a; --text-sub:#4c545e; --text-mute:#6b7480;
+  --line:#dde1e6; --line-strong:#c5cbd3; --primary:#0076ce; --primary-hover:#0063af; --primary-press:#00538f; --primary-soft:#e5f1fa; --on-primary:#ffffff;
+  --link:#0076ce; --accent:#0076ce; --success:#008a00; --warning:#b85c00; --danger:#ce2029;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --font:Roboto,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Dell";
+}

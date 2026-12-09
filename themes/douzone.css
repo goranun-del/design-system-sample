@@ -1,0 +1,14 @@
+/* Douzone Bizon */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --surface-inv:#272a33; /* background, subtle-surface, action-dark */
+  --text:#000000; --text-sub:#4b4e53; --text-mute:#767676; --line:#e5e5e5; --line-strong:#666666; /* foreground, secondary-foreground, muted-foreground, border, muted-action */
+  --primary:#00aaf0; --primary-hover:#0097d6; --primary-press:#0085bd; --primary-soft:#f5f5f5; --on-primary:#ffffff;
+  --link:#00aaf0; --accent:#00aaf0;
+  --font:"Noto Sans KR","Pretendard",system-ui,sans-serif;
+  --fs-sm:13px; --ls-head:-0.02em;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:0 2px 40px rgba(3,4,5,.08); --shadow-sm:none;
+  --container:1200px; --header-h:85px; --cols:3; --gap:24px; --card-pad:24px;
+  --dur:.4s; --ease:ease-out;
+  --brand:"Douzone Bizon";
+}

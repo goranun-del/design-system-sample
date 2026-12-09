@@ -1,0 +1,8 @@
+/* onestore */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#000000; --text-sub:#454545;
+  --primary:#2a1f60; --primary-hover:#1e1648; --on-primary:#ffffff; --accent:#2a1f60;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"onestore";
+}

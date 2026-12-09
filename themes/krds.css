@@ -1,0 +1,12 @@
+/* KRDS, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f5f6; --surface-inv:#1e2124;   /* canvas/surface/foreground */
+  --text:#1e2124; --text-sub:#464c53; --text-mute:#6d7882;   /* foreground/body/muted */
+  --line:#b1b8be; --line-strong:#58616a;   /* hairline/border-strong */
+  --primary:#256ef4; --primary-hover:#0b50d0; --primary-press:#083891; --on-primary:#ffffff; --primary-soft:#ecf2fe;
+  --accent:#d63d4a; --danger:#de3412; --warning:#ffb114; --success:#228738; --info:#0b78cb;   /* point */
+  --font:"Pretendard GOV","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --shadow:none; --shadow-sm:none;
+  --brand:"KRDS";
+}

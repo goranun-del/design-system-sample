@@ -1,0 +1,23 @@
+/* ramp Ramp, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#e5fe54; /* primary */
+  --primary-hover:#d4ed3f; /* lime-hover */
+  --on-primary:#1c1b17; /* on-primary */
+  --text:#1c1b17; /* ink */
+  --text-sub:#56554f; /* ink-600 */
+  --text-mute:#74726b; /* grey-500 */
+  --bg:#f7f7f5; /* canvas */
+  --surface:#ffffff; /* surface */
+  --surface-2:#efeee9; /* grey-100 */
+  --line:#e3e1da; /* grey-200 */
+  --line-strong:#c9c7bf; /* grey-300 */
+  --primary-soft:#f4fcc9; /* lime-100 */
+  --accent:#1c1b17; /* ink */
+  --danger:#d93f3f; /* error */
+  --surface-inv:#1c1b17; /* ink */
+  --font:"Lausanne","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --on-hero:#111111;
+  --brand:"Ramp";
+}
+.chip{background:rgba(0,0,0,.1)}

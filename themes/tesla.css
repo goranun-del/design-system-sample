@@ -1,0 +1,13 @@
+/* Tesla, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --surface-inv:#171a20;   /* canvas/surface/foreground */
+  --text:#171a20; --text-sub:#393c41; --text-mute:#5c5e62;   /* foreground/body/muted */
+  --line:#f4f4f4; --line-strong:#5c5e62;
+  --primary:#3e6ae1; --primary-hover:#3457b8; --on-primary:#ffffff;
+  --accent:#3e6ae1;
+  --font:"Universal Sans Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Universal Sans Display","Universal Sans Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:8px;   /* control/tab/card */
+  --shadow:none; --shadow-sm:none; --section-gap:64px;
+  --brand:"Tesla";
+}

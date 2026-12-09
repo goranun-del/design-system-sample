@@ -1,0 +1,11 @@
+/* Mercury */
+:root{
+  --bg:#171721; --surface:#1e1e2a; --surface-2:#272735; --surface-inv:#272735;
+  --text:#ededf3; --text-sub:#c3c3cc; --text-mute:#70707d; --line:#272735; --line-strong:#535461;
+  --primary:#5266eb; --primary-hover:#4354c8; --primary-press:#3442a6; --primary-soft:#272735; --on-primary:#ffffff;
+  --link:#9cb4e8; --accent:#9cb4e8; --danger:#d03275;
+  --hero-align:center; --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px; --shadow:none;
+  --font:arcadia,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Mercury";
+}
+.btn{border-radius:32px}

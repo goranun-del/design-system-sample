@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&display=swap");
+/* uswds : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#fcfcfc;
+  --surface:#ffffff;
+  --text:#1b1b1b;
+  --line:#e6e6e6;
+  --primary:#005ea2;
+  --primary-hover:#00528e;
+  --primary-press:#0050d8;
+  --on-primary:#ffffff;
+  --accent:#2672de;
+  --hero-bg:#252f3e;
+  --on-hero:#ffffff;
+  --font:"Public Sans Web","Source Sans Pro Web","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none;
+  --brand:"USWDS";
+}

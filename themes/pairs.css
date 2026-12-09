@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* pairs Pairs, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#00c1d4; /* primary */
+  --primary-hover:#00aec2; /* primary-strong */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#0a2c2f; /* ink */
+  --text-sub:#325151; /* foreground */
+  --text-mute:#96aaaa; /* gray-03 */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f4fbfb; /* surface */
+  --line:#dae4e5; /* border */
+  --primary-soft:#e0f8fc; /* primary-surface */
+  --accent:#ef3f45; /* red-bright */
+  --link:#0096a9; /* primary-link */
+  --danger:#d03138; /* red */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:16px; --r-hero:24px;
+  --hero-bg:linear-gradient(135deg,#70dfab,#20cfe3); /* gradient-start, gradient-end */
+  --shadow:none; /* 선 위주, 그림자 없음 */
+  --brand:"Pairs";
+}

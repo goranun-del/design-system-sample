@@ -1,0 +1,19 @@
+/* sony */
+:root{
+  --primary:#000000;
+  --primary-hover:#333333;
+  --on-primary:#ffffff;
+  --text:#000000;
+  --text-mute:#656565 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --accent:#000000;
+  --font-head:"SST W20 Bold","SST W20 Roman",sans-serif;
+  --r-sm:0px /* sharp */;
+  --r-md:0px;
+  --r-lg:0px;
+  --r-hero:0px;
+  --shadow:none;
+  --font:"SST W20 Roman","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Sony";
+}

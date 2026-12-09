@@ -1,0 +1,12 @@
+/* Plaid, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7faff; --surface-inv:#00172e;   /* canvas/surface/navy-deep */
+  --text:#111111; --text-sub:#232424; --text-mute:#5c7695;   /* ink/charcoal/slate */
+  --line:#ebf0f4; --line-strong:#dde3e9;   /* hairline/hairline-alt */
+  --primary:#02294b; --primary-hover:#043c67; --on-primary:#ffffff;   /* blue */
+  --link:#0a54c4; --accent:#468254;   /* green */
+  --font:"Plaid Sans","Cern","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:9999px; --r-md:8px; --r-lg:12px; --r-hero:12px;   /* 56px pill CTA */
+  --hero-bg:linear-gradient(180deg,#02294b,#00172e); --hero-align:center; --btn-h:56px;   /* 중앙 헤드라인 + 그라데이션 */
+  --brand:"Plaid";
+}

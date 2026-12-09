@@ -1,0 +1,19 @@
+/* nio NIO, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#00bebe; /* primary */
+  --primary-hover:#00a7a7; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* foreground */
+  --text-sub:#5a5a5a; /* nav-foreground */
+  --text-mute:#7d7d7d; /* muted-foreground */
+  --bg:#ffffff; /* background */
+  --surface:#ffffff; /* background */
+  --line:#f0f1f2; /* divider */
+  --accent:#00bebe; /* primary */
+  --surface-inv:#000f16; /* service-ink */
+  --font:"BlueSkyStandard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --header-h:64px; /* 고정 헤더 64px */
+  --brand:"NIO";
+}
+.btn{text-transform:uppercase}

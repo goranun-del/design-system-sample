@@ -1,0 +1,12 @@
+/* National Health Insurance Service, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f8f8; --surface-inv:#323343;   /* white/grayscale-5/secondary-70 */
+  --text:#1d1d1d; --text-sub:#555555; --text-mute:#8e8e8e;   /* foreground/grayscale-70/grayscale-50 */
+  --line:#e4e4e4; --line-strong:#c6c6c6;   /* grayscale-20/40 */
+  --primary:#ee0000; --primary-hover:#cd0404; --on-primary:#ffffff; --primary-soft:#fef1f1;   /* primary-60/primary-5 */
+  --accent:#eb003b; --danger:#eb003b;
+  --focus-ring:0 0 0 3px rgba(37,110,244,.35);   /* focus-ring #256ef4 */
+  --font:"Pretendard GOV","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:6px; --r-lg:12px; --r-hero:12px;
+  --brand:"National Health Insurance Service";
+}

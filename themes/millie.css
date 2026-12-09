@@ -1,0 +1,14 @@
+/* Millie */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --surface-inv:#242424; /* canvas, surface-subtle, ink */
+  --text:#242424; --text-sub:#6f6f6f; --text-mute:#6f6f6f; --line:#ececec; --line-strong:#ececec; /* ink, muted, divider */
+  --primary:#242424; --primary-hover:#333333; --primary-soft:#f7f7f7; --on-primary:#ffffff; /* home-utility-button #333 */
+  --link:#242424; --accent:#fef08c; /* b2b-campaign-cta */
+  --hero-bg:#242424; --on-hero:#ffffff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:44px; --fs-xl:28px; --fw-head:700; --lh:1.7;
+  --r-sm:4px; --r-md:4px; --r-lg:16px; --r-hero:20px; /* utility-button, skeleton-card, hero-slide */
+  --shadow:none; --shadow-sm:none; --container:1392px; --header-h:64px; --btn-h:40px; --btn-px:16px;
+  --brand:"Millie";
+}
+.chip{background:#fef08c;color:#242424}

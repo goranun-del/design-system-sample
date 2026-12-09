@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;700;900&display=swap");
+/* 42maru : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f8f9fa;
+  --surface:#ffffff;
+  --text:#212529;
+  --text-sub:#6c757d;
+  --primary:#1675c3;
+  --primary-hover:#268fe6;
+  --primary-press:#0062cc;
+  --on-primary:#ffffff;
+  --link:#3d9be9;
+  --accent:#394099;
+  --hero-bg:#1d214f;
+  --on-hero:#f8f9fa;
+  --font:"Nunito Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12.8px; --r-md:12.8px; --r-lg:10.24px; --r-hero:12.8px;
+  /* heading 900 */ --fw-head:900;
+  --brand:"42Maru";
+}
+.chip{background:#323886}
+header{background:#1d214f;border-color:#2b3074}
+header nav a,header .logo{color:#f8f9fa}

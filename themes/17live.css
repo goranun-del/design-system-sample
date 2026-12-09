@@ -1,0 +1,13 @@
+/* 17LIVE */
+:root{
+  --bg:#121212; --surface:#1c1c1e; --surface-2:#2c2c2e; --surface-inv:#2c2c2e;
+  --text:#ffffff; --text-sub:rgba(255,255,255,.7); --text-mute:rgba(255,255,255,.45);
+  --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.3);
+  --primary:#ff4f6e; --primary-hover:#e8455f; --primary-press:#e8455f; --primary-soft:#3a1f27; --on-primary:#ffffff;
+  --link:#ff4f6e; --accent:#ffc83d; --success:#27c76f; --warning:#f5a623; --danger:#ff453a; --info:#8b5cf6;
+  --r-sm:12px; --r-md:12px; --r-lg:24px; --r-hero:24px;
+  --fs-hero:28px; --fw-head:700; --shadow:0 4px 16px rgba(0,0,0,.5);
+  --font:-apple-system,"Segoe UI",Roboto,"PingFang TC","Microsoft JhengHei","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"17LIVE";
+}
+.btn{border-radius:24px}

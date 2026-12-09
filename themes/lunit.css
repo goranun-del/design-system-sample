@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600&display=swap");
+/* Lunit */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#eff0f4; --surface-inv:#000000; /* canvas, footer, dark */
+  --text:#232f32; --text-sub:#232f32; --line:#eff0f4; --line-strong:#eff0f4; /* body-ink, footer */
+  --primary:#1032cf; --primary-hover:#2a4eef; --primary-press:#0c27a8; --primary-soft:#eff0f4; --on-primary:#ffffff; /* signature-blue, bright-blue */
+  --link:#2a4eef; --accent:#2a4eef;
+  --hero-bg:#000000; --on-hero:#ffffff;
+  --font:"Lexend","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:78px; --fs-xl:52px; --fw-head:400; --ls-head:-0.02em;
+  --r-sm:9999px; --r-md:4px; --r-lg:4px; --r-hero:4px; /* full, sm */
+  --shadow:none; --shadow-sm:none; --container:1440px; --btn-px:28px; --section-gap:64px;
+  --brand:"Lunit";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

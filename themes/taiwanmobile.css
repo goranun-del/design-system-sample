@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* Taiwan Mobile, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f7f8;
+  --surface-inv:#1e2022;
+  --text:#2d3033;
+  --text-sub:#515a68;
+  --text-mute:#838d9c;
+  --primary:#ff6700;
+  --primary-hover:#f45100;
+  --primary-soft:#e3e7ee;
+  --accent:#2d2d6c;
+  --success:#0eaa7d;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Poppins","Noto Sans TC";
+  --r-sm:8px;
+  --r-md:20px;
+  --r-lg:40px;
+  --r-hero:40px;
+  --hero-align:center;
+  --fs-hero:48px;
+  --fw-head:500;
+  --section-gap:80px;
+  --card-pad:24px;
+  --gap:24px;
+  --on-primary:#ffffff;
+  --brand:"Taiwan Mobile";
+}

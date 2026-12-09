@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Odoo, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f3f4f6;
+  --text:#111827;
+  --text-sub:#374151;
+  --line:#e6e9ed;
+  --primary:#714b67;
+  --primary-hover:#604058;
+  --accent:#017e84;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4.8px;
+  --r-md:6.4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --cols:6;
+  --on-primary:#ffffff;
+  --brand:"Odoo";
+}

@@ -1,0 +1,18 @@
+/* naverwebtoon */
+:root{
+  --primary:#00dc64;
+  --on-primary:#ffffff;
+  --text:#000000 /* foreground */;
+  --text-sub:#666666 /* muted */;
+  --bg:#ffffff /* surface */;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6 /* tag-surface */;
+  --accent:#00dc64;
+  --r-sm:4px /* compact */;
+  --r-md:4px;
+  --r-lg:0px /* square */;
+  --r-hero:0px;
+  --primary-hover:#00c158;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Naver Webtoon";
+}

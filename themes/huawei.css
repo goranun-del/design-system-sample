@@ -1,0 +1,19 @@
+/* huawei : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f3f3f3;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;
+  --text:#191919;
+  --text-sub:#666666;
+  --text-mute:#808080;
+  --line:#dfdfdf;
+  --primary:#c7000b;
+  --primary-hover:#e02128;
+  --primary-press:#850f12;
+  --on-primary:#ffffff;
+  --accent:#c7000b;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:16px; --r-lg:16px; --r-hero:16px;
+  --shadow:none; --line-strong:#c9c9c9;
+  --brand:"Huawei";
+}

@@ -1,0 +1,19 @@
+/* wetransfer WeTransfer, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#3767ea; /* base */
+  --primary-hover:#4e7df7; /* base-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#161616; /* foreground */
+  --text-mute:#676767; /* text-muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f9f9f9; /* gray-10 */
+  --line:#d6d6d6; /* gray-30 */
+  --primary-soft:#f5f8ff; /* base-tint */
+  --accent:#8e21cc; /* upsell */
+  --danger:#b82b00; /* destructive */
+  --surface-inv:#353535; /* neutral */
+  --font:"Actief Grotesque","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --brand:"WeTransfer";
+}

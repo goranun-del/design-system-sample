@@ -1,0 +1,26 @@
+/* Frip, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#fafafa;
+  --text:#333333;
+  --text-sub:#777777;
+  --text-mute:#999999;
+  --line:#eeeeee;
+  --line-strong:#dddddd;
+  --primary:#7a29fa;
+  --primary-soft:#f4f4f4;
+  --accent:#f4373d;
+  --danger:#e21d47;
+  --font:"SUIT","Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px;
+  --r-md:10px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --container:768px;
+  --cols:4;
+  --gap:15px;
+  --primary-hover:#6b24dc;
+  --on-primary:#ffffff;
+  --brand:"Frip";
+}

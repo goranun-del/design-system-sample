@@ -1,0 +1,8 @@
+/* ZOZOTOWN */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f8f8; --text:#2d2d2d; --text-mute:#a0a0a0; --line:#efefef; --line-strong:#dedede;
+  --primary:#2d2d2d; --primary-hover:#000000; --on-primary:#ffffff; --link:#23abdd; --accent:#ed293e; --container:980px;
+  --r-sm:0px; --r-md:8px; --r-lg:10px; --r-hero:10px;
+  --font:"Hiragino Kaku Gothic ProN","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"ZOZOTOWN";
+}

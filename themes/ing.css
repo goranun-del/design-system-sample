@@ -1,0 +1,19 @@
+/* ING, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#f0f0f0;  /* page */
+  --surface:#ffffff;  /* canvas */
+  --text:#333333;  /* foreground */
+  --text-sub:#696969;  /* text-subtle */
+  --primary:#525199;  /* primary */
+  --primary-hover:#31305b;  /* secondary-bold */
+  --primary-soft:#dcdceb;  /* secondary-subtle */
+  --on-primary:#ffffff;
+  --accent:#ff6200;  /* brand */
+  --success:#349651;  /* success */
+  --danger:#d70000;  /* error */
+  --info:#559bd1;  /* info */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  
+  --brand:"ING";
+}

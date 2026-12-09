@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Open+Sans:wght@400;700&display=swap");
+/* Ubie */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#20242c; /* canvas, surface-subtle, hero-foreground */
+  --text:#3d4454; --text-sub:#6d727e; --text-mute:#96989a; --line:#cccccc; --line-strong:#c5c6c7; /* foreground, muted-foreground, placeholder, secondary-button-border, border */
+  --primary:#3959cc; --primary-hover:#283f91; --primary-press:#283f91; --primary-soft:#f0f2fc; --on-primary:#ffffff; /* blue-inverse-darken, blue-background */
+  --link:#3959cc; --accent:#e34b83; --success:#27cc91; --danger:#e32e55; --info:#8296df; /* green-inverse, red-inverse, blue-border */
+  --font:"Noto Sans JP","Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fw-head:700;
+  --r-sm:12px; --r-md:12px; --r-lg:16px; --r-hero:24px; /* lg, xl, xxl */
+  --shadow:none; --shadow-sm:none; --header-h:80px; --cols:3; --gap:16px; --btn-h:44px; --btn-px:24px;
+  --dur:.15s; --ease:cubic-bezier(.4,0,.2,1);
+  --brand:"Ubie";
+}

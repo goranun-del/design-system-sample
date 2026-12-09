@@ -1,0 +1,10 @@
+/* Chunghwa Telecom */
+:root{
+  --bg:#fafafa; --surface:#ffffff; --surface-2:#f0f8ff; --text:#333333; --text-sub:#666666;
+  --line:#eaeaea; --line-strong:#cbcbcb; --primary:#209cff; --primary-hover:#0083ec; --primary-soft:#e4f2ff; --on-primary:#ffffff;
+  --link:#209cff; --accent:#ff874d;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:20px;
+  --font:"PingFang TC","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Chunghwa Telecom";
+}
+.btn{border-radius:100px}

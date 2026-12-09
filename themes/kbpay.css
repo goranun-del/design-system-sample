@@ -1,0 +1,23 @@
+/* kbpay KB Pay, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ffcc00; /* primary */
+  --primary-hover:#e0b300; /* 계산(primary 어둡게) */
+  --on-primary:#000000; /* on-primary */
+  --text:#333333; /* text */
+  --text-sub:#444444; /* footer-text */
+  --text-mute:#666666; /* muted */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f9fafc; /* surface */
+  --line:#e1e1e1; /* grid-line */
+  --line-strong:#aaaaaa; /* border */
+  --primary-soft:#ebebeb; /* hover-fill */
+  --accent:#151515; /* heading */
+  --surface-inv:#151515; /* heading */
+  --font:"KBFGText","KBFGDisplayM","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:4px; --r-lg:16px; --r-hero:16px;
+  --on-hero:#111111;
+  --header-h:80px; /* 내비 80px 행 */
+  --brand:"KB Pay";
+}
+.chip{background:rgba(0,0,0,.1)}

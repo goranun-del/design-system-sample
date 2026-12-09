@@ -1,0 +1,28 @@
+/* MongoDB, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f9fbfa;
+  --surface-inv:#112733;
+  --text:#001e2b;
+  --text-sub:#3d4f58;
+  --text-mute:#889397;
+  --line:#e7eeec;
+  --primary:#00ed64;
+  --on-primary:#001e2b;
+  --link:#006cfa;
+  --accent:#00684a;
+  --font:"Euclid Circular A","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"MongoDB Value Serif","Euclid Circular A";
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:6px;
+  --r-hero:6px;
+  --hero-bg:#001e2b;
+  --on-hero:#ffffff;
+  --fs-hero:64px;
+  --fw-head:400;
+  --primary-hover:#00d058;
+  --brand:"MongoDB";
+}
+.chip{background:#112733}

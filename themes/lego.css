@@ -1,0 +1,27 @@
+/* lego */
+:root{
+  --primary:#005ad2;
+  --primary-hover:#0045b7 /* primary-hovered */;
+  --primary-press:#011c58 /* primary-pressed */;
+  --on-primary:#ffffff;
+  --text:#141414 /* foreground */;
+  --text-sub:#3d3d3d /* text-strong */;
+  --text-mute:#636363 /* text-subdued */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7 /* header */;
+  --primary-soft:#d1e8ff /* play-zone */;
+  --line:#e5e5e5 /* neutral-action-hovered */;
+  --line-strong:#b0b0b0 /* border */;
+  --accent:#ffd502;
+  --warning:#e96f14 /* emphasis */;
+  --hero-bg:#ffd400 /* brand-yellow */;
+  --on-hero:#141414;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --font:"Cera Pro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"LEGO";
+}
+.chip{background:rgba(20,20,20,.1);color:#141414}

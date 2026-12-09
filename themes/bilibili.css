@@ -1,0 +1,17 @@
+/* Bilibili, DESIGN.md 토큰 매핑 (브랜드 색 없음, 전경색 대표) */
+:root{
+  --bg:#f1f2f3;
+  --surface:#ffffff;
+  --text:#18191c;
+  --text-sub:#61666d;
+  --text-mute:#9499a0;
+  --line:#e3e5e7;
+  --primary:#18191c;
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:6px;
+  --r-hero:6px;
+  --primary-hover:#151618;
+  --on-primary:#ffffff;
+  --brand:"Bilibili";
+}

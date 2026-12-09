@@ -1,0 +1,8 @@
+/* FamilyMart Taiwan */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f2f2; --text:#212529; --text-mute:#7a7a7a;
+  --primary:#00b347; --primary-hover:#009a3c; --on-primary:#ffffff; --link:#00b347; --accent:#68b5ac;
+  --r-sm:3px; --r-md:3px; --r-lg:3px; --r-hero:3px;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"FamilyMart Taiwan";
+}

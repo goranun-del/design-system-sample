@@ -1,0 +1,11 @@
+/* MEGABOX, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#444444;   /* canvas/foreground */
+  --text:#444444; --text-sub:#666666; --text-mute:#666666;   /* foreground/muted */
+  --line:#666666; --line-strong:#666666;
+  --primary:#503396; --primary-hover:#3f2877; --on-primary:#ffffff;
+  --accent:#503396;
+  --font:"NanumBarunGothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:30px; --r-hero:30px;   /* compact-control/theater-lookup */
+  --brand:"MEGABOX";
+}

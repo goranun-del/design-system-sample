@@ -1,0 +1,23 @@
+/* upbit */
+:root{
+  --primary:#0062df /* accent */;
+  --primary-hover:#003597 /* accent-deep */;
+  --on-primary:#ffffff;
+  --text:#1a2434 /* ink */;
+  --text-sub:#565d6a /* muted */;
+  --text-mute:#8e929b /* disabled */;
+  --bg:#e9ecf1 /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f4f5f7 /* control */;
+  --line:#d6d8db /* border */;
+  --accent:#dd3c44 /* rise */;
+  --danger:#dd3c44 /* rise */;
+  --info:#1375ec /* fall */;
+  --r-sm:4px /* control */;
+  --r-md:4px;
+  --r-lg:0px /* square */;
+  --r-hero:0px;
+  --shadow:none;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Upbit";
+}

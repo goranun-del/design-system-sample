@@ -1,0 +1,20 @@
+/* wooricard Woori Card, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#006cea; /* primary */
+  --primary-hover:#005fcd; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#222222; /* heading */
+  --text-sub:#333333; /* foreground */
+  --text-mute:#7c7c7c; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#e5e5e5; /* search-surface */
+  --line:#e0e0e0; /* divider */
+  --line-strong:#ccd2d5; /* search-interaction */
+  --accent:#61ffec; /* event-accent */
+  --link:#2b64ce; /* link-blue */
+  --surface-inv:#000000; /* action-surface */
+  --font:"Nanum Square","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:19px; --r-lg:23px; --r-hero:30px;
+  --brand:"Woori Card";
+}

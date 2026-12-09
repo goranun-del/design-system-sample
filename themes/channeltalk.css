@@ -1,0 +1,18 @@
+/* channeltalk : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f7f6f3;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#716f6d;
+  --line:#e4e4e5;
+  --primary:#242428;
+  --primary-hover:#1f1f23;
+  --on-primary:#ffffff;
+  --accent:#3a3530;
+  --hero-bg:#3a3530;
+  --on-hero:#ffffff;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:35px; --r-hero:35px;
+  --primary-soft:#f7f6f3;
+  --brand:"Channel Talk";
+}

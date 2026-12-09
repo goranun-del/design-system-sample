@@ -1,0 +1,13 @@
+/* Rakuten Securities */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --surface-inv:#333333; /* canvas, neutral-hover, foreground */
+  --text:#333333; --text-sub:#4d4d4d; --text-mute:#686868; --line:#d1d1d1; --line-strong:#d1d1d1; /* foreground, navigation, muted, border */
+  --primary:#bf0000; --primary-hover:#ec0606; --primary-press:#8c0000; --primary-soft:#f7f7f7; --on-primary:#ffffff;
+  --link:#006a9e; --accent:#bf0000;
+  --fs-sm:14px; --fs-md:14px; --fw-head:600;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px; /* control, square */
+  --shadow:0 1px 3px rgba(0,0,0,.1),0 2px 2px rgba(0,0,0,.02),0 0 2px rgba(0,0,0,.04); --shadow-sm:none;
+  --btn-h:44px; --btn-px:16px; --gap:16px;
+  --dur:.3s; --ease:cubic-bezier(.25,0,.45,1);
+  --brand:"Rakuten Securities";
+}

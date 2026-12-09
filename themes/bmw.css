@@ -1,0 +1,14 @@
+/* BMW, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff;
+  --text:#262626; --text-sub:#414141;   /* foreground-configurator/foreground */
+  --line:#f2f2f2; --line-strong:#cccccc;   /* outline */
+  --primary:#1c69d4; --primary-hover:#1a5ab5; --on-primary:#ffffff;
+  --accent:#1c69d4;
+  --font:"bmwTypeNextWeb","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:3px; --r-lg:0px; --r-hero:0px;   /* none/control */
+  --shadow:none; --shadow-sm:none;
+  --btn-h:48px;
+  --brand:"BMW";
+}
+.btn{text-transform:uppercase;border-radius:0}

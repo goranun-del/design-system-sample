@@ -1,0 +1,19 @@
+/* Saramin, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* white */
+  --surface:#ffffff;
+  --surface-2:#f4f6fa;  /* surface */
+  --text:#292e41;  /* ink */
+  --text-sub:#475067;  /* slate */
+  --text-mute:#67738e;  /* muted-alt */
+  --line:#d7dce5;  /* hairline */
+  --primary:#2d67ff;  /* primary */
+  --primary-hover:#285de6;  /* derived from primary */
+  --primary-soft:#eff5ff;  /* tint */
+  --on-primary:#ffffff;
+  --accent:#2d67ff;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:16px; --r-hero:16px;
+  
+  --brand:"Saramin";
+}

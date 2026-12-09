@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&display=swap");
+/* ahamo ahamo, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#01b5d0; /* primary */
+  --primary-hover:#009fb7; /* 계산(primary 어둡게) */
+  --on-primary:#111111; /* 계산(대비) */
+  --text:#3b4043; /* foreground */
+  --bg:#ffffff; /* background */
+  --surface:#ffffff; /* background */
+  --surface-2:#f6f6f6; /* surface */
+  --line:#a7a7a7; /* border */
+  --accent:#50b3cd; /* hero-action */
+  --font:"Work Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:20px; --r-md:20px; --r-lg:28px; --r-hero:28px;
+  --header-h:74px; /* sticky header 74px */
+  --hero-bg:linear-gradient(135deg,#01b5d0,#52d0d5); /* primary, wave-layer */
+  --hero-align:center; /* hero actions centered */
+  --brand:"ahamo";
+}

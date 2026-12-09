@@ -1,0 +1,24 @@
+/* duolingo */
+:root{
+  --primary:#58cc02;
+  --primary-hover:#58a700 /* primary-lip */;
+  --on-primary:#ffffff;
+  --text:#4b4b4b /* eel */;
+  --text-sub:#777777 /* foreground */;
+  --text-mute:#afafaf /* hare */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7 /* polar */;
+  --line:#e5e5e5 /* swan */;
+  --primary-soft:#d7ffb8 /* sea-sponge */;
+  --accent:#1cb0f6;
+  --danger:#ff4b4b /* cardinal */;
+  --warning:#ffc800 /* bee */;
+  --info:#1899d6 /* whale */;
+  --r-sm:12px /* button */;
+  --r-md:16px /* web-ui-root */;
+  --r-lg:16px;
+  --r-hero:16px;
+  --font:"duolingo-sans","feather","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Duolingo";
+}

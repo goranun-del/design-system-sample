@@ -1,0 +1,12 @@
+/* Cybozu, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f6f6; --surface-inv:#333333;   /* canvas/surface */
+  --text:#333333; --text-sub:#838d94; --text-mute:#aaaaaa;   /* ink/muted-slate/muted */
+  --line:#e6e6e6; --line-strong:#d6d5d5;   /* hairline/kintone-card-border */
+  --primary:#139cb7; --primary-hover:#0f8196; --on-primary:#ffffff;
+  --accent:#ffbf00;   /* kintone-yellow */
+  --font:"Hiragino Kaku Gothic Pro","Roboto","Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:10px; --r-hero:10px;
+  --card-pad:24px;   /* kintone 카드 24px */
+  --brand:"Cybozu";
+}

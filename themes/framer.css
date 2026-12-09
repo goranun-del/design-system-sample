@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Framer */
+:root{
+  --bg:#000000; --surface:#242424; --surface-2:#242424; --surface-inv:#242424;
+  --text:#ffffff; --text-sub:#999999; --text-mute:#999999; --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.3);
+  --primary:#0099ff; --primary-hover:#0088e6; --primary-press:#0077cc; --primary-soft:#12283a; --on-primary:#ffffff;
+  --link:#0099ff; --accent:#0099ff;
+  --r-sm:8px; --r-md:13px; --r-lg:20px; --r-hero:20px; --shadow:none;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Framer";
+}

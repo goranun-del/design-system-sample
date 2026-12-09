@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap");
+/* slack */
+:root{
+  --primary:#4A154B;
+  --primary-hover:#611F69;
+  --primary-press:#7C3085 /* primary-active */;
+  --on-primary:#FFFFFF;
+  --text:#1D1C1D /* foreground */;
+  --text-sub:#616061 /* body */;
+  --text-mute:#868686 /* muted */;
+  --bg:#FFFFFF /* canvas */;
+  --surface:#FFFFFF;
+  --surface-2:#F8F8F8 /* surface */;
+  --surface-inv:#3F0E40 /* sidebar */;
+  --line:#E8E8E8 /* hairline */;
+  --link:#1264A3;
+  --accent:#007A5A /* cta-green */;
+  --danger:#E01E5A /* error */;
+  --warning:#ECB22E;
+  --success:#2BAC76;
+  --info:#36C5F0 /* accent-blue */;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --container:1200px /* marketing max-width */;
+  --font:"Lato","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Slack";
+}

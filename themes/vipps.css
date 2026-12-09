@@ -1,0 +1,11 @@
+/* Vipps */
+:root{
+  --bg:#fff4ec; --surface:#ffffff; --surface-2:#f9f6f6; --surface-inv:#161225; --text:#0f0e0e; --text-sub:#6e6a69; --text-mute:#b0acab;
+  --line:#d9d5d4; --primary:#722ac9; --primary-hover:#8851f6; --primary-press:#551488; --primary-soft:#f1ebff; --on-primary:#f7f7f5;
+  --link:#f05400; --accent:#ff5b24; --success:#006628; --danger:#c60000;
+  --hero-bg:#ff5b24; --on-hero:#ffffff;
+  --font:VeryVerySans,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Vipps";
+}
+.btn{border-radius:50px}
+.chip{background:rgba(255,255,255,.22)}

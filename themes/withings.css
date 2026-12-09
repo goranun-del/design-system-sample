@@ -1,0 +1,19 @@
+/* withings : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f2eeea;
+  --text:#0f0f0f;
+  --text-sub:#4e4e4e;
+  --text-mute:#c9c9c9;
+  --line:#eae6e0;
+  --primary:#6784fe;
+  --primary-hover:#5570e0;
+  --primary-soft:#f7f7f7;
+  --on-primary:#ffffff;
+  --accent:#e46287;
+  --font:"Aeonik","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:6px; --r-hero:16px;
+  --success:#62e795; --danger:#d93421; --header-h:70px;
+  --brand:"Withings";
+}

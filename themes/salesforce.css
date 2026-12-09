@@ -1,0 +1,20 @@
+/* Salesforce, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#eaf5fe;  /* cloud-tint */
+  --text:#181818;  /* foreground */
+  --line:#e5e5e5;  /* hairline */
+  --primary:#066afe;  /* primary */
+  --primary-hover:#022ac0;  /* primary-hover */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#0b5cab;  /* primary-dark */
+  --accent:#1b96ff;  /* brand-bright */
+  --success:#2e844a;  /* success */
+  --warning:#dd7a01;  /* warning */
+  --danger:#ea001e;  /* error */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:16px; --r-hero:22px;
+  --dur:.3s;--ease:cubic-bezier(.2,1,.25,1);
+  --brand:"Salesforce";
+}

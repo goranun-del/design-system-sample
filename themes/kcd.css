@@ -1,0 +1,11 @@
+/* Korea Credit Data, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f7f9; --surface-inv:#0c1120;   /* surface/ink-deep */
+  --text:#1e2137; --text-sub:#44546f; --text-mute:#728094;   /* ink/body/muted */
+  --line:#d9d9d9; --line-strong:#d9d9d9;   /* hairline */
+  --primary:#2d91ff; --primary-hover:#57a8ff; --on-primary:#ffffff;   /* sky */
+  --accent:#192d82; --link:#192d82;   /* navy */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:12px; --r-lg:16px; --r-hero:16px;   /* ghost/soft/soft-lg */
+  --brand:"Korea Credit Data";
+}

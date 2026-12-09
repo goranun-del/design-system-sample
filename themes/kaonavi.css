@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* kaonavi */
+:root{
+  --primary:#447fe0;
+  --primary-hover:#3f6ecc /* link */;
+  --on-primary:#ffffff;
+  --text:#202226 /* foreground */;
+  --text-sub:#56575b /* secondary-foreground */;
+  --text-mute:#737378 /* muted-foreground */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#fafafc /* surface-subtle */;
+  --primary-soft:#edf6ff /* surface-blue */;
+  --line:#d0d1d3 /* border */;
+  --accent:#ffda1b /* sun */;
+  --warning:#ee7100 /* papaya-400 */;
+  --success:#197f38 /* avocado-500 */;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --header-h:88px /* main navigation */;
+  --font:"Inter","Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Kaonavi";
+}

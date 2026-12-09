@@ -1,0 +1,24 @@
+/* grip Grip, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#eb2b51; /* primary */
+  --primary-hover:#ce2547; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#eff0f4; /* text-primary */
+  --text-sub:#999999; /* text-muted */
+  --text-mute:#666666; /* text-subdued */
+  --bg:#0e1011; /* canvas */
+  --surface:#17181a; /* surface-1 */
+  --surface-2:#222327; /* surface-2 */
+  --line:#222327; /* surface-2 */
+  --line-strong:#404149; /* surface-3 */
+  --primary-soft:#222327; /* surface-2 */
+  --accent:#ff3c78; /* hot-pink */
+  --danger:#ef4343; /* error */
+  --surface-inv:#17181a; /* surface-1 */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --container:420px; /* 모바일 전용 max-width 420px */
+  --cols:1;
+  --header-h:56px; /* page header 56px */
+  --brand:"Grip";
+}

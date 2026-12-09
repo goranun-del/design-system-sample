@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* hana */
+:root{
+  --primary:#008485;
+  --primary-hover:#009591 /* nav-hover */;
+  --on-primary:#ffffff;
+  --text:#333333 /* text-strong */;
+  --text-sub:#555555 /* body */;
+  --text-mute:#637079 /* lnb-muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f3f3f3 /* surface */;
+  --line:#dddddd /* hairline */;
+  --accent:#008485;
+  --r-sm:10px /* control */;
+  --r-md:10px;
+  --r-lg:20px /* join */;
+  --r-hero:20px;
+  --header-h:70px /* main navigation */;
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Hana Bank";
+}

@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Resend, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#000000; --surface:#000000; --surface-2:#000000;   /* canvas */
+  --text:#f0f0f0; --text-sub:#a1a4a5; --text-mute:#a1a4a5;   /* foreground/muted */
+  --line:#a1a4a5; --line-strong:#a1a4a5;
+  --primary:#00a3ff; --primary-hover:#0090e0; --on-primary:#ffffff; --primary-soft:#000000;
+  --accent:#00a3ff;
+  --hero-bg:#000000; --on-hero:#f0f0f0;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"ABC Favorit","Domaine Display","Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:12px; --r-lg:16px; --r-hero:16px;   /* control/menu/panel */
+  --shadow:none; --shadow-sm:none; --hero-align:center;
+  --brand:"Resend";
+}
+.chip{background:#111;color:#f0f0f0}

@@ -1,0 +1,23 @@
+/* Rebellions, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f6f8fa;
+  --surface:#ffffff;
+  --text:#24292e;
+  --primary:#52f756;
+  --on-primary:#24292e;
+  --accent:#52f756;
+  --font:"Pretendard";
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --container:1280px;
+  --cols:3;
+  --hero-bg:#24292e;
+  --on-hero:#d9e4ed;
+  --fs-hero:64.7px;
+  --fw-head:400;
+  --primary-hover:#48d94b;
+  --brand:"Rebellions";
+}
+.chip{background:#52f756;color:#24292e}

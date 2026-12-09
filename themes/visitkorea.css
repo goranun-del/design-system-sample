@@ -1,0 +1,12 @@
+/* Visit Korea, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f3f3fa; --surface-inv:#29292c;   /* canvas/global-gray-05/ink */
+  --text:#29292c; --text-sub:#58585f; --text-mute:#717171;   /* ink/foreground/muted */
+  --line:#e9e9f4; --line-strong:#949499;   /* border/carousel-border */
+  --primary:#236cf6; --primary-hover:#2061dd; --on-primary:#ffffff; --primary-soft:#f3f3fa;
+  --accent:#1f70ea;   /* banner-tourcard-bg */
+  --font:"Pretendard GOV","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:16px; --r-hero:16px;   /* card-sm/card */
+  --container:1280px; --header-h:90px;   /* 1280 콘텐츠, 90px 헤더 */
+  --brand:"Visit Korea";
+}

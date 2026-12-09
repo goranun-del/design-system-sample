@@ -1,0 +1,24 @@
+/* Spoqa, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f8fa;
+  --text:#292f33;
+  --text-sub:#434b4f;
+  --text-mute:#717d85;
+  --line:#e4e9ed;
+  --primary:#00ab6e;
+  --accent:#4c80f1;
+  --font:"Spoqa Han Sans Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px;
+  --r-md:10px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --btn-px:32px;
+  --hero-align:center;
+  --fs-hero:56px;
+  --fw-head:700;
+  --primary-hover:#009660;
+  --on-primary:#ffffff;
+  --brand:"Spoqa";
+}

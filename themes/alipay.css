@@ -1,0 +1,16 @@
+/* Alipay, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#F5F5F5;  /* canvas */
+  --surface:#FFFFFF;  /* surface */
+  --text:#000000;  /* foreground */
+  --text-sub:#333333;  /* nav */
+  --text-mute:#8997AD;  /* muted */
+  --line-strong:#999999;  /* input-border */
+  --primary:#1890FF;  /* primary */
+  --primary-hover:#1682e6;  /* derived from primary */
+  --on-primary:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:2px; --r-lg:8px; --r-hero:8px;
+  --header-h:60px;  /* top nav 60px */
+  --brand:"Alipay";
+}

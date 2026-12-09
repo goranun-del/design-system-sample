@@ -1,0 +1,22 @@
+/* Shinhan Card, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8f9fc;
+  --text:#101828;
+  --text-sub:#475467;
+  --text-mute:#667085;
+  --line:#e4e7ec;
+  --primary:#005df9;
+  --primary-soft:#ebf0ff;
+  --accent:#005df9;
+  --danger:#f44f4f;
+  --font:"Digital One Shinhan","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:20px;
+  --primary-hover:#0051db;
+  --on-primary:#ffffff;
+  --brand:"Shinhan Card";
+}

@@ -1,0 +1,16 @@
+/* catchtable CatchTable, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff3d00; /* brand-orange */
+  --primary-hover:#e03500; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-brand */
+  --text:#222222; /* title */
+  --text-sub:#666666; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f5; /* search-surface */
+  --line:#e4e4e4; /* control-border */
+  --accent:#ff3d00; /* primary */
+  --font:"Pretendard Std Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:8px; --r-hero:15px;
+  --brand:"CatchTable";
+}

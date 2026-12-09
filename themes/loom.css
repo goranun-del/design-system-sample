@@ -1,0 +1,24 @@
+/* Loom, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#101214;
+  --text-sub:#292a2e;
+  --text-mute:#7d818a;
+  --primary:#1868db;
+  --primary-hover:#0052cc;
+  --primary-soft:#e9f2fe;
+  --accent:#ff613d;
+  --font:"Charlie Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Charlie Display","Charlie Text";
+  --r-sm:9999px;
+  --r-md:16px;
+  --r-lg:24px;
+  --r-hero:24px;
+  --hero-bg:#e9f2fe;
+  --on-hero:#101214;
+  --hero-align:center;
+  --on-primary:#ffffff;
+  --brand:"Loom";
+}
+.chip{background:#ffffff}

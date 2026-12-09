@@ -1,0 +1,17 @@
+/* Goodoc, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f9f9fb;  /* surface */
+  --text:#31353f;  /* input-foreground */
+  --text-sub:#5d6474;  /* secondary-foreground */
+  --primary:#0073fa;  /* primary */
+  --primary-hover:#056be1;  /* primary-hover */
+  --primary-press:#115fd4;  /* primary-pressed */
+  --primary-soft:#f2f4f7;  /* search-hover */
+  --on-primary:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --header-h:81px;  /* --gnb-h */
+  --brand:"Goodoc";
+}

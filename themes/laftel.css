@@ -1,0 +1,15 @@
+/* Laftel */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#242537; /* canvas, surface */
+  --text:#121212; --text-sub:#121212; --text-mute:#8a8a8a; --line:#eeeeee; --line-strong:#eeeeee; /* foreground, muted, hairline */
+  --primary:#816bff; --primary-hover:#6e58ff; --primary-soft:#f0edff; --on-primary:#ffffff; /* accent-wash */
+  --link:#816bff; --accent:#816bff; --danger:#f16361; /* red-300 */
+  --hero-bg:#242537; --on-hero:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:40px; --fw-head:800; --ls-head:-0.02em;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --shadow:0 1px 0 0 #eeeeee; --shadow-sm:none; --header-h:64px; --btn-h:36px; --btn-px:14px;
+  --dur:0s;
+  --brand:"Laftel";
+}
+.chip{background:rgba(255,255,255,.12);color:#fff}

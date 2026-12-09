@@ -1,0 +1,26 @@
+/* sumup */
+:root{
+  --primary:#1e1c1c;
+  --primary-hover:#3f3a3a /* strong-hovered */;
+  --on-primary:#fbfbf9 /* canvas */;
+  --text:#1e1c1c /* foreground */;
+  --text-sub:#706464 /* text-subtle */;
+  --bg:#fbfbf9 /* canvas */;
+  --surface:#f5f4ed /* surface */;
+  --surface-2:#f0eee7 /* subtle-hovered */;
+  --primary-soft:#e8e6dc /* subtle-pressed */;
+  --line:#e3e2d6 /* border-subtle */;
+  --line-strong:#d0cdc3 /* border */;
+  --accent:#ff61f2 /* brand */;
+  --success:#3c7411;
+  --danger:#b13606;
+  --warning:#a65a03;
+  --font-head:"SumUp Black","SumUp Narrow",sans-serif;
+  --r-sm:4px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:24px /* xl */;
+  --header-h:64px /* --header-bar-height */;
+  --font:"SumUp Narrow","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"SumUp";
+}

@@ -1,0 +1,24 @@
+/* spoon */
+:root{
+  --primary:#FF5500;
+  --primary-hover:#E64D00;
+  --on-primary:#FFFFFF;
+  --text:#1A1A1A /* foreground */;
+  --text-sub:#333333 /* body */;
+  --text-mute:#767676 /* muted */;
+  --bg:#FFFFFF /* canvas */;
+  --surface:#FFFFFF;
+  --surface-2:#F2F2F2 /* surface */;
+  --line:#E5E5E5 /* hairline */;
+  --accent:#F23C5C /* accent-coral */;
+  --warning:#FFB300 /* accent-gift */;
+  --success:#22C55E;
+  --danger:#FF3B30 /* error */;
+  --r-sm:6px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --gap:12px /* card gutter */;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Spoon";
+}

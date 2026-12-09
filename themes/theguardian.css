@@ -1,0 +1,27 @@
+/* theguardian */
+:root{
+  --primary:#052962;
+  --primary-hover:#041f4a /* brand-dark */;
+  --on-primary:#ffffff;
+  --text:#121212 /* foreground */;
+  --text-sub:#707070 /* text-secondary */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6 /* surface */;
+  --surface-inv:#001536 /* brand-deepest */;
+  --line:#dcdcdc;
+  --line-strong:#bababa;
+  --link:#c70000;
+  --accent:#ffe500 /* highlight */;
+  --hero-bg:#052962;
+  --on-hero:#ffffff;
+  --font-head:"Guardian Headline",Georgia,serif;
+  --r-sm:1000px /* pill */;
+  --r-md:12px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --section-gap:40px /* between containers */;
+  --gap:24px /* within container */;
+  --font:"Guardian Text Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"The Guardian";
+}

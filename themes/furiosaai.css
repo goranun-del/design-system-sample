@@ -1,0 +1,12 @@
+/* FuriosaAI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#0b0b0b;   /* canvas/ink */
+  --text:#0b0b0b; --text-sub:#30343b; --text-mute:#87909e;   /* ink/form-ink/form-muted */
+  --line:#c0d0de; --line-strong:#c0d0de;   /* form-border */
+  --primary:#e21500; --primary-hover:#b91100; --on-primary:#ffffff;
+  --accent:#e21500; --danger:#942e1e;
+  --font:"ABC Favorit","Favorit","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:5px; --r-lg:10px; --r-hero:12px;
+  --header-h:72px; --btn-h:56px;   /* 72px 헤더, 필드 56px */
+  --brand:"FuriosaAI";
+}

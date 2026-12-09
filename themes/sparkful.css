@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap");
+/* Fourdesire */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f3f4f6; --surface-inv:#1f2937; /* canvas, surface, panel-dark */
+  --text:#374151; --text-sub:#4b5563; --text-mute:#6b7280; --line:#e5e7eb; --line-strong:#9ca3af; /* heading, body, muted, hairline, faint */
+  --primary:#2dd4bf; --primary-hover:#26b9a7; --primary-press:#1fa090; --primary-soft:#fffbeb; --on-primary:#ffffff; /* amber-glow */
+  --link:#55b67c; --accent:#fbbf24; /* walkr-green, gradient-start */
+  --hero-bg:linear-gradient(90deg,#fbbf24,#a3e635,#2dd4bf); --on-hero:#111827; --hero-align:center;
+  --font:"Montserrat","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:48px; --fs-xl:36px; --fw-head:700; --ls-head:-0.02em;
+  --r-sm:9999px; --r-md:12px; --r-lg:20px; --r-hero:24px;
+  --shadow:none; --shadow-sm:none; --btn-h:56px; --btn-px:28px; --section-gap:48px;
+  --dur:.24s;
+  --brand:"Fourdesire";
+}
+.chip{background:rgba(255,255,255,.6);color:#111827}

@@ -1,0 +1,11 @@
+/* Mailchimp */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --text:#231e15; --text-sub:#403b3b; --line:#bcbab6;
+  --primary:#ffe01b; --primary-hover:#e6c800; --primary-soft:#f5f5f5; --on-primary:#231e15;
+  --link:#004e56; --accent:#004e56; --font-head:"Means Web",Tally,Georgia,serif;
+  --hero-bg:#ffe01b; --on-hero:#231e15; --r-sm:3px; --r-md:16px; --r-lg:16px; --r-hero:16px;
+  --font:Tally,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Mailchimp";
+}
+.btn{border-radius:40px}
+.chip{background:rgba(255,255,255,.55)}

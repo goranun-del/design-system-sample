@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap");
+/* SqueezeBits */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f5; --surface-inv:#060211; /* canvas, surface, night */
+  --text:#09090b; --text-sub:#52525b; --text-mute:#71717a; --line:#e4e4e7; --line-strong:#d9d9d9; /* ink, body, muted, hairline, faint */
+  --primary:#cc5a16; --primary-hover:#b34e12; --primary-soft:#f8f6f1; --on-primary:#ffffff; /* surface-warm */
+  --link:#cc5a16; --accent:#ee781f; /* primary-bright */
+  --hero-bg:#060211; --on-hero:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif; --font-head:"IBM Plex Sans","Pretendard","Noto Sans KR",sans-serif;
+  --fw-head:600; --ls-head:-0.02em;
+  --r-sm:6px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --shadow:none; --shadow-sm:none; --btn-px:16px;
+  --dur:.22s;
+  --brand:"SqueezeBits";
+}
+.chip{background:rgba(255,255,255,.12);color:#fff}

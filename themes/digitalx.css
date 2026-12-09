@@ -1,0 +1,20 @@
+/* Digital X, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* background */
+  --surface:#ffffff;
+  --surface-2:#f3f4f9;  /* surface */
+  --text:#212530;  /* heading */
+  --text-sub:#41454f;  /* content */
+  --text-mute:#9fa5b0;  /* muted */
+  --line:#edeff6;  /* control-surface */
+  --primary:#ff5400;  /* primary */
+  --primary-hover:#e64b00;  /* primary-hover-declared */
+  --on-primary:#ffffff;
+  --accent:#0088ff;  /* exchange-blue */
+  --danger:#ff383c;  /* exchange-red */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --container:1200px;  /* 1200 span */
+  --header-h:68px;  /* fixed header 68 */
+  --brand:"Digital X";
+}

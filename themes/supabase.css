@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;700&display=swap");
+/* Supabase, DESIGN.md 토큰 매핑 (색 정보 적음) */
+:root{
+  --primary:#72e3ad;
+  --accent:#72e3ad;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Manrope","Inter";
+  --r-sm:6px;
+  --r-md:6px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --fs-hero:46px;
+  --fw-head:500;
+  --primary-hover:#64c798;
+  --on-primary:#ffffff;
+  --brand:"Supabase";
+}

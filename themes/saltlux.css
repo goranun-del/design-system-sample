@@ -1,0 +1,15 @@
+/* Saltlux */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f0f6fa; --surface-inv:#222222; /* canvas, surface, quick-menu-bg */
+  --text:#333333; --text-sub:#333333; --text-mute:#7f7f7f; --line:#f0f6fa; --line-strong:#aaaaaa; /* foreground, muted, carousel-bullet-bg */
+  --primary:#0097f6; --primary-hover:#0083d9; --primary-soft:#f0f6fa; --on-primary:#ffffff;
+  --link:#0097f6; --accent:#64ff9f; /* promotion-accent */
+  --hero-bg:#143043; --on-hero:#ffffff; --hero-align:center; /* clr-dark-navy */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:18px; --fs-xl:40px; --fw-head:600;
+  --r-sm:50px; --r-md:15px; --r-lg:20px; --r-hero:20px; /* pill, button, card */
+  --shadow:none; --shadow-sm:none; --container:1440px; --header-h:80px; --gap:20px; --btn-h:50px; --btn-px:28px;
+  --dur:.15s;
+  --brand:"Saltlux";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

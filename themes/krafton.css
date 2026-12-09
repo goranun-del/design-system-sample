@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap");
+/* krafton KRAFTON, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ffffff; /* panel */
+  --primary-hover:#e0e0e0; /* 계산(primary 어둡게) */
+  --on-primary:#000000; /* canvas */
+  --text:#ffffff; /* foreground */
+  --text-mute:#777777; /* muted */
+  --bg:#000000; /* canvas */
+  --surface:#000000; /* canvas */
+  --surface-2:#000000; /* canvas */
+  --line:#777777; /* muted */
+  --line-strong:#a2a2a2; /* language */
+  --primary-soft:#000000; /* canvas */
+  --accent:#f2a900; /* pubg-hover */
+  --surface-inv:#000000; /* canvas */
+  --font:"Noto Sans","Poppins","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --hero-bg:#ffffff; /* panel */
+  --on-hero:#000000;
+  --brand:"KRAFTON";
+}
+.btn{text-transform:uppercase}

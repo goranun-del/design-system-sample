@@ -1,0 +1,12 @@
+/* Finnair */
+:root{
+  --bg:#f6f5f3; --surface:#ffffff; --surface-2:#edebe6; --text:#0c0243; --text-sub:#6b688c; --text-mute:#9c99a3;
+  --line:#e2ded6; --line-strong:#84808c; --primary:#3772de; --primary-hover:#2f62c0; --primary-press:#5f8ee5; --primary-soft:#e1eafa; --on-primary:#ffffff;
+  --link:#3772de; --accent:#3772de; --success:#0a6e40; --warning:#f1cd73; --danger:#c92526;
+  --hero-bg:#0c0243; --on-hero:#ffffff;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --font:FinnairText,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Finnair";
+}
+.btn{border-radius:40px}
+.chip{background:rgba(255,255,255,.14)}

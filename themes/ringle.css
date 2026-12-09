@@ -1,0 +1,9 @@
+/* Ringle */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fbfbff; --surface-inv:#120968; --text:#242730; --text-sub:#4f545c; --text-mute:#6e737c;
+  --line:#e4e7f4; --primary:#3e00d9; --primary-hover:#1d0788; --primary-press:#120968; --primary-soft:#e4e7f4; --on-primary:#ffffff;
+  --link:#1170ff; --accent:#5442fb; --danger:#e80023; --info:#1170ff;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:24px;
+  --font:"Pretendard JP","Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Ringle";
+}

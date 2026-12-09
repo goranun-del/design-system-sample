@@ -1,0 +1,11 @@
+/* NVIDIA */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#000000; --text-sub:#757575; --text-mute:#898989; --line-strong:#a7a7a7;
+  --primary:#76b900; --primary-hover:#bff230; --primary-soft:#e9f5cc; --on-primary:#000000; --surface-inv:#1a1a1a;
+  --link:#0046a4; --accent:#76b900; --success:#3f8500; --warning:#ef9100; --danger:#e52020; --info:#0046a4;
+  --hero-bg:#1a1a1a; --on-hero:#ffffff;
+  --r-sm:2px; --r-md:2px; --r-lg:2px; --r-hero:2px;
+  --font:NVIDIA-EMEA,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"NVIDIA";
+}
+.chip{background:rgba(255,255,255,.14)}

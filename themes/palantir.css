@@ -1,0 +1,10 @@
+/* Palantir Blueprint */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#1c2127; --text-sub:#5f6b7c;
+  --primary:#2d72d2; --primary-hover:#215db0; --on-primary:#ffffff; --link:#215db0; --accent:#2d72d2;
+  --hero-bg:#111418; --on-hero:#ffffff; --surface-inv:#111418;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --font:-apple-system,"Segoe UI","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Palantir Blueprint";
+}
+.chip{background:rgba(255,255,255,.12);border-radius:30px}

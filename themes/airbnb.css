@@ -1,0 +1,12 @@
+/* Airbnb, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f2f2; --surface-inv:#222222;   /* canvas/surface */
+  --text:#222222; --text-sub:#6a6a6a; --text-mute:#c1c1c1;   /* foreground/secondary/disabled */
+  --line:#dddddd; --line-strong:#dddddd;   /* divider */
+  --primary:#ff385c; --primary-hover:#e00b41; --on-primary:#ffffff; --primary-soft:#f2f2f2;
+  --accent:#ff385c;
+  --font:"Airbnb Cereal VF","Cereal","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:12px; --r-hero:32px;   /* control/card/search */
+  --shadow:none; --shadow-sm:none;   /* 흰 여백과 중립 면으로 위계 */
+  --brand:"Airbnb";
+}

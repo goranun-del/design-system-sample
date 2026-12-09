@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+/* crowdworks : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f9fafb;
+  --surface:#ffffff;
+  --surface-2:#f5f9ff;
+  --text:#353d48;
+  --text-sub:#617084;
+  --text-mute:#cfd4da;
+  --line:#ecedf0;
+  --primary:#006ab6;
+  --primary-hover:#004980;
+  --primary-soft:#e3f2fb;
+  --on-primary:#ffffff;
+  --link:#004980;
+  --accent:#f26731;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:24px;
+  --danger:#c92b36; --success:#177835; --warning:#8f6c00; --info:#0467a2; --line-strong:#afb7c1;
+  --brand:"CrowdWorks";
+}

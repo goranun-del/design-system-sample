@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* nota */
+:root{
+  --primary:#3264f0;
+  --on-primary:#ffffff;
+  --text:#101218 /* ink */;
+  --text-mute:#aaaaaa /* muted */;
+  --bg:#ffffff /* white */;
+  --surface:#ffffff;
+  --surface-2:#f6f6f8 /* surface */;
+  --surface-inv:#252a39 /* navy */;
+  --line:#ececf1 /* hairline */;
+  --line-strong:#cccccc /* border */;
+  --accent:#3264f0;
+  --hero-bg:#101218 /* full-width dark hero */;
+  --on-hero:#ffffff;
+  --r-sm:4px /* control */;
+  --r-md:8px /* slider */;
+  --r-lg:10px /* card */;
+  --r-hero:10px;
+  --btn-px:30px;
+  --primary-hover:#2c58d3;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Nota AI";
+}

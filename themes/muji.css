@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* muji MUJI, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#7f0019; /* brand */
+  --primary-hover:#6f0016; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#3c3c43; /* foreground */
+  --text-sub:#6d6d72; /* gray-700 */
+  --text-mute:#9d9da0; /* gray-500 */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f5; /* gray-100 */
+  --line:#ebebec; /* gray-200 */
+  --line-strong:#d8d8d9; /* gray-300 */
+  --primary-soft:#f4eede; /* kinari */
+  --accent:#dd0c14; /* red */
+  --danger:#dd0c14; /* red */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --brand:"MUJI";
+}

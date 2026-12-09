@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap");
+/* Gaudio Lab, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f0f9ff;
+  --surface-inv:#1e1e1f;
+  --text:#111214;
+  --text-mute:#9ca3af;
+  --line:#d6d6d6;
+  --primary:#00b7ff;
+  --on-primary:#fafafa;
+  --accent:#12354e;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Poppins","Roboto";
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:6px;
+  --r-hero:6px;
+  --hero-bg:#12354e;
+  --on-hero:#ffffff;
+  --primary-hover:#00a1e0;
+  --brand:"Gaudio Lab";
+}
+.chip{background:#1e1e1f}

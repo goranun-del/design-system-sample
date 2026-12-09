@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* payhere Payhere, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0077fe; /* primary */
+  --primary-hover:#0068df; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* ink */
+  --text-sub:#5f6976; /* body-muted */
+  --text-mute:#919ba5; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f8fa; /* surface */
+  --line:#e2e8ee; /* line */
+  --line-strong:#c1cad2; /* inactive */
+  --accent:#f96eae; /* badge-event */
+  --danger:#ff5b46; /* badge-hot */
+  --surface-inv:#1c2638; /* navy */
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:24px;
+  --brand:"Payhere";
+}

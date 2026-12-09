@@ -1,0 +1,19 @@
+/* Supertone, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#090909;  /* canvas */
+  --surface:#161615;  /* surface-dark */
+  --surface-2:#1c1c1c;  /* surface-darker */
+  --text:#f0f0f0;  /* light */
+  --text-sub:#cccccc;  /* chip-grey */
+  --text-mute:#909090;  /* muted */
+  --line:#2b2b2b;  /* cta-ink */
+  --primary:#227cff;  /* accent-blue */
+  --primary-hover:#305dff;  /* accent-blue-deep */
+  --primary-soft:#1c1c1c;  /* surface-darker */
+  --on-primary:#ffffff;
+  --accent:#94fb4d;  /* lime */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:8px; --r-lg:30px; --r-hero:30px;
+  
+  --brand:"Supertone";
+}

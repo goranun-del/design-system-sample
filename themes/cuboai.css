@@ -1,0 +1,15 @@
+/* Cubo Ai */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ebebef; --surface-inv:#4b4b4b; /* canvas, surface, ink */
+  --text:#4b4b4b; --text-sub:#6d6d6d; --text-mute:#9a9a9a; --line:#dedede; --line-strong:#dddddd; /* ink, ink-soft, muted, hairline, surface-deep */
+  --primary:#5be3d3; --primary-hover:#24cdb9; --primary-press:#1fb8a5; --primary-soft:#e9f4f3; --on-primary:#4b4b4b; /* primary, primary-deep, mint-faint */
+  --link:#24cdb9; --accent:#ff8784; --warning:#ffb516; --info:#4cc3e5; /* coral, amber, sky */
+  --hero-bg:#5be3d3; --on-hero:#4b4b4b; --hero-align:center;
+  --font:"museo-sans-rounded","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:40px; --fs-xl:32px; --fw-head:600; --ls-head:0;
+  --r-sm:50px; --r-md:12px; --r-lg:12px; --r-hero:50px;
+  --shadow:0 4px 6px rgba(0,0,0,.08); --btn-h:48px; --input-h:52px; --btn-px:20px; --section-gap:64px;
+  --dur:.22s;
+  --brand:"Cubo Ai";
+}
+.chip{background:rgba(255,255,255,.55);color:#4b4b4b}

@@ -1,0 +1,9 @@
+/* Munpia */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --text:#121212; --text-sub:#454545; --text-mute:#757575;
+  --line:#ebebeb; --line-strong:#dedede; --primary:#2882f5; --primary-hover:#0f57b3; --primary-soft:#ecf4fe; --on-primary:#ffffff;
+  --link:#2882f5; --accent:#fa7000;
+  --r-sm:6px; --r-md:8px; --r-lg:10px; --r-hero:14px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Munpia";
+}

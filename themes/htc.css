@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+TC:wght@400;500&display=swap");
+/* HTC, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f4f4f4;
+  --text:#4a4a4a;
+  --text-mute:#9b9b9b;
+  --primary:#4bd6b8;
+  --primary-hover:#30b397;
+  --on-primary:#f8f9fa;
+  --accent:#a0d4c8;
+  --font:"Montserrat","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:30px;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --header-h:54px;
+  --brand:"HTC";
+}

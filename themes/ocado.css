@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap");
+/* Ocado, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --surface-2:#e9e4ed; --surface-inv:#2e004d;   /* background/canvas/primary-surface/primary-ink */
+  --text:#2d333a; --text-sub:#4c5157; --text-mute:#96999c;   /* foreground/placeholder/disabled */
+  --line:#e6ecf0; --line-strong:#c9bcd3;   /* decoration/primary-surface-hover */
+  --primary:#4d216d; --primary-hover:#240b3d; --on-primary:#ffffff; --primary-soft:#e9e4ed;
+  --accent:#f1c500; --danger:#9e171c; --success:#116623; --warning:#bd5407;   /* action */
+  --font:"Source Sans Pro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:20px;   /* default/lg/pill */
+  --brand:"Ocado";
+}

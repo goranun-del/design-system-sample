@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* hatena Hatena, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#00a0f0; /* primary */
+  --primary-hover:#0086d6; /* primary-dark */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#111111; /* foreground */
+  --text-sub:#666666; /* text-secondary */
+  --text-mute:#999999; /* text-muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#eaeaea; /* surface */
+  --line:#eaeaea; /* surface */
+  --line-strong:#cccccc; /* surface-pressed */
+  --accent:#ff2d32; /* attention */
+  --danger:#ff2d32; /* attention */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:16px;
+  --brand:"Hatena";
+}

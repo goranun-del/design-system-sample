@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* thsr : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#333333;
+  --text-sub:#666666;
+  --primary:#ca4f0f;
+  --primary-hover:#b1450d;
+  --on-primary:#ffffff;
+  --accent:#ca4f0f;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:3px; --r-lg:5px; --r-hero:0px;
+  --shadow:none;
+  --brand:"Taiwan High Speed Rail";
+}

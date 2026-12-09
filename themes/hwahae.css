@@ -1,0 +1,19 @@
+/* hwahae Hwahae, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#000000; /* ink */
+  --primary-hover:#000000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-media */
+  --text:#000000; /* ink */
+  --text-sub:#3d3d3d; /* label */
+  --text-mute:#999999; /* faint */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f7f7f7; /* surface */
+  --line:#e8e8e8; /* hairline */
+  --primary-soft:#ebf5ff; /* info-tint */
+  --accent:#82e6e6; /* award-accent */
+  --link:#3750be; /* info-ink */
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --brand:"Hwahae";
+}

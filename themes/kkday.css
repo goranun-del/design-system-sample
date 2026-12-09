@@ -1,0 +1,9 @@
+/* KKday */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1f4f8; --text:#212121; --text-sub:#727272; --text-mute:#9c9da0;
+  --line:#e6e9ed; --line-strong:#d5d6db; --primary:#1ab6c1; --primary-hover:#13a3b6; --primary-press:#03748a; --primary-soft:#f0fafb; --on-primary:#ffffff;
+  --link:#068b9f; --accent:#ffb400; --danger:#e65f50; --warning:#f5b53d;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:16px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"KKday";
+}

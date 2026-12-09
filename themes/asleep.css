@@ -1,0 +1,22 @@
+/* asleep : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#222222;
+  --text-sub:#333333;
+  --text-mute:#444e57;
+  --primary:#2a75fc;
+  --primary-hover:#2466dd;
+  --on-primary:#ffffff;
+  --link:#3a61f2;
+  --accent:#3a61f2;
+  --hero-bg:#121212;
+  --on-hero:#ffffff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:20px; --r-hero:20px;
+  --info:#118cfd; --hero-align:center; --fs-hero:52px;
+  --brand:"Asleep";
+}
+#s-hero,.hero{text-align:center}
+.hero .search{margin:0 auto}
+.btn{border-radius:999px}

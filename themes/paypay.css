@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* PayPay, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7;   /* canvas/surface */
+  --text:#242323; --text-sub:#606060; --text-mute:#606060;   /* foreground/muted */
+  --line:#d8d8d8; --line-strong:#d8d8d8;   /* campaign-border */
+  --primary:#ff0033; --primary-hover:#e00030; --on-primary:#ffffff;
+  --accent:#3895ff; --link:#3895ff;   /* action */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:0px; --r-hero:0px;   /* action/none */
+  --brand:"PayPay";
+}

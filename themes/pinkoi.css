@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* pinkoi : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f7f7f8;
+  --surface:#ffffff;
+  --surface-2:#f7f7f8;
+  --text:#202026;
+  --text-sub:#39393e;
+  --text-mute:#66666a;
+  --line:#e5e5e6;
+  --primary:#10567b;
+  --primary-hover:#064162;
+  --primary-press:#003354;
+  --on-primary:#ffffff;
+  --link:#2e90b7;
+  --accent:#f16c5d;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --line-strong:#d3d3d5; --container:1200px;
+  --brand:"Pinkoi";
+}

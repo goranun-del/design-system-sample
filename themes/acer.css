@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap");
+/* Acer, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8f8f8;
+  --text:#222222;
+  --text-sub:#474747;
+  --primary:#80c343;
+  --primary-hover:#40810c;
+  --accent:#40810c;
+  --font:"Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:24px;
+  --r-md:24px;
+  --r-lg:24px;
+  --r-hero:24px;
+  --on-primary:#ffffff;
+  --brand:"Acer";
+}

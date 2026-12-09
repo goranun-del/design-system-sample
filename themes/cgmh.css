@@ -1,0 +1,20 @@
+/* cgmh */
+:root{
+  --primary:#f68825;
+  --on-primary:#ffffff;
+  --text:#212529 /* foreground */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6 /* news-surface */;
+  --surface-inv:#261c12 /* footer-base */;
+  --accent:#443424 /* footer */;
+  --text-mute:#838383 /* location-badge */;
+  --r-sm:30px /* action */;
+  --r-md:5px /* select */;
+  --r-lg:0px;
+  --r-hero:0px;
+  --header-h:92px /* fixed header */;
+  --primary-hover:#d87720;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Chang Gung Memorial Hospital";
+}

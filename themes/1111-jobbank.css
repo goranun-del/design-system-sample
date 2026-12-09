@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* 1111 Job Bank */
+:root{
+  --bg:#f5f8ff; --surface:#ffffff; --surface-2:#f8f9fa; --surface-inv:#212529; /* home-blue-background, canvas, surface, strong-ink */
+  --text:#212529; --text-sub:#495057; --line:#e9ecef; --line-strong:#ced4da; /* strong-ink, foreground, filter-hover, line */
+  --primary:#2066ec; --primary-hover:#1e5fdb; --primary-press:#1b57ca; --primary-soft:#e9ecef; --on-primary:#ffffff;
+  --link:#0f47b8; --accent:#cf2323; --info:#1a66ff; /* job-title, home-red, home-blue */
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:18px; --fw-med:500;
+  --r-sm:8px; --r-md:10px; --r-lg:16px; --r-hero:16px; /* control, filter, card */
+  --shadow:0 0 1px rgba(33,37,41,.2),0 2px 16px rgba(33,37,41,.08);
+  --container:1320px; --header-h:64px; --cols:4; --btn-h:40px; --input-h:40px;
+  --dur:.3s; --ease:cubic-bezier(.4,0,.2,1);
+  --brand:"1111 Job Bank";
+}

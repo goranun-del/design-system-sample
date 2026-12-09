@@ -1,0 +1,13 @@
+/* Ably, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fff2ea;   /* canvas/team-accent-surface */
+  --text:#1f1f1f; --text-sub:#5b5b5b; --text-mute:#777777;   /* foreground/seller-body/consumer-secondary */
+  --line:#e5e7eb; --line-strong:#dddddd;   /* platform-border/consumer-border */
+  --primary:#ff5160; --primary-hover:#db3b57; --on-primary:#ffffff; --primary-soft:#fff2ea;
+  --accent:#ff5160;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:20px; --r-lg:12px; --r-hero:24px;   /* corporate-control/consumer-action/pill */
+  --shadow:0 4px 48px rgba(0,0,0,.08);   /* corporate-card */
+  --btn-h:48px; --ls-head:-0.3px;
+  --brand:"Ably";
+}

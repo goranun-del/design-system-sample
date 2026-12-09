@@ -1,0 +1,14 @@
+/* Woori Bank */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#000000; /* canvas, foreground */
+  --text:#000000; --text-sub:#333333; --text-mute:#7f7f7f; --line:#dddddd; --line-strong:#cccccc; /* foreground, foreground-secondary, muted, footer-divided-link border, input border */
+  --primary:#0083ca; --primary-hover:#0067ac; --primary-press:#0067ac; --on-primary:#ffffff; /* brand-blue, brand-deep-blue */
+  --link:#0067ac; --accent:#20c4f4; /* brand-light-blue */
+  --hero-bg:#0082cd; --on-hero:#ffffff; /* home-quick-tile */
+  --font:"Malgun Gothic","Noto Sans KR","Pretendard",system-ui,sans-serif;
+  --fs-sm:13px; --fs-md:14px; --fs-xl:24px; --fw-head:700; --ls-head:-0.04em;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:none; --shadow-sm:none; --btn-h:40px;
+  --brand:"Woori Bank";
+}
+.chip{background:rgba(255,255,255,.2);color:#fff}

@@ -1,0 +1,8 @@
+/* Elice */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#191f28; --text-sub:#343e4b; --text-mute:#66717e; --line:#e9ebf0;
+  --primary:#212121; --primary-hover:#000000; --on-primary:#ffffff; --link:#2f5efb; --accent:#7353ea; --success:#1b5e20; --info:#2f5efb;
+  --r-sm:8px; --r-md:12px; --r-lg:24px; --r-hero:24px;
+  --font:"Elice DX Neolli","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Elice";
+}

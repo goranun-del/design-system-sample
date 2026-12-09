@@ -1,0 +1,8 @@
+/* SBI Securities */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f7fa; --text:#092987; --text-sub:#5c687a; --line:#c3cddb;
+  --primary:#092987; --primary-hover:#061d63; --primary-soft:#eaf0f6; --on-primary:#ffffff; --link:#1061d7; --accent:#e5004c; --info:#1061d7;
+  --r-sm:6px; --r-md:5px; --r-lg:6px; --r-hero:0px; --shadow:none;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"SBI Securities";
+}

@@ -1,0 +1,21 @@
+/* Kurly, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;
+  --text:#333333;
+  --text-sub:#464c52;
+  --text-mute:#999999;
+  --line:#dfe4eb;
+  --primary:#5f0080;
+  --accent:#5f0080;
+  --font:"Pretendard";
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --shadow:none;
+  --primary-hover:#530070;
+  --on-primary:#ffffff;
+  --brand:"Kurly";
+}

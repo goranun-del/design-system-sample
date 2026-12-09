@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;700;900&display=swap");
+/* hkairport : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f6f1ef;
+  --surface:#ffffff;
+  --surface-2:#f6f1ef;
+  --text:#000000;
+  --line:#f6f1ef;
+  --primary:#3d51e4;
+  --primary-hover:#2a47b1;
+  --primary-soft:#f6f1ef;
+  --on-primary:#ffffff;
+  --accent:#f25144;
+  --font:"Roboto Condensed","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --warning:#ffaa00; --shadow:none;
+  --brand:"HK Airport";
+}

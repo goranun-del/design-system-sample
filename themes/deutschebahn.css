@@ -1,0 +1,19 @@
+/* deutschebahn */
+:root{
+  --primary:#ec0016;
+  --primary-hover:#c50014;
+  --on-primary:#ffffff;
+  --text:#282d37 /* foreground */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f0f3f5 /* field */;
+  --line:#d7dce1 /* border */;
+  --accent:#d96000;
+  --surface-inv:#16181b /* ink-strong */;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:12px /* pill */;
+  --r-hero:4px;
+  --font:"DB Screen Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Deutsche Bahn";
+}

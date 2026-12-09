@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap");
+/* google Google, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#1a73e8; /* primary */
+  --primary-hover:#1665cc; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#3c4043; /* foreground */
+  --text-mute:#5f6368; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --line:#dadce0; /* outline */
+  --accent:#1a73e8; /* primary */
+  --font:"Google Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:24px; --r-hero:24px;
+  --hero-bg:#ffffff; /* canvas */
+  --hero-align:center; /* 중앙 정렬 검색 */
+  --on-hero:#3c4043;
+  --brand:"Google";
+}
+.hero{border:1px solid var(--line)} .chip{background:#f1f3f4}

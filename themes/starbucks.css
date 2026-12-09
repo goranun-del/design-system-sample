@@ -1,0 +1,11 @@
+/* Starbucks */
+:root{
+  --bg:#f2f0eb; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#1e3932; --text:#1e1e1e; --text-sub:#4a4a4a; --text-mute:#8c8c8c;
+  --line:#e8e8e8; --line-strong:#d4d4d4; --primary:#00704a; --primary-hover:#1e3932; --primary-soft:#d4e9e2; --on-primary:#ffffff;
+  --link:#00704a; --accent:#cba258; --success:#00754a; --danger:#e75b52;
+  --hero-bg:#1e3932; --on-hero:#ffffff; --r-sm:4px; --r-md:16px; --r-lg:20px; --r-hero:20px;
+  --font:"SoDo Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Starbucks";
+}
+.btn{border-radius:9999px}
+.chip{background:rgba(255,255,255,.14)}

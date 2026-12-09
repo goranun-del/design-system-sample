@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Shiftee */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f7fb; --text:#1e1f21; --text-sub:#464a52; --text-mute:#969faa;
+  --line:#ced4da; --line-strong:#c2cad5; --primary:#004dc1; --primary-hover:#0a2864; --primary-press:#0062cc; --primary-soft:#dcedfd; --on-primary:#ffffff;
+  --link:#0575e6; --accent:#0575e6; --hero-bg:#074499; --on-hero:#e7ecf7;
+  --r-sm:3px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --font:Inter,"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Shiftee";
+}
+.chip{background:rgba(255,255,255,.14)}

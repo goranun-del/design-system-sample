@@ -1,0 +1,18 @@
+/* igaworks IGAWorks, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#1a1d23; /* primary */
+  --primary-hover:#16191e; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1a1d23; /* primary */
+  --text-sub:#373f49; /* body */
+  --text-mute:#4f5864; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f2f5f8; /* surface */
+  --line:#e5e7eb; /* hairline */
+  --accent:#3464f4; /* accent-blue */
+  --danger:#ef4343; /* accent-red */
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --brand:"IGAWorks";
+}

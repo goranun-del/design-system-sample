@@ -1,0 +1,12 @@
+/* Hogangnono, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f9f9f9; --surface:#ffffff; --surface-2:#f3f3f3;   /* canvas/white/surface-chip */
+  --text:#333333; --text-sub:#4f4f4f; --text-mute:#6e6e6e;   /* heading/body/caption */
+  --line:#e5e5e5; --line-strong:#b3b3b3;   /* border/muted */
+  --primary:#584de4; --primary-hover:#4337de; --on-primary:#ffffff; --primary-soft:#f3f4fc;   /* price-accent/primary-tint */
+  --accent:#4d55b2; --info:#3e8ce8; --success:#3dab6a; --danger:#ee3a3a;   /* primary-nav */
+  --font:"Pretendard","Apple SD Gothic Neo","NanumGothic",sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:12px; --r-hero:12px;
+  --container:1200px; --cols:3;
+  --brand:"Hogangnono";
+}

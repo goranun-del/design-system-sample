@@ -1,0 +1,18 @@
+/* Cal.com, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;  /* surface-alt */
+  --text:#242424;  /* foreground */
+  --text-mute:#898989;  /* muted */
+  --primary:#242424;  /* primary */
+  --primary-hover:#111111;  /* primary-hover */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#0099ff;  /* link */
+  --accent:#0099ff;  /* link */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:16px;
+  --section-gap:80px;  /* section 80-96 */
+  --focus-ring:0 0 0 3px #3b82f6;  /* focus-ring */
+  --brand:"Cal.com";
+}

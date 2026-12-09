@@ -1,0 +1,14 @@
+/* Kakao Games, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;  /* ink */
+  --text-mute:#898989;  /* footer-muted */
+  --primary:#000000;  /* ink */
+  --primary-hover:#333333;  /* derived from primary */
+  --on-primary:#ffffff;  /* hero-on-dark */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:4px; --r-hero:4px;
+  
+  --brand:"Kakao Games";
+}

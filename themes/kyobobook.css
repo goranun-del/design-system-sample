@@ -1,0 +1,18 @@
+/* kyobobook : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f2f2f2;
+  --text:#000000;
+  --text-sub:#595959;
+  --text-mute:#767676;
+  --line:#eaeaea;
+  --primary:#5055b1;
+  --primary-hover:#2c307c;
+  --on-primary:#ffffff;
+  --accent:#474c98;
+  --font:"Pretendard","Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:24px;
+  --line-strong:#d5d5d5; --success:#2a760c;
+  --brand:"Kyobo Book Centre";
+}

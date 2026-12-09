@@ -1,0 +1,8 @@
+/* Nissan */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f6f6; --text:#343434; --text-sub:#666666; --text-mute:#c1c1c1;
+  --line:#cccccc; --primary:#c3002f; --primary-hover:#920023; --primary-soft:#eeeeee; --on-primary:#ffffff; --link:#c3002f; --accent:#c3002f; --info:#5485f0;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px; --shadow:none;
+  --font:ShinGoPro-Regular,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Nissan";
+}

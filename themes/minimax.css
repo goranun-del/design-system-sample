@@ -1,0 +1,17 @@
+/* minimax MiniMax, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#181e25; /* action-dark */
+  --primary-hover:#151a20; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* action-on-dark */
+  --text:#18181b; /* ink */
+  --text-sub:#45515e; /* secondary-text */
+  --text-mute:#86909c; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f5; /* surface */
+  --line:#e5e7eb; /* border */
+  --accent:#7659fa; /* audio-accent */
+  --font:"MiSans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:32px;
+  --brand:"MiniMax";
+}

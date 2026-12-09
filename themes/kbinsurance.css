@@ -1,0 +1,16 @@
+/* KB Insurance */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f4f6; --surface-inv:#333333; /* canvas, muted-card, action-label */
+  --text:#000000; --text-sub:#666666; --text-mute:#666666; --line:#d9d9d9; --line-strong:#d9d9d9; /* heading, foreground, border */
+  --primary:#ffdb40; --primary-hover:#f2cc2b; --primary-press:#e0bb1f; --primary-soft:#fff2ae; --on-primary:#333333; /* primary, service-panel */
+  --link:#3f5684; --accent:#3f5684; --success:#3f845b; --info:#3f5684; /* blue-action, green-action */
+  --hero-bg:#ffdb40; --on-hero:#333333;
+  --font:"Noto Sans KR","Pretendard",system-ui,sans-serif;
+  --fs-sm:13px; --fs-md:15px; --fs-lg:18px; --fw-head:500;
+  --r-sm:4px; --r-md:10px; --r-lg:20px; --r-hero:20px; /* action, service-card, card */
+  --shadow:none; --shadow-sm:none; --container:990px; --btn-h:34px; --btn-px:10px; --gap:20px;
+  --dur:.2s; --ease:ease-out;
+  --brand:"KB Insurance";
+}
+.chip{background:#fff2ae;color:#333}
+.card:hover{transform:translateY(-4px)}

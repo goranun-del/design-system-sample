@@ -1,0 +1,20 @@
+/* fujitsu Fujitsu, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ea0000; /* brand-red */
+  --primary-hover:#cd0000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* foreground */
+  --text-sub:#333333; /* gray-1 */
+  --text-mute:#6d6e70; /* gray-background */
+  --bg:#ffffff; /* background */
+  --surface:#ffffff; /* background */
+  --surface-2:#efefef; /* surface */
+  --line:#dcdcdc; /* border */
+  --line-strong:#c6c6c0; /* gray-5 */
+  --primary-soft:#fde5e5; /* red-tint */
+  --accent:#2400b0; /* blue */
+  --link:#0000ee; /* link */
+  --font:"FujitsuInfinityPro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:6px; --r-lg:6px; --r-hero:30px;
+  --brand:"Fujitsu";
+}

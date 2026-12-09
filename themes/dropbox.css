@@ -1,0 +1,13 @@
+/* Dropbox, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f7f5f2; --surface:#ffffff; --surface-2:#eee9e2; --surface-inv:#1e1919;   /* canvas/surface-white/sand/graphite */
+  --text:#1e1919; --text-sub:#716b61; --text-mute:#716b61;   /* graphite/muted */
+  --line:#eee9e2; --line-strong:#eee9e2;
+  --primary:#0061fe; --primary-hover:#0057e0; --on-primary:#f7f5f2;
+  --accent:#fa551e;   /* sunset */
+  --font:"Atlas Grotesk","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Sharp Grotesk","Atlas Grotesk","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --header-h:72px; --section-gap:72px; --btn-px:24px;   /* 72px 헤더, 72px 섹션 */
+  --brand:"Dropbox";
+}

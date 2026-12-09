@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Noto+Sans:wght@400;500;700&display=swap");
+/* Gogolook, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#262626;
+  --text-sub:#2c3e50;
+  --primary:#0cd25f;
+  --primary-hover:#05f067;
+  --on-primary:#262626;
+  --primary-soft:#e6faef;
+  --accent:#f53f90;
+  --font:"Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Nunito","Noto Sans";
+  --r-sm:100px;
+  --r-md:40px;
+  --r-lg:40px;
+  --r-hero:40px;
+  --hero-bg:#e6faef;
+  --on-hero:#262626;
+  --hero-align:center;
+  --brand:"Gogolook";
+}
+.chip{background:#ffffff}

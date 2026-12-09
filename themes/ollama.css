@@ -1,0 +1,14 @@
+/* Ollama */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#262626; /* canvas, action */
+  --text:#000000; --text-sub:#737373; --text-mute:#737373; --line:#e5e7eb; --line-strong:#d4d4d4; /* ink, muted, hairline, outline */
+  --primary:#262626; --primary-hover:#000000; --on-primary:#ffffff; /* action */
+  --link:#000000; --accent:#737373;
+  --hero-bg:#262626; --on-hero:#ffffff;
+  --font:ui-sans-serif,system-ui,"Pretendard","Noto Sans KR",sans-serif;
+  --fs-md:16px; --fs-xl:30px; --fw-head:500; --ls-head:-0.01em;
+  --r-sm:9999px; /* full */
+  --shadow:none; --shadow-sm:none; --btn-px:16px;
+  --brand:"Ollama";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

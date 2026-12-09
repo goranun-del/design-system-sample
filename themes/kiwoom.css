@@ -1,0 +1,15 @@
+/* Kiwoom Securities */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#181949; /* canvas, navy */
+  --text:#111111; --text-sub:#666666; --text-mute:#777777; --line:#fde7f2; --line-strong:#fbd5e6; /* foreground, muted, secondary, badge-surface, contest-surface */
+  --primary:#e6367e; --primary-hover:#cc2d6e; --primary-press:#b3265f; --primary-soft:#fde7f2; --on-primary:#ffffff;
+  --link:#ee137b; --accent:#ee137b; /* navigation-accent */
+  --hero-bg:#181949; --on-hero:#ffffff;
+  --font:"Spoqa Han Sans Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:19px; --fw-head:700;
+  --r-sm:0px; --r-md:0px; --r-lg:30px; --r-hero:0px; /* none, contest */
+  --shadow:5px 0 10px rgba(0,0,0,.05); --shadow-sm:none; --header-h:81px;
+  --dur:0s;
+  --brand:"Kiwoom Securities";
+}
+.chip{background:#fde7f2;color:#e6367e}

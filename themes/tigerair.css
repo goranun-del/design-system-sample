@@ -1,0 +1,14 @@
+/* Tigerair Taiwan */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --surface-inv:#4a4a4a; /* canvas, surface, foreground */
+  --text:#4a4a4a; --text-sub:#4a4a4a; --text-mute:#8c8c8c; --line:#e6e7e8; --line-strong:#e6e7e8; /* foreground, muted, divider */
+  --primary:#faa836; --primary-hover:#ffc233; --primary-press:#e09420; --primary-soft:#f4f4f4; --on-primary:#ffffff; /* action-hover */
+  --link:#faa836; --accent:#ffc233;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-md:14px; --fw-head:700;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:0 1px 3px rgba(0,0,0,.2),0 1px 1px rgba(0,0,0,.14); --shadow-sm:none;
+  --header-h:58px; --btn-h:40px; --btn-px:32px;
+  --dur:.3s;
+  --brand:"Tigerair Taiwan";
+}

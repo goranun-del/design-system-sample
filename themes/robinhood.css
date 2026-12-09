@@ -1,0 +1,13 @@
+/* Robinhood, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --surface-inv:#0e0e0e;   /* canvas/gray-50/canvas-dark */
+  --text:#1b1b1b; --text-sub:#6b6b6b; --text-mute:#8c8c8c;   /* ink/gray-600/gray-500 */
+  --line:#e0e0e0; --line-strong:#a8a8a8;   /* gray-200/400 */
+  --primary:#00c805; --primary-hover:#00b004; --on-primary:#0e0e0e; --primary-soft:#e6fbe9;   /* primary-tint */
+  --accent:#00c805; --danger:#ff5000; --warning:#ffb000; --info:#2e6ff2;   /* loss */
+  --hero-bg:#0e0e0e; --on-hero:#ffffff;
+  --font:"Capsule Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:20px; --r-hero:20px;
+  --section-gap:96px;
+  --brand:"Robinhood";
+}

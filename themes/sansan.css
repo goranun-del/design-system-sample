@@ -1,0 +1,20 @@
+/* sansan : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f7f8fa;
+  --text:#1a1a1a;
+  --text-sub:#4a5159;
+  --text-mute:#9aa1aa;
+  --line:#e1e4e8;
+  --primary:#E60012;
+  --primary-hover:#cc0010;
+  --primary-soft:#fdecec;
+  --on-primary:#ffffff;
+  --link:#0a6ebd;
+  --accent:#f5821f;
+  --font:"Hiragino Kaku Gothic ProN","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:12px; --r-hero:12px;
+  --container:1120px; --danger:#d32f2f; --success:#2e9e5b; --warning:#f5a623; --info:#0a6ebd;
+  --brand:"Sansan";
+}

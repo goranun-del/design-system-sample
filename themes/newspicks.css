@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* newspicks NewsPicks, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#146af5; /* accent */
+  --primary-hover:#0032ca; /* accent-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#222222; /* foreground */
+  --text-mute:#a3a3a3; /* disabled */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f0faf5; /* premium-surface */
+  --line:#e6e6e6; /* palette-gray-100 */
+  --primary-soft:#ebf3ff; /* accent-surface */
+  --accent:#00b357; /* premium */
+  --danger:#de3535; /* caution */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:20px;
+  --brand:"NewsPicks";
+}

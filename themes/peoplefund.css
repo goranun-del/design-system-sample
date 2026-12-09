@@ -1,0 +1,21 @@
+/* PeopleFund, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f8f8f8;  /* section-bg */
+  --text:#2e2e2e;  /* ink-secondary */
+  --text-sub:#444444;  /* color-gray-800 */
+  --text-mute:#979797;  /* color-gray-300 */
+  --line:#d2d2d2;  /* border */
+  --primary:#ffc32d;  /* primary */
+  --primary-hover:#e6b028;  /* derived from primary */
+  --on-primary:#2e2e2e;  /* ink-secondary */
+  --accent:#2e303b;  /* charcoal */
+  --success:#37c94d;  /* success */
+  --danger:#ff4d4f;  /* error */
+  --surface-inv:#212121;  /* contact-bg */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:10px; --r-lg:10px; --r-hero:10px;
+  --shadow:0 4px 20px rgba(0,0,0,.2);  /* shadow-card-floating */
+  --brand:"PeopleFund";
+}

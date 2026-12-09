@@ -1,0 +1,14 @@
+/* 29CM, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff;   /* canvas */
+  --text:#000000; --text-sub:#303033; --text-mute:#5d5d5d;   /* foreground/ink-secondary/muted */
+  --line:#dddddd; --line-strong:#dddddd;   /* border */
+  --primary:#000000; --primary-hover:#303033; --on-primary:#ffffff;
+  --accent:#ff4800;   /* accent */
+  --focus-ring:0 0 0 3px rgba(55,95,255,.35);   /* focus-outline */
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:4px; --r-hero:0px;   /* sm/md */
+  --btn-h:44px; --shadow:none; --shadow-sm:none;   /* buy-cta 44px, flat */
+  --brand:"29CM";
+}
+.btn{font-weight:700;border-radius:4px}

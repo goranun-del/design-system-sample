@@ -1,0 +1,18 @@
+/* recruit : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f7fb;
+  --text:#2d3133;
+  --text-sub:#51656f;
+  --text-mute:#646d76;
+  --line:#e5e7eb;
+  --primary:#0065bd;
+  --primary-hover:#0058a6;
+  --on-primary:#ffffff;
+  --accent:#0065bd;
+  --font:"Tazugane Gothic","Graphik Web","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;
+  --shadow:none;
+  --brand:"Recruit";
+}

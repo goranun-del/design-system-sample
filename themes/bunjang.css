@@ -1,0 +1,13 @@
+/* Bunjang */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f6f6; --surface-inv:#191919; /* canvas, surface, foreground */
+  --text:#191919; --text-sub:#4c4c4c; --text-mute:#7f7f7f; --line:#e5e5e5; --line-strong:#cccccc; /* foreground, secondary, muted, hairline, gray-150 */
+  --primary:#d80c18; --primary-hover:#bd0a15; --primary-press:#a30912; --primary-soft:#fdf3f3; --on-primary:#ffffff; /* red-500, red-50 */
+  --link:#027aff; --accent:#027aff; --success:#00a587; --warning:#ffc200; --info:#027aff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fw-bold:700;
+  --r-sm:6px; --r-md:6px; --r-lg:0px; --r-hero:0px; /* md, none */
+  --shadow:none; --shadow-sm:none; --container:1240px; --cols:6; --gap:16px; --btn-h:43px; --btn-px:20px;
+  --dur:.2s;
+  --brand:"Bunjang";
+}

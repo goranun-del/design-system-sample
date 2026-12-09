@@ -1,0 +1,9 @@
+/* BBVA */
+:root{
+  --bg:#ffffff; --surface:#f7f8f8; --surface-2:#f7f8f8; --text:#070e46;
+  --primary:#001391; --primary-hover:#000e6b; --on-primary:#ffffff;
+  --link:#001391; --accent:#0c6dff; --info:#0c6dff;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --font:"Benton Sans BBVA","Tiempos Headline","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"BBVA";
+}

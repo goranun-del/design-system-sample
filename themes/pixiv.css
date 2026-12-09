@@ -1,0 +1,20 @@
+/* pixiv pixiv, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0096fa; /* primary */
+  --primary-hover:#0086e0; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1f1f1f; /* foreground */
+  --text-sub:#474747; /* text-muted */
+  --text-mute:#858585; /* text-tertiary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f5; /* surface */
+  --line:#f5f5f5; /* surface */
+  --line-strong:#d6d6d6; /* surface-pressed */
+  --accent:#ff4060; /* engagement-red */
+  --link:#3d7699; /* link */
+  --danger:#ff2b00; /* error */
+  --font:"Noto Sans CJK JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:16px; --r-hero:16px;
+  --brand:"pixiv";
+}

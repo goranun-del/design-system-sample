@@ -1,0 +1,12 @@
+/* Zalando */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1f1f1; --surface-inv:#000000; /* canvas, tertiary, foreground */
+  --text:#000000; --text-sub:#5c6169; --text-mute:#66676e; --line:#d2d8dd; --line-strong:#d2d8dd; /* secondary, legacy-secondary, border-secondary */
+  --primary:#000000; --primary-hover:#000000; --primary-soft:#f1f1f1; --on-primary:#ffffff;
+  --link:#6328e0; --accent:#ff4c00; --success:#00875a; --danger:#da0410; /* interactive, brand, positive, negative */
+  --font:"ZalandoSans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-hero:72px; --fs-xl:40px; --fw-head:700; --ls-head:-0.02em;
+  --r-sm:9984px; --r-md:8px; --r-lg:12px; --r-hero:12px; /* pill */
+  --shadow:none; --shadow-sm:none; --container:1280px; --gap:16px; --btn-h:48px; --btn-px:24px;
+  --brand:"Zalando";
+}

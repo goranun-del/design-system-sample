@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* iKala, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#061232;   /* white/primary */
+  --text:#333333; --text-sub:#525151; --text-mute:#95a2b2;   /* heading/body/tab-idle */
+  --line:#dbdbdb; --line-strong:#cccccc;   /* hairline/field-border */
+  --primary:#061232; --primary-hover:#2a415e; --on-primary:#ffffff;   /* tab-selected */
+  --accent:#2563eb; --link:#3a82dd; --info:#1677ff;   /* action-blue/link/timeline-blue */
+  --font:"Noto Sans TC","Noto Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;   /* button */
+  --btn-px:30px;
+  --brand:"iKala";
+}

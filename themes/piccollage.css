@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Zilla+Slab:wght@600;700&display=swap");
+/* piccollage */
+:root{
+  --primary:#4fc3c4;
+  --on-primary:#ffffff;
+  --text:#292929 /* body */;
+  --text-sub:#4d4d4d /* body-secondary */;
+  --bg:#f5f4ef /* nav-bg */;
+  --surface:#fbf2eb /* hero-bg */;
+  --surface-2:#ece9df /* surface */;
+  --line:#d9d2bf /* divider */;
+  --accent:#f85482 /* accent-pink */;
+  --warning:#ffcf3d /* accent-yellow */;
+  --hero-bg:#fbf2eb /* hero-bg */;
+  --on-hero:#292929;
+  --font-head:"Zilla Slab","Poppins",serif;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --container:1221px /* hero max-width */;
+  --header-h:70px /* sticky nav */;
+  --primary-hover:#45abac;
+  --font:"Poppins","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"PicCollage";
+}
+.chip{background:#ffffff;color:#292929}

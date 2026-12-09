@@ -1,0 +1,8 @@
+/* peterpanz */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#0c0c0d; --text-sub:#555558; --text-mute:#898990;
+  --line:#e7e7e9; --line-strong:#dadadc; --primary:#1db177; --primary-hover:#189a66; --on-primary:#ffffff; --link:#1db177; --accent:#1db177;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --font:"Spoqa Han Sans Neo",Roboto,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"peterpanz";
+}

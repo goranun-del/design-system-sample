@@ -1,0 +1,20 @@
+/* alan : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f5f8fe;
+  --surface:#ffffff;
+  --surface-2:#f0f3ff;
+  --text:#282830;
+  --text-sub:#464754;
+  --text-mute:#9da3ba;
+  --line:#ecf1fc;
+  --primary:#5c59f3;
+  --primary-hover:#2f33a8;
+  --primary-press:#0c0a66;
+  --primary-soft:#d6dbff;
+  --on-primary:#ffffff;
+  --accent:#2aa79c;
+  --font:"Alan Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --danger:#ed4e4e; --success:#7fca6c; --header-h:84px;
+  --brand:"Alan";
+}

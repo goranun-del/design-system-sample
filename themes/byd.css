@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+/* BYD */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fbfbfb; --text:#1a1d25;
+  --primary:#1a1d25; --primary-hover:#000000; --on-primary:#ffffff; --accent:#1a1d25;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --font:Poppins,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"BYD";
+}

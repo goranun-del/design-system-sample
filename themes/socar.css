@@ -1,0 +1,17 @@
+/* socar SOCAR, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0078ff; /* primary */
+  --primary-hover:#0069e0; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#354153; /* foreground */
+  --text-sub:#697383; /* secondary */
+  --text-mute:#b4bbcb; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f2f3f8; /* surface */
+  --line:#e5e8ef; /* hairline */
+  --accent:#0078ff; /* primary */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:12px; --r-lg:12px; --r-hero:14px;
+  --brand:"SOCAR";
+}

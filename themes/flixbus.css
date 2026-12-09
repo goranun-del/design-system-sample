@@ -1,0 +1,26 @@
+/* FlixBus, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;  /* bg-secondary */
+  --text:#353535;  /* foreground */
+  --text-sub:#646464;  /* content-secondary */
+  --text-mute:#848484;  /* icon-primary */
+  --line:#e1e1e1;  /* grayscale-30 */
+  --line-strong:#c8c8c8;  /* line */
+  --primary:#31a100;  /* ui-primary */
+  --primary-hover:#187d00;  /* ui-primary-dark */
+  --primary-soft:#e5f9c0;  /* highlight */
+  --on-primary:#ffffff;
+  --link:#0047de;  /* link */
+  --accent:#97d700;  /* brand */
+  --success:#228f00;  /* success */
+  --warning:#ff5704;  /* warning */
+  --danger:#dd2828;  /* danger */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:12px; --r-hero:12px;
+  --container:1200px;  /* page-max-width */
+  --shadow:0 6px 12px rgba(0,0,0,.06),0 3px 18px rgba(0,0,0,.06),0 3px 6px rgba(0,0,0,.18);
+  --dur:.25s;
+  --brand:"FlixBus";
+}

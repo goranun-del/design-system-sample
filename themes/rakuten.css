@@ -1,0 +1,18 @@
+/* rakuten : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f4f4f4;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;
+  --text:#333333;
+  --text-sub:#666666;
+  --line:#ebebeb;
+  --primary:#bf0000;
+  --primary-hover:#a80000;
+  --on-primary:#ffffff;
+  --link:#1d54a7;
+  --accent:#134ff3;
+  --font:"Meiryo","Hiragino Kaku Gothic ProN","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:15px; --r-hero:15px;
+  --line-strong:#d1d1d1; --container:1400px;
+  --brand:"Rakuten";
+}

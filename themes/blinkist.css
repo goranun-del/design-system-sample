@@ -1,0 +1,23 @@
+/* blinkist Blinkist, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#2ee081; /* brand-green */
+  --primary-hover:#28c571; /* 계산(primary 어둡게) */
+  --on-primary:#033049; /* brand-midnight */
+  --text:#033049; /* foreground */
+  --text-sub:#3b474a; /* text-secondary */
+  --text-mute:#6d787e; /* text-tertiary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#eff5f3; /* pale-mint-grey */
+  --line:#e1e7ea; /* lightest-grey */
+  --line-strong:#bac8ce; /* light-grey */
+  --accent:#0266f2; /* brand-blue */
+  --link:#0266f2; /* brand-blue */
+  --danger:#c81e34; /* raspberry */
+  --font:"CeraPRO","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --on-hero:#111111;
+  --hero-bg:#eff5f3; /* pale-mint-grey */
+  --brand:"Blinkist";
+}
+.chip{background:rgba(0,0,0,.1)}

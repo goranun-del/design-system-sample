@@ -1,0 +1,20 @@
+/* booth : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f1f5f8;
+  --surface:#ffffff;
+  --surface-2:#ebedf2;
+  --text:#171d26;
+  --text-sub:#252f3d;
+  --line:#d5d9de;
+  --primary:#fc4d50;
+  --primary-hover:#ce2f36;
+  --primary-press:#9b1e25;
+  --primary-soft:#dee4e9;
+  --on-primary:#ffffff;
+  --link:#1b7f8c;
+  --accent:#2c9ba6;
+  --font:"booth heavy","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:5px; --r-lg:5px; --r-hero:5px;
+  --danger:#ce2f36; --info:#2f92db; --warning:#fed63d;
+  --brand:"BOOTH";
+}

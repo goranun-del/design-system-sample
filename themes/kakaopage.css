@@ -1,0 +1,14 @@
+/* KakaoPage */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#000000; /* canvas, ink */
+  --text:#000000; --text-sub:#222222; --text-mute:#999999; --line:rgba(0,0,0,.05); --line-strong:#999999; /* ink, cta-label, muted, reaction-chip tint */
+  --primary:#ffd618; --primary-hover:#e6c117; --primary-press:#ccac15; --primary-soft:rgba(0,0,0,.05); --on-primary:#222222;
+  --link:#000000; --accent:#000000;
+  --hero-bg:#ffd618; --on-hero:#222222;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:13px; --fs-md:16px; --fw-head:700; --ls-head:-0.01em;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --shadow:none; --shadow-sm:none; --btn-h:56px; --btn-px:15px; --cols:6; --gap:12px;
+  --brand:"KakaoPage";
+}
+.chip{background:rgba(0,0,0,.05);color:#000}

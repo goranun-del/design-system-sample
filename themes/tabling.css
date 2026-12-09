@@ -1,0 +1,9 @@
+/* Tabling */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1f3f5; --text:#2e3137; --text-sub:#525965; --text-mute:#969fac;
+  --line:#f3f5f8; --line-strong:#d7dbdf; --primary:#fc3d0e; --primary-hover:#e0350c; --primary-soft:#f1f3f5; --on-primary:#fbfcfd;
+  --link:#0d74f6; --accent:#fc5c17; --info:#0d74f6;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:24px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Tabling";
+}

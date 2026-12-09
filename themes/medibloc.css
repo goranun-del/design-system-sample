@@ -1,0 +1,15 @@
+/* medibloc MediBloc, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0066ff; /* primary */
+  --primary-hover:#0059e0; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* white */
+  --text:#333333; /* ink */
+  --text-mute:#848484; /* muted */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --accent:#cc3366; /* link */
+  --link:#cc3366; /* link */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --brand:"MediBloc";
+}

@@ -1,0 +1,22 @@
+/* wrtn */
+:root{
+  --primary:#f54211;
+  --on-primary:#ffffff;
+  --text:#262626 /* ink */;
+  --text-mute:#8a8a8a /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7 /* surface */;
+  --primary-soft:#f1f1f1 /* subtle */;
+  --line:#d3d3d3 /* hairline */;
+  --accent:#f54211;
+  --font-head:"Manrope","Pretendard",sans-serif;
+  --r-sm:8px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:24px /* xl */;
+  --btn-px:20px /* pill-x */;
+  --primary-hover:#d73a0e;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Wrtn";
+}

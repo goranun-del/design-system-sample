@@ -1,0 +1,28 @@
+/* opencode.ai */
+:root{
+  --primary:#201d1d;
+  --primary-hover:#302c2c /* surface */;
+  --on-primary:#fdfcfc;
+  --text:#201d1d /* foreground */;
+  --text-sub:#424245 /* body */;
+  --text-mute:#9a9898 /* muted */;
+  --bg:#fdfcfc /* canvas */;
+  --surface:#fdfcfc;
+  --surface-2:#f1eeee /* surface-light */;
+  --surface-inv:#302c2c /* surface */;
+  --line:#f1eeee /* surface-light */;
+  --line-strong:#646262 /* hairline */;
+  --link:#007aff /* accent */;
+  --accent:#007aff;
+  --danger:#ff3b30 /* error */;
+  --success:#30d158;
+  --warning:#ff9f0a;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:6px;
+  --r-hero:6px;
+  --container:900px /* narrow 800-900 */;
+  --section-gap:96px;
+  --font:"Berkeley Mono",ui-monospace,monospace,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"OpenCode AI";
+}

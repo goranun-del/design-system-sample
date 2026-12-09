@@ -1,0 +1,27 @@
+/* ikea */
+:root{
+  --primary:#111111;
+  --primary-hover:#333333;
+  --on-primary:#ffffff;
+  --text:#484848 /* foreground */;
+  --text-sub:#767676 /* text-3 */;
+  --text-mute:#929292 /* text-4 */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5 /* secondary-bg */;
+  --line:#dfdfdf /* secondary-hover */;
+  --line-strong:#cccccc /* secondary-pressed */;
+  --link:#0058a3 /* brand-blue */;
+  --accent:#ffdb00 /* brand-yellow */;
+  --hero-bg:#0058a3 /* brand-blue */;
+  --on-hero:#ffffff;
+  --danger:#e00751 /* negative */;
+  --success:#0a8a00 /* positive */;
+  --warning:#f26a2f /* caution */;
+  --r-sm:64px /* pill */;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --font:"Noto IKEA","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"IKEA";
+}

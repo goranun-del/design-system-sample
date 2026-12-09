@@ -1,0 +1,8 @@
+/* yeogiotte */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#222222; --text-sub:#49627a; --line:#e6e6e6;
+  --primary:#1d8bff; --primary-hover:#0f78e6; --primary-soft:#e3f0ff; --on-primary:#ffffff; --link:#1d8bff; --accent:#ffc83b; --danger:#f94239;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:20px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"yeogiotte";
+}

@@ -1,0 +1,23 @@
+/* perplexity Perplexity, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#20808d; /* primary */
+  --primary-hover:#1a6873; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#091717; /* ink */
+  --text-sub:#2e3a3a; /* body */
+  --text-mute:#5c6a6a; /* muted */
+  --bg:#fbfaf4; /* canvas */
+  --surface:#fcfcf9; /* surface */
+  --surface-2:#ffffff; /* surface-white */
+  --line:#e4e4dc; /* hairline */
+  --line-strong:#efefe9; /* hairline-soft */
+  --primary-soft:#e5f2f2; /* primary-tint */
+  --accent:#13343b; /* primary-deep */
+  --danger:#e0524a; /* error */
+  --surface-inv:#13343b; /* primary-deep */
+  --font:"FK Grotesk","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:10px; --r-lg:16px; --r-hero:16px;
+  --container:768px; /* 단일 읽기 컬럼 ~768px */
+  --cols:2;
+  --brand:"Perplexity";
+}

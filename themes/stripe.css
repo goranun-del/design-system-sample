@@ -1,0 +1,14 @@
+/* Stripe (docs) */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f7fa; --surface-inv:#1a2c44; /* canvas, surface-subtle, foreground-strong */
+  --text:#414552; --text-sub:#50617a; --text-mute:#50617a; --line:#d4dee9; --line-strong:#95a4ba; /* foreground, muted, hairline, hairline-hover */
+  --primary:#533afd; --primary-hover:#4630d4; --primary-press:#3b28b3; --primary-soft:#f4f7fa; --on-primary:#ffffff; /* accent */
+  --link:#5469d4; --accent:#533afd;
+  --hero-bg:#1a2c44; --on-hero:#ffffff;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Pretendard","Noto Sans KR",sans-serif;
+  --fs-sm:14px; --fs-xl:32px; --fw-head:700; --ls-head:-0.01em;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --shadow:none; --shadow-sm:none; --gap:12px;
+  --brand:"Stripe";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

@@ -1,0 +1,10 @@
+/* Hackle */
+:root{
+  --bg:#fafafa; --surface:#ffffff; --surface-inv:#1e293b; --text:#151618; --text-sub:#5b6577; --text-mute:#8e8e8e;
+  --line:#e0e0e0; --line-strong:#ededed; --primary:#2962ff; --primary-hover:#1c44b2; --primary-soft:#ebf1f7; --on-primary:#ffffff;
+  --link:#2962ff; --accent:#0065ff; --hero-bg:#0065ff; --on-hero:#ffffff;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:10px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Hackle";
+}
+.chip{background:rgba(255,255,255,.18)}

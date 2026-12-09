@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;900&display=swap");
+/* pennylane : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8f4f1;
+  --text:#003d3d;
+  --text-sub:#0f5757;
+  --text-mute:#7b7b7b;
+  --primary:#003d3d;
+  --primary-hover:#003535;
+  --primary-soft:#dafbf2;
+  --on-primary:#ffffff;
+  --accent:#00f872;
+  --hero-bg:#003d3d;
+  --on-hero:#ffffff;
+  --font:"Manrope","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:6px; --r-hero:6px;
+  --danger:#c11111; --info:#358ddd;
+  --brand:"Pennylane";
+}

@@ -1,0 +1,11 @@
+/* Naver Pay, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f6f8fa; --surface-inv:#1e1e23;   /* canvas/surface/ink */
+  --text:#1e1e23; --text-sub:#404048; --text-mute:#767678;   /* ink/body/muted */
+  --line:#edeff2; --line-strong:#eef0f2;   /* surface-strong/chip */
+  --primary:#09aa5c; --primary-hover:#079a53; --on-primary:#ffffff;
+  --accent:#03c75a; --danger:#ff5252;   /* corporate-link/error-text */
+  --font:"NanumSquare","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:10px; --r-lg:12px; --r-hero:12px;
+  --brand:"Naver Pay";
+}

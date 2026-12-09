@@ -1,0 +1,23 @@
+/* kdan */
+:root{
+  --primary:#002d37;
+  --on-primary:#ffffff;
+  --text:#191919 /* foreground */;
+  --text-sub:#4b4b4b /* muted */;
+  --text-mute:#afafaf /* disabled */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#fafafa /* surface */;
+  --link:#007aff;
+  --accent:#00dc87 /* brand */;
+  --danger:#f25858 /* error */;
+  --hero-bg:#002d37;
+  --on-hero:#ffffff;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:4px;
+  --r-hero:4px;
+  --primary-hover:#002730;
+  --font:"Clear Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Kdan Mobile";
+}

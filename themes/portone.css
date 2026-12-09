@@ -1,0 +1,23 @@
+/* PortOne, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-inv:#363a44;
+  --text:#111827;
+  --text-sub:#374151;
+  --text-mute:#6b7280;
+  --primary:#fc6b2d;
+  --primary-soft:#fff8f5;
+  --accent:#2873ff;
+  --font:"Pretendard Variable";
+  --r-sm:64px;
+  --r-md:16px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --container:1200px;
+  --fs-hero:56px;
+  --fw-head:400;
+  --primary-hover:#dd5e27;
+  --on-primary:#ffffff;
+  --brand:"PortOne";
+}

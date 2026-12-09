@@ -1,0 +1,20 @@
+/* mercedes-benz Mercedes-Benz, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0078d6; /* primary */
+  --primary-hover:#006abc; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#333333; /* foreground */
+  --text-mute:#696969; /* muted-foreground */
+  --bg:#ffffff; /* background */
+  --surface:#ffffff; /* background */
+  --surface-2:#f8f8f8; /* card */
+  --line:#ebebeb; /* surface-hover */
+  --line-strong:#9f9f9f; /* border */
+  --primary-soft:#ebebeb; /* surface-hover */
+  --accent:#0078d6; /* primary */
+  --surface-inv:#000000; /* contrast */
+  --font:"MBCorpo Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:12px; --r-hero:12px;
+  --hero-bg:#000000; /* contrast, 블랙 헤더 */
+  --brand:"Mercedes-Benz";
+}

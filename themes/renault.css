@@ -1,0 +1,21 @@
+/* renault Renault, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#efdf00; /* yellow */
+  --primary-hover:#d2c400; /* 계산(primary 어둡게) */
+  --on-primary:#000000; /* black */
+  --text:#000000; /* black */
+  --text-sub:#222222; /* charcoal */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f2f2f2; /* pale-silver */
+  --line:#d1d1d1; /* border-gray */
+  --line-strong:#d9d9d6; /* warm-gray */
+  --accent:#1883fd; /* blue */
+  --link:#1883fd; /* blue */
+  --surface-inv:#000000; /* black */
+  --font:"NouvelR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:3px; --r-lg:4px; --r-hero:4px;
+  --on-hero:#111111;
+  --brand:"Renault";
+}
+.chip{background:rgba(0,0,0,.1)}

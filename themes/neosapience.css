@@ -1,0 +1,19 @@
+/* Neosapience, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f9fafb;  /* surface-alt */
+  --text:#09162d;  /* ink */
+  --text-sub:#4b5563;  /* muted */
+  --text-mute:#6b7280;  /* muted-alt */
+  --line:#e5e5e5;  /* tab-border */
+  --primary:#fe7e43;  /* primary */
+  --primary-hover:#f97316;  /* product-cta */
+  --primary-soft:#ffe7d4;  /* peach */
+  --on-primary:#ffffff;
+  --accent:#f7b500;  /* amber */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:24px; --r-hero:30px;
+  
+  --brand:"Neosapience";
+}

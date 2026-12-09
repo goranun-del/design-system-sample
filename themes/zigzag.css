@@ -1,0 +1,12 @@
+/* ZIGZAG */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#121212; /* canvas, strong */
+  --text:#292b2b; --text-sub:#606567; --text-mute:#878f91; --line:#ecedee; --line-strong:#878f91; /* foreground, secondary, muted, hairline */
+  --primary:#121212; --primary-hover:#000000; --primary-soft:#ecedee; --on-primary:#ffffff;
+  --link:#121212; --accent:#121212;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-xl:32px; --fw-head:600; --ls-head:0;
+  --r-sm:24px; --r-md:8px; --r-lg:0px; --r-hero:0px; /* control, icon, square */
+  --shadow:none; --shadow-sm:none;
+  --brand:"ZIGZAG";
+}

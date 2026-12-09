@@ -1,0 +1,11 @@
+/* China Airlines */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f1f8fd; --surface-inv:#17181c; /* canvas, soft-blue, ink */
+  --text:#17181c; --text-sub:#69707a; --text-mute:#69707a; --line:#9fd1f1; --line-strong:#8e959f; /* ink, muted, soft-blue-border, hairline */
+  --primary:#23569d; --primary-hover:#1d6dcd; --primary-press:#1b4f90; --primary-soft:#f1f8fd; --on-primary:#ffffff; /* primary, primary-bright */
+  --link:#1d6dcd; --accent:#d81159; /* booking-accent */
+  --fs-md:16px; --fw-med:500; --lh:1.75;
+  --r-sm:8px; --r-md:8px; --r-lg:20px; --r-hero:20px; /* control, dialog */
+  --shadow:0 2px 4px rgba(23,24,28,.12); --btn-h:56px; --btn-px:20px;
+  --brand:"China Airlines";
+}

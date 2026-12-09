@@ -1,0 +1,13 @@
+/* Together AI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#e2e1fe; --surface-inv:#000000;   /* canvas/tab-lavender */
+  --text:#000000; --text-sub:#000000; --text-mute:#000000;
+  --line:#000000; --line-strong:#000000;
+  --primary:#000000; --primary-hover:#000000; --on-primary:#ffffff; --primary-soft:#c8f6f9;   /* tab-cyan */
+  --accent:#c8f6f9;
+  --font:"The Future","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"The Future","PP Neue Montreal Mono","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;   /* control/container */
+  --btn-h:40px;   /* 40px 컴팩트 액션 */
+  --brand:"Together AI";
+}

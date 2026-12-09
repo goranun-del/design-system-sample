@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* Mistral AI, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#fbfbf8;
+  --surface:#ffffff;
+  --surface-2:#f5f4ef;
+  --text:#000000;
+  --line:#e4e3de;
+  --primary:#000000;
+  --primary-hover:#434343;
+  --primary-soft:#f5f4ef;
+  --accent:#000000;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"ALTMistral","Inter";
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --hero-bg:#f5f4ef;
+  --on-hero:#000000;
+  --fs-hero:56px;
+  --fw-head:500;
+  --on-primary:#ffffff;
+  --brand:"Mistral AI";
+}
+.chip{background:#ffffff}

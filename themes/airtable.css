@@ -1,0 +1,20 @@
+/* Airtable, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8fafc;
+  --text:#181d26;
+  --text-sub:#333333;
+  --line:#e0e2e6;
+  --primary:#1b61c9;
+  --primary-hover:#254fad;
+  --accent:#fcb400;
+  --success:#006400;
+  --font:"Haas","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:24px;
+  --on-primary:#ffffff;
+  --brand:"Airtable";
+}

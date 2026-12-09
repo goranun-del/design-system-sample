@@ -1,0 +1,18 @@
+/* Jeju Air, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* background */
+  --surface:#ffffff;
+  --surface-2:#f2f2f2;  /* surface */
+  --text:#000000;  /* foreground */
+  --text-sub:#333333;  /* content */
+  --text-mute:#666666;  /* muted */
+  --line:#dddddd;  /* border */
+  --primary:#ff5000;  /* primary */
+  --primary-hover:#e64800;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#ff8300;  /* orange-sub */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:2px; --r-lg:8px; --r-hero:8px;
+  
+  --brand:"Jeju Air";
+}

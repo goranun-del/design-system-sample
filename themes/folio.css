@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* folio FOLIO, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#f26161; /* primary */
+  --primary-hover:#d45555; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#202128; /* foreground */
+  --text-sub:#70707e; /* text-secondary */
+  --text-mute:#b0b0bb; /* text-tertiary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f7f8fa; /* surface */
+  --line:#e9eaef; /* border */
+  --primary-soft:#ffe2e8; /* primary-surface */
+  --accent:#f26161; /* primary */
+  --link:#6585c2; /* link */
+  --font:"Aoto Gothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --brand:"FOLIO";
+}

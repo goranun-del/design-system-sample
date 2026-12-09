@@ -1,0 +1,25 @@
+/* typeform : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#faf9fb;
+  --surface:#ffffff;
+  --surface-2:#f5f3f6;
+  --text:#2a222b;
+  --text-sub:#655d67;
+  --text-mute:#a49da6;
+  --line:#e5e1e5;
+  --primary:#2a222b;
+  --primary-hover:#564b58;
+  --primary-soft:#eeecee;
+  --on-primary:#ffffff;
+  --link:#7761b3;
+  --accent:#9454ab;
+  --hero-bg:#ddd6fa;
+  --on-hero:#2a222b;
+  --font:"TWK Lausanne","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:24px; --r-lg:24px; --r-hero:48px;
+  --r-hero:48px;
+  --brand:"Typeform";
+}
+.btn{border-radius:999px}
+h1,h2,h3{font-family:"Tobias",Georgia,serif}
+.chip{background:rgba(42,34,43,.1)}

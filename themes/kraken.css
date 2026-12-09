@@ -1,0 +1,9 @@
+/* Kraken */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#101114; --text-sub:#686b82; --text-mute:#9497a9; --line:#dedee5;
+  --primary:#7132f5; --primary-hover:#5741d8; --primary-press:#5b1ecf; --primary-soft:rgba(133,91,251,.16); --on-primary:#ffffff;
+  --link:#5741d8; --accent:#7132f5; --success:#149e61; --danger:#d54848;
+  --r-sm:12px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --font:"Kraken-Product","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Kraken";
+}

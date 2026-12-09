@@ -1,0 +1,18 @@
+/* tver TVer, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#152642; /* accent-primary */
+  --primary-hover:#12213a; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* inverse */
+  --text:#060606; /* content-default-primary */
+  --text-sub:#525252; /* foreground */
+  --text-mute:#a0a0a0; /* color-gray-300 */
+  --bg:#fafbfc; /* canvas */
+  --surface:#ffffff; /* inverse */
+  --line:#c4c4c4; /* color-gray-200 */
+  --accent:#f22f47; /* content-attention */
+  --link:#0d99e5; /* state-focused */
+  --danger:#f22f47; /* content-attention */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --brand:"TVer";
+}

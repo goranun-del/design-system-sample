@@ -1,0 +1,15 @@
+/* Toss Bank */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f4f6; --surface-inv:#202632; /* canvas, surface-muted, brand-gray */
+  --text:#191f28; --text-sub:#4e5968; --text-mute:#6b7684; --line:#e5e8eb; --line-strong:#d1d6db; /* foreground-strong, foreground-secondary, muted, hairline, border */
+  --primary:#3182f6; --primary-hover:#0056b3; --primary-soft:#f2f4f6; --on-primary:#ffffff; /* docs-link hover */
+  --link:#3182f6; --accent:#0064ff; /* brand */
+  --hero-bg:#202632; --on-hero:#ffffff;
+  --font:"Toss Product Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-hero:48px; --fw-head:700; --ls-head:-0.02em;
+  --r-sm:40px; --r-md:20px; --r-lg:20px; --r-hero:20px; /* pill, compact */
+  --shadow:none; --shadow-sm:none;
+  --dur:.15s; --ease:ease-in;
+  --brand:"Toss Bank";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

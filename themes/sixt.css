@@ -1,0 +1,19 @@
+/* sixt SIXT, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff5000; /* brand-orange */
+  --primary-hover:#e04600; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* foreground */
+  --text:#1a1a1a; /* foreground-on-light */
+  --text-sub:#656a6f; /* secondary-on-light */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f4f5f6; /* container-muted */
+  --line:#d7dadc; /* border-muted */
+  --primary-soft:#fff2e8; /* soft-brand */
+  --accent:#ff5000; /* brand-orange */
+  --danger:#d70015; /* negative */
+  --surface-inv:#1a1a1a; /* canvas-dark */
+  --font:"HelveticaNow","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:12px; --r-hero:12px;
+  --brand:"SIXT";
+}

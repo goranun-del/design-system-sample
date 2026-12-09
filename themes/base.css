@@ -1,0 +1,14 @@
+/* BASE */
+:root{
+  --bg:#f7f8f9; --surface:#ffffff; --surface-2:#f7f8f9; --surface-inv:#0d181e; /* gray-50, canvas, core-black */
+  --text:#233237; --text-sub:#636978; --text-mute:#9ba2ae; --line:#edeef1; --line-strong:#dadce0; /* foreground, gray-600/400/100/200 */
+  --primary:#fc6589; --primary-hover:#e85a7c; --primary-press:#d44f70; --primary-soft:#e0f3f4; --on-primary:#ffffff; /* pink, prime-50 */
+  --link:#00938b; --accent:#0bb7ae; --danger:#ff4600; /* prime-700, prime-500, inspiration-red */
+  --hero-bg:#00a099; --on-hero:#ffffff; /* prime-600 */
+  --font:"Gilroy","Tazugane Gothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-xs:12px; --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fs-xl:28px;
+  --r-sm:999px; --r-md:4px; --r-lg:16px; --r-hero:16px; /* pill, sm, lg */
+  --shadow:none; --shadow-sm:none; --container:1440px; --btn-h:60px; --dur:.2s;
+  --brand:"BASE";
+}
+.hero{color:var(--on-hero)} .chip{background:rgba(255,255,255,.2);color:#fff}

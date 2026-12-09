@@ -1,0 +1,10 @@
+/* TellingMe */
+:root{
+  --bg:#fffdfa; --surface:#ffffff; --surface-2:#f9f7f2; --text:#404642; --text-sub:#666f6a; --text-mute:#807f7d; --line:#e6e4e2;
+  --primary:#07beb8; --primary-hover:#06a8a2; --primary-soft:#f2fdf6; --on-primary:#ffffff; --link:#07beb8; --accent:#07beb8;
+  --hero-bg:#f2fdf6; --on-hero:#404642; --hero-align:center;
+  --r-sm:20px; --r-md:20px; --r-lg:20px; --r-hero:20px; --shadow:none;
+  --font:NanumSquareRound,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"TellingMe";
+}
+.chip{background:#ffffff}

@@ -1,0 +1,20 @@
+/* XPeng, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f9f9f9;  /* surface */
+  --text:#000000;  /* ink */
+  --text-sub:#666666;  /* foreground */
+  --text-mute:#999999;  /* muted */
+  --line:#f0f0f0;  /* input-border */
+  --primary:#a4ce4c;  /* accent */
+  --primary-hover:#94b944;  /* derived from primary */
+  --on-primary:#000000;  /* ink */
+  --accent:#a4ce4c;  /* accent */
+  --danger:#ec4e39;  /* input-error */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --header-h:56px;  /* fixed header 56 */
+  --dur:.2s;--ease:ease-in-out;
+  --brand:"XPeng";
+}

@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap");
+/* cakeresume : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --line:#D1D6D4;
+  --primary:#13AB67;
+  --primary-hover:#10965a;
+  --primary-soft:#E2E6E4;
+  --on-primary:#ffffff;
+  --link:#0C4129;
+  --accent:#378060;
+  --hero-bg:#0C4129;
+  --on-hero:#ffffff;
+  --font:"Inter","Apple SD Gothic Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --btn-h:32px; --input-h:32px;
+  --brand:"Cake";
+}
+.btn,.chip{border-radius:4px}

@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Cloudflare, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --surface-inv:#15171a;   /* canvas/surface-alt/dark-bg */
+  --text:#1d1f20; --text-sub:#36393a; --text-mute:#717174;   /* foreground/body/muted */
+  --line:#ededed; --line-strong:#d9d9d9;   /* hairline/border-strong */
+  --primary:#f6821f; --primary-hover:#e2700b; --primary-press:#d9700f; --on-primary:#ffffff; --primary-soft:#fdf3e7;
+  --accent:#faad3f; --success:#2fb344; --danger:#bd2528; --warning:#f6c549; --info:#2c7cb0;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:12px;
+  --section-gap:64px;   /* 마케팅 64-96px */
+  --brand:"Cloudflare";
+}

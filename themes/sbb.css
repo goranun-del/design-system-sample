@@ -1,0 +1,18 @@
+/* sbb SBB, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#eb0000; /* primary */
+  --primary-hover:#c60018; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#212121; /* content */
+  --text-sub:#686868; /* foreground */
+  --text-mute:#767676; /* label */
+  --bg:#ffffff; /* background */
+  --surface:#ffffff; /* background */
+  --surface-2:#f6f6f6; /* surface */
+  --line:#e5e5e5; /* border */
+  --accent:#eb0000; /* primary */
+  --surface-inv:#151515; /* header-ink */
+  --font:"SBB","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --brand:"SBB";
+}

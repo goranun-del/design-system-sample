@@ -1,0 +1,8 @@
+/* SoftBank */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#323232; --text-sub:#333333; --line:#c1c1c2;
+  --primary:#333333; --primary-hover:#000000; --on-primary:#ffffff; --accent:#333333;
+  --r-sm:6px; --r-md:6px; --r-lg:6px; --r-hero:0px;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"SoftBank";
+}

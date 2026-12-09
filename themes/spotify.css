@@ -1,0 +1,24 @@
+/* spotify : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#000000;
+  --surface:#1f1f1f;
+  --surface-2:#1f1f1f;
+  --text:#ffffff;
+  --text-sub:#b3b3b3;
+  --text-mute:#7c7c7c;
+  --line:rgba(255,255,255,.12);
+  --primary:#1ed760;
+  --primary-hover:#1abd54;
+  --primary-soft:#1f1f1f;
+  --on-primary:#000000;
+  --link:#1ed760;
+  --accent:#1ed760;
+  --hero-bg:#1f1f1f;
+  --on-hero:#ffffff;
+  --font:"SpotifyMixUI","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:9999px; --r-md:9999px; --r-lg:8px; --r-hero:8px;
+  --surface-inv:#ffffff; --line-strong:#7c7c7c; --shadow:none;
+  --brand:"Spotify";
+}
+.btn{border-radius:9999px}
+.mini-search{border-radius:500px}

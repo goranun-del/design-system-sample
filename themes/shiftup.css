@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap");
+/* Shift Up, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --surface-inv:#000000;   /* white/surface/ink */
+  --text:#000000; --text-sub:#777777; --text-mute:#777777;   /* ink/body */
+  --line:#dddddd; --line-strong:#dddddd;   /* hairline */
+  --primary:#569a43; --primary-hover:#467d37; --on-primary:#ffffff;
+  --accent:#569a43;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Roboto Condensed","Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;   /* none */
+  --shadow:none; --shadow-sm:none;
+  --brand:"Shift Up";
+}
+.btn{border-radius:0;text-transform:uppercase}

@@ -1,0 +1,22 @@
+/* mustit */
+:root{
+  --primary:#d00000;
+  --on-primary:#ffffff;
+  --text:#222222 /* foreground */;
+  --text-mute:#888888 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#fafafa /* surface */;
+  --surface-inv:#1f1f2c /* brand */;
+  --line:#e6e6e6 /* hairline */;
+  --accent:#3083e4 /* accent-info */;
+  --r-sm:2px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --cols:2 /* 2-column product grid */;
+  --gap:8px /* card gap */;
+  --primary-hover:#b70000;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"MUSTIT";
+}

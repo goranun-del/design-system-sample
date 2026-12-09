@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Poppins:wght@400;500;700&display=swap");
+/* AEON */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#000000; /* surface, foreground */
+  --text:#000000; --text-sub:#808080; --text-mute:#808080; --line:#808080; --line-strong:#808080; /* foreground, paragraph-muted */
+  --primary:#b60081; --primary-hover:#9a006e; --primary-press:#80005b; --primary-soft:#ffffff; --on-primary:#ffffff; /* brand */
+  --link:#b60081; --accent:#b60081;
+  --font:"Poppins","Zen Kaku Gothic New","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:18px; --fw-head:700; --ls-head:0;
+  --r-sm:0px; --r-md:0px; --r-lg:32px; --r-hero:0px; /* control-outer, news-card */
+  --shadow:none; --shadow-sm:none; --btn-h:57px; --btn-px:24px;
+  --dur:.3s; --ease:ease;
+  --brand:"AEON";
+}
+.btn{border:1px solid var(--text)}

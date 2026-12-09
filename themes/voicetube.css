@@ -1,0 +1,28 @@
+/* VoiceTube, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#18131d;
+  --surface:#251633;
+  --surface-2:#1d102b;
+  --text:#e3e3e3;
+  --text-sub:#b4b4b4;
+  --text-mute:#9ca3af;
+  --line:rgba(255,255,255,.12);
+  --line-strong:rgba(255,255,255,.2);
+  --primary:#7e3aaf;
+  --primary-soft:#210040;
+  --link:#4283e4;
+  --accent:#a73aaf;
+  --success:#33991d;
+  --danger:#ed4f55;
+  --font:"PingFang TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --hero-bg:linear-gradient(135deg,#653aaf,#7e3aaf);
+  --on-hero:#ffffff;
+  --primary-hover:#6e339a;
+  --on-primary:#ffffff;
+  --brand:"VoiceTube";
+}
+.chip{background:#210040}

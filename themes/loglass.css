@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* loglass */
+:root{
+  --primary:#2352c8;
+  --primary-hover:#1337a1;
+  --on-primary:#ffffff;
+  --text:#171725 /* foreground */;
+  --text-sub:#6c6c7f /* text-secondary */;
+  --text-mute:#9090a1 /* text-placeholder */;
+  --bg:#ffffff /* canvas */;
+  --surface:#fafafb;
+  --surface-2:#f1f1f5 /* muted */;
+  --primary-soft:#eef5ff /* primary-surface */;
+  --line:#d5d5dc /* border */;
+  --accent:#e77623;
+  --success:#108a10;
+  --danger:#d3403a;
+  --info:#026572;
+  --hero-bg:#062073 /* primary-deep */;
+  --on-hero:#ffffff;
+  --r-sm:4px /* buttons */;
+  --r-md:8px /* content cards */;
+  --r-lg:12px;
+  --r-hero:16px;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Loglass";
+}

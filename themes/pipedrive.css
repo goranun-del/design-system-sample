@@ -1,0 +1,14 @@
+/* Pipedrive */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7fe; --surface-inv:#192435; /* background, surface-lavender, foreground */
+  --text:#192435; --text-sub:#656e7a; --text-mute:#656e7a; --line:#e4e6e9; --line-strong:#e4e6e9; /* foreground, muted, divider */
+  --primary:#6861f2; --primary-hover:#413d99; --primary-press:#413d99; --primary-soft:#e1e1ff; --on-primary:#ffffff; /* primary, purple-strong, secondary */
+  --link:#6861f2; --accent:#017737; --warning:#ffde00; /* brand-green, nova-yellow */
+  --hero-bg:#d7f9d3; --on-hero:#192435; /* hero-surface */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:18px; --fs-hero:52px; --fw-head:700;
+  --r-sm:4px; --r-md:4px; --r-lg:24px; --r-hero:24px; /* button, card */
+  --shadow:none; --shadow-sm:none; --btn-h:56px; --btn-px:20px; --card-pad:20px;
+  --brand:"Pipedrive";
+}
+.chip{background:#ffffff;color:#192435}

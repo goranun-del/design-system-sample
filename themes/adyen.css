@@ -1,0 +1,21 @@
+/* Adyen, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f4f5f6;  /* grey */
+  --text:#001222;  /* foreground */
+  --text-sub:#636f7a;  /* slate */
+  --text-mute:#848d96;  /* grey-1400 */
+  --line:#ecedef;  /* grey-200 */
+  --line-strong:#d1d5d8;  /* grey-500 */
+  --primary:#001222;  /* primary */
+  --primary-hover:#1a2b3b;  /* navy-2800 */
+  --on-primary:#ffffff;
+  --link:#0063d7;  /* blue */
+  --accent:#00d16a;  /* brand */
+  --danger:#c72727;  /* red */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:24px; --r-hero:24px;
+  --container:1280px;  /* grid 1280 */
+  --brand:"Adyen";
+}

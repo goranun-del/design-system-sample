@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* EasyWallet, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#efefef;
+  --text:#333333;
+  --text-sub:#595153;
+  --line:#bfbfbf;
+  --primary:#007bc6;
+  --primary-hover:#006ba8;
+  --accent:#e4007f;
+  --warning:#f6ac19;
+  --success:#40a731;
+  --font:"PingFang TC","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --header-h:58px;
+  --on-primary:#ffffff;
+  --brand:"EasyWallet";
+}
+header{border-bottom:2px solid #f7b146}

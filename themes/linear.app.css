@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Linear */
+:root{
+  --bg:#08090a; --surface:#08090a; --surface-2:#1c1d1e; --surface-inv:#1c1d1e;
+  --text:#f7f8f8; --text-sub:#d0d6e0; --text-mute:#8a8f98; --line:#1c1d1e; --line-strong:#62666d;
+  --primary:#5e6ad2; --primary-hover:#4f5bc0; --primary-press:#4450aa; --primary-soft:#1c1d1e; --on-primary:#ffffff;
+  --link:#5e6ad2; --accent:#5e6ad2;
+  --r-sm:6px; --r-md:6px; --r-lg:8px; --r-hero:8px; --shadow:none;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Linear";
+}
+.btn{border-radius:999px}

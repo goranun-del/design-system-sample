@@ -1,0 +1,8 @@
+/* Nexon */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#17191d; --text-sub:#4a4e57; --text-mute:#737881; --line:#dde1e5;
+  --primary:#0077ff; --primary-hover:#0062d1; --on-primary:#ffffff; --link:#0077ff; --accent:#0077ff; --surface-inv:#080410;
+  --r-sm:4px; --r-md:7px; --r-lg:7px; --r-hero:7px;
+  --font:"NEXON Gothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Nexon";
+}

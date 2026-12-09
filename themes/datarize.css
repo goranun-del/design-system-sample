@@ -1,0 +1,21 @@
+/* datarize */
+:root{
+  --primary:#111111 /* action */;
+  --primary-hover:#333333;
+  --on-primary:#ffffff;
+  --text:#191919 /* ink */;
+  --text-sub:#5d6875 /* body */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f2f5fa /* surface */;
+  --line:#e5e7eb /* hairline */;
+  --link:#007aff;
+  --accent:#007aff;
+  --r-sm:999px /* CTA pill */;
+  --r-md:10px;
+  --r-lg:10px;
+  --r-hero:10px;
+  --btn-h:40px /* header control */;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Datarize";
+}

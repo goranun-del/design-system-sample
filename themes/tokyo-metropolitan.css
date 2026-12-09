@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* tokyo-metropolitan */
+:root{
+  --primary:#1a753f;
+  --primary-hover:#016e2d /* button-hover */;
+  --on-primary:#ffffff;
+  --text:#1a1a1c /* ink */;
+  --text-sub:#626264 /* foreground */;
+  --text-mute:#757578 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f1f4f2 /* background1 */;
+  --primary-soft:#e8f4ed /* background3 */;
+  --line:#d9d9d9 /* border1 */;
+  --link:#003ee5;
+  --accent:#ed6808 /* secondary */;
+  --danger:#ec0000 /* alert */;
+  --r-sm:4px /* utility */;
+  --r-md:8px /* form */;
+  --r-lg:12px;
+  --r-hero:12px;
+  --container:1024px /* content inner width */;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Tokyo Metropolitan Government";
+}

@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap");
+/* OVHcloud */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#00185e; /* canvas, heading */
+  --text:#00185e; --text-sub:#4d5693; --text-mute:#4d5693; --line:#bef1ff; --line-strong:#85d9fd; /* heading, foreground, cyan-light, cyan-border */
+  --primary:#0050d7; --primary-hover:#000e9c; --primary-press:#000e9c; --primary-soft:#bef1ff; --on-primary:#ffffff;
+  --link:#0050d7; --accent:#85d9fd;
+  --hero-bg:#00185e; --on-hero:#ffffff;
+  --font:"Source Sans 3","Source Sans Pro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:20px; --fw-head:700;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --shadow:none; --shadow-sm:none; --header-h:101px; --btn-h:52px; --btn-px:16px;
+  --dur:.1s; --ease:ease-in-out;
+  --brand:"OVHcloud";
+}
+.chip{background:#bef1ff;color:#00185e}

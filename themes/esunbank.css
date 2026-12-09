@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* esunbank : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f4f8fa;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;
+  --text:#1c1c1c;
+  --text-sub:#7c7c7c;
+  --text-mute:#999999;
+  --line:#d9d9d9;
+  --primary:#00a19b;
+  --primary-hover:#007a7a;
+  --primary-soft:#d0e6e6;
+  --on-primary:#ffffff;
+  --accent:#007a7a;
+  --font:"Noto Sans TC","Microsoft JhengHei","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --danger:#c92e34;
+  --brand:"E.SUN Bank";
+}

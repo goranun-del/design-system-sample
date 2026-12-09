@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap");
+/* firstory */
+:root{
+  --primary:#fb355e;
+  --on-primary:#fafafa;
+  --text:#0d131c /* ink */;
+  --text-sub:#242a34 /* ink-soft */;
+  --text-mute:#4f5661 /* muted */;
+  --bg:#fbfaf9 /* canvas */;
+  --surface:#ffffff /* card */;
+  --surface-2:#edf0f6 /* surface-cool */;
+  --primary-soft:#ffe6e7 /* pink-tint */;
+  --line:#e0e3e8 /* hairline */;
+  --accent:#962339 /* pink-deep */;
+  --success:#00c950;
+  --font-head:"Poppins","Open Sans",sans-serif;
+  --r-sm:10px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --hero-align:center /* centered hero */;
+  --section-gap:64px;
+  --card-pad:32px;
+  --primary-hover:#dc2e52;
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Firstory";
+}

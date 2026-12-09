@@ -1,0 +1,27 @@
+/* octopusenergy */
+:root{
+  --primary:#f050f8;
+  --on-primary:#100030;
+  --link:#60f0f8 /* cyan */;
+  --accent:#60f0f8 /* cyan */;
+  --bg:#100030 /* canvas */;
+  --surface:#180048 /* canvas-alt */;
+  --surface-2:#180048;
+  --text:#f0ffff /* foreground */;
+  --text-sub:#a49fc8 /* muted */;
+  --text-mute:#a49fc8;
+  --line:rgba(88,64,255,.4) /* brand-accent alpha */;
+  --primary-soft:#180048;
+  --surface-inv:#180048;
+  --hero-bg:#180048 /* canvas-alt */;
+  --on-hero:#60f0f8 /* cyan headline */;
+  --hero-align:center /* centered hero */;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --section-gap:64px;
+  --primary-hover:#d346da;
+  --font:"Chromatophore","Helvetica","Arial","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Octopus Energy";
+}

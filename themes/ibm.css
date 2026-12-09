@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600&display=swap");
+/* IBM, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f4f4f4;
+  --text:#161616;
+  --text-sub:#525252;
+  --line:#c6c6c6;
+  --primary:#0f62fe;
+  --link:#0062fe;
+  --accent:#0f62fe;
+  --font:"IBM Plex Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --hero-bg:#161616;
+  --on-hero:#ffffff;
+  --fs-hero:53.65px;
+  --fw-head:300;
+  --ls-head:0;
+  --primary-hover:#0d56df;
+  --on-primary:#ffffff;
+  --brand:"IBM";
+}

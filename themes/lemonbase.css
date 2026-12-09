@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Onest:wght@500;700&display=swap");
+/* Lemonbase, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#111111;
+  --surface:#1a1a1a;
+  --surface-2:#161616;
+  --surface-inv:#fafafa;
+  --text:#fafafa;
+  --text-sub:#cfd3d8;
+  --text-mute:#677583;
+  --line:rgba(255,255,255,.12);
+  --line-strong:rgba(255,255,255,.2);
+  --primary:#ffffff;
+  --primary-hover:#cfd3d8;
+  --on-primary:#1a2128;
+  --primary-soft:#1f2328;
+  --accent:#cfd3d8;
+  --font:"Pretendard";
+  --font-head:"Onest","Pretendard";
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --hero-bg:var(--surface);
+  --on-hero:#fafafa;
+  --fs-hero:56px;
+  --fw-head:700;
+  --brand:"Lemonbase";
+}
+.chip{background:#111111}

@@ -1,0 +1,19 @@
+/* shinhanbank */
+:root{
+  --primary:#0046ff /* brand-primary */;
+  --on-primary:#ffffff /* on-dark */;
+  --text:#24272d /* group-ink */;
+  --text-sub:#666666 /* banking-text */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f3f6fb /* group-surface */;
+  --accent:#005df9 /* group-live-blue */;
+  --r-sm:30px /* group-action */;
+  --r-md:24px /* group-selector */;
+  --r-lg:24px;
+  --r-hero:24px;
+  --header-h:92px /* group navigation */;
+  --primary-hover:#003de0;
+  --font:"OneShinhan","Spoqa","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Shinhan Bank";
+}

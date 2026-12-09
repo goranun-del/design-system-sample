@@ -1,0 +1,14 @@
+/* Alibaba Cloud */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#0d0d0e; /* background, heading */
+  --text:#0d0d0e; --text-sub:#3d3d3d; --text-mute:#999999; --line:#dde8ff; --line-strong:#c8d9fd; /* heading, content-ink, foreground, secondary */
+  --primary:#1354ee; --primary-hover:#0033cc; --primary-press:#0033cc; --primary-soft:#dde8ff; --on-primary:#ffffff;
+  --link:#1366ec; --accent:#ff6a00; /* navigation-hover, brand-orange */
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-lg:18px; --fw-med:500;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:0 4px 20px rgba(0,0,0,.1); --shadow-sm:none; /* expanded search */
+  --header-h:64px; --btn-h:50px; --btn-px:20px;
+  --dur:.25s; --ease:cubic-bezier(.25,.46,.45,.94);
+  --brand:"Alibaba Cloud";
+}

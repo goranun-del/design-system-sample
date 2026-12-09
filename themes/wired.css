@@ -1,0 +1,13 @@
+/* WIRED, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --surface-inv:#000000;   /* canvas/band/ink */
+  --text:#000000; --text-sub:#333333; --text-mute:#767676;   /* ink/body/metadata */
+  --line:#cccccc; --line-strong:#cccccc;   /* line */
+  --primary:#000000; --primary-hover:#1a1a1a; --on-primary:#ffffff;   /* ink-800 */
+  --accent:#e90c17; --danger:#cc0000; --success:#0a7d3f; --warning:#b86e00; --info:#0a66c2;   /* accent */
+  --font:"Akkurat","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:2px; --r-lg:2px; --r-hero:0px;
+  --container:1200px; --shadow:none; --shadow-sm:none; --gap:12px;   /* 밀도 높은 에디토리얼 */
+  --brand:"WIRED";
+}
+.btn{text-transform:uppercase;letter-spacing:.06em;border-radius:0}

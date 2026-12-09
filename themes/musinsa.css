@@ -1,0 +1,12 @@
+/* Musinsa, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#000000;   /* canvas/primary */
+  --text:#000000; --text-sub:#666666; --text-mute:#666666;   /* foreground/muted */
+  --line:#ebebeb; --line-strong:#ebebeb;   /* line */
+  --primary:#000000; --primary-hover:#333333; --on-primary:#ffffff;
+  --accent:#000000;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;   /* control/square */
+  --shadow:none; --shadow-sm:none;
+  --brand:"Musinsa";
+}

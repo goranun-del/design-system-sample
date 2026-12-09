@@ -1,0 +1,17 @@
+/* Coinbase, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#eef0f3;  /* surface */
+  --text:#0a0b0d;  /* foreground */
+  --text-sub:#5b616e;  /* muted */
+  --primary:#0052ff;  /* primary */
+  --primary-hover:#578bfa;  /* primary-hover */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#0667d0;  /* link */
+  --surface-inv:#0a0b0d;  /* dark-section */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:8px; --r-lg:16px; --r-hero:40px;
+  
+  --brand:"Coinbase";
+}

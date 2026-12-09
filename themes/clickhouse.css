@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* ClickHouse */
+:root{
+  --bg:#131312; --surface:#282828; --surface-2:#141414; --surface-inv:#282828;
+  --text:#ffffff; --text-sub:#dfdfdf; --text-mute:#9a9a9a; --line:#414141; --line-strong:#4f5101;
+  --primary:#faff69; --primary-hover:#e8ec55; --primary-press:#d6da45; --primary-soft:#2a2b0a; --on-primary:#151515;
+  --link:#faff69; --accent:#faff69;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:10px; --shadow:none;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"ClickHouse";
+}

@@ -1,0 +1,25 @@
+/* Codeit, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f6f8;
+  --text:#333236;
+  --text-mute:#888893;
+  --line:#e5e5ea;
+  --line-strong:#dddee4;
+  --primary:#9933ff;
+  --primary-hover:#760dde;
+  --primary-soft:#fbf5ff;
+  --accent:#b363fd;
+  --font:"Pretendard","SpoqaHanSansNeo";
+  --r-sm:10px;
+  --r-md:16px;
+  --r-lg:20px;
+  --r-hero:28px;
+  --hero-bg:#3d1457;
+  --on-hero:#ffffff;
+  --fs-hero:48px;
+  --fw-head:800;
+  --on-primary:#ffffff;
+  --brand:"Codeit";
+}

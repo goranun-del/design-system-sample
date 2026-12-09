@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* LayerX, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f8fa; --surface-inv:#1f2832;   /* canvas/grey-50/grey-800 */
+  --text:#152632; --text-sub:#4a5360; --text-mute:#9aa4b2;   /* ink/grey-600/grey-400 */
+  --line:#e3e6eb; --line-strong:#cbd1d9;   /* grey-200/300 */
+  --primary:#534dff; --primary-hover:#403ae6; --on-primary:#ffffff; --primary-soft:#eeedff;
+  --accent:#8dbbff; --success:#1fa971; --danger:#e5484d; --warning:#f5a623; --info:#3e63dd;   /* sky */
+  --hero-bg:linear-gradient(135deg,#534dff,#7b6cff);   /* gradient-end */
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --container:1200px; --section-gap:96px; --card-pad:24px;
+  --brand:"LayerX";
+}

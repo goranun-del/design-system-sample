@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* SurveyCake */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --surface-inv:#000000; /* canvas, surface-mute, ink-strong */
+  --text:#3e3e3e; --text-sub:#3e3e3e; --text-mute:#9b9b9b; --line:#dddddd; --line-strong:#dddddd; /* ink, muted, hairline */
+  --primary:#3dba90; --primary-hover:#34a07d; --primary-press:#2b8568; --primary-soft:#f2f2f2; --on-primary:#ffffff; /* surface-gray */
+  --link:#0073b7; --accent:#5f54e0; --warning:#f5b849; --danger:#f26659; --info:#0073b7; /* accent-* */
+  --font:"Noto Sans TC","Helvetica Neue","Microsoft JhengHei","Pretendard","Noto Sans KR",sans-serif;
+  --fs-hero:42px; --fs-xl:36px; --fw-head:900; --ls-head:0.02em; --lh:1.75;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --shadow:0 2px 8px rgba(0,0,0,.06); --shadow-sm:none; --container:1140px; --btn-h:60px; --section-gap:80px; --hero-align:center;
+  --dur:.25s;
+  --brand:"SurveyCake";
+}

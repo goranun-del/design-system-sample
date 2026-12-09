@@ -1,0 +1,17 @@
+/* myrealtrip : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f6f7;
+  --text:#495056;
+  --text-sub:#666d75;
+  --line:#ced4da;
+  --primary:#2b96ed;
+  --primary-hover:#2584d0;
+  --on-primary:#ffffff;
+  --accent:#2b96ed;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:12px; --r-hero:16px;
+  --btn-h:40px; --input-h:48px;
+  --brand:"MyRealTrip";
+}

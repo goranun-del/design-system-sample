@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;600&display=swap");
+/* Nintendo */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f8f8; --surface-inv:#484848; /* canvas, surface, foreground */
+  --text:#484848; --text-sub:#484848; --text-mute:#727272; --line:#dadada; --line-strong:#c8c8c8; /* foreground, muted, hairline, neutral-light */
+  --primary:#e60012; --primary-hover:#ac000d; --primary-press:#ac000d; --primary-soft:#efefef; --on-primary:#ffffff; /* surface-alt */
+  --link:#4b5cce; --accent:#4b5cce; /* accent-blue */
+  --font:"Geologica","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-lg:18px; --fs-hero:28px; --fw-head:600; --ls-head:0;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:16px; /* md, lg, round */
+  --shadow:none; --shadow-sm:none; --container:1144px; --btn-h:48px; --btn-px:24px;
+  --dur:.2s; --ease:ease-in-out;
+  --brand:"Nintendo";
+}

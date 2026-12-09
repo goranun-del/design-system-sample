@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* kakaopay KakaoPay, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ffeb00; /* primary */
+  --primary-hover:#e0ce00; /* 계산(primary 어둡게) */
+  --on-primary:#060b11; /* ink */
+  --text:#191c20; /* title */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#eff2f4; /* band */
+  --line:#d2d2d2; /* control-border */
+  --accent:#060b11; /* ink */
+  --surface-inv:#060b11; /* ink */
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --on-hero:#111111;
+  --header-h:84px; /* 헤더 84px */
+  --brand:"KakaoPay";
+}
+.chip{background:rgba(0,0,0,.1)}

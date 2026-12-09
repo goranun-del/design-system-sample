@@ -1,0 +1,12 @@
+/* Mercari */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#222222; /* canvas, foreground */
+  --text:#222222; --text-sub:#6b6b6b; --text-mute:#6b6b6b; /* foreground, muted */
+  --primary:#5356ee; --primary-hover:#4346d4; --on-primary:#ffffff; /* public-action */
+  --link:#5356ee; --accent:#5356ee;
+  --font:"Averta","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:48px; --fw-head:600; --ls-head:-0.01em;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px; /* compact, image */
+  --shadow:none; --shadow-sm:none; --btn-h:32px; --btn-px:16px;
+  --brand:"Mercari";
+}

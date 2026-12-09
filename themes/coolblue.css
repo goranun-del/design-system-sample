@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* Coolblue, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f7fc; --surface-inv:#1b1e24;   /* canvas/surface-secondary */
+  --text:#1b1e24; --text-sub:#5b5c62; --text-mute:#6c6e75;   /* foreground/text-additional/text-subtle */
+  --line:#d2d5d5; --line-strong:#d2d5d5;   /* border */
+  --primary:#285dab; --primary-hover:#1c4684; --primary-press:#14315c; --on-primary:#ffffff; --primary-soft:#f2f7fc;
+  --link:#0072d1; --accent:#ff6600; --success:#008a00; --danger:#da001e; --warning:#ed9f02;
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Dobra Slab","Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --brand:"Coolblue";
+}

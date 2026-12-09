@@ -1,0 +1,9 @@
+/* U-NEXT */
+:root{
+  --bg:#000a17; --surface:#141e2b; --surface-2:#0a1421; --surface-inv:#0f1926;
+  --text:#ffffff; --text-sub:rgba(255,255,255,.7); --text-mute:rgba(255,255,255,.45); --line:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.3);
+  --primary:#0080de; --primary-hover:#2ca5ff; --primary-press:#0069b8; --primary-soft:#0f1926; --on-primary:#ffffff; --link:#2ca5ff; --accent:#0080de;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px; --shadow:none;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"U-NEXT";
+}

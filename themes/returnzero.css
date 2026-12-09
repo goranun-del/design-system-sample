@@ -1,0 +1,21 @@
+/* Return Zero, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#222222;
+  --text-sub:#555555;
+  --text-mute:#999999;
+  --line:#eeeeee;
+  --line-strong:#cccccc;
+  --primary:#222222;
+  --primary-hover:#000000;
+  --accent:#3a89ff;
+  --font:"Pretendard";
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:20px;
+  --r-hero:20px;
+  --fw-head:600;
+  --on-primary:#ffffff;
+  --brand:"Return Zero";
+}

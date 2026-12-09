@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Sora:wght@400;600;700&display=swap");
+/* XREX */
+:root{
+  --bg:#dbdbdc; --surface:#ffffff; --surface-2:#f8f8f8; --surface-inv:#2d2f2f; /* page, canvas, surface, dark-chip */
+  --text:#0d0e0f; --text-sub:#696a6a; --text-mute:#b2b3b3; --line:#eeeeee; --line-strong:#b2b3b3; /* ink, muted, faint, hairline */
+  --primary:#275cfd; --primary-hover:#153fda; --primary-press:#153fda; --primary-soft:#ebf2ff; --on-primary:#ffffff; /* surface-blue */
+  --link:#2250f7; --accent:#4d88ff; --success:#22c55e; /* link-light */
+  --hero-bg:#081b68; --on-hero:#ffffff; --hero-align:center; /* navy */
+  --font:"Manrope","Pretendard","Noto Sans KR",system-ui,sans-serif; --font-head:"Sora","Manrope","Pretendard",sans-serif;
+  --fs-hero:63px; --fs-xl:39px; --fw-head:600; --ls-head:-0.01em;
+  --r-sm:15px; --r-md:15px; --r-lg:15px; --r-hero:15px;
+  --shadow:0 0 50px rgba(0,0,0,.1); --shadow-sm:none; --btn-h:49px; --btn-px:15px; --gap:15px; --section-gap:81px;
+  --dur:.22s;
+  --brand:"XREX";
+}
+.chip{background:#2d2f2f;color:#fff}

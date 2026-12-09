@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* Dcard, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f2f2f2;
+  --surface:#ffffff;
+  --text:#000000;
+  --line:#cacaca;
+  --primary:#3397cf;
+  --primary-hover:#5ab0db;
+  --primary-soft:#e7f3f9;
+  --accent:#ffc51b;
+  --link:#006aa6;
+  --success:#49bd69;
+  --danger:#ea5c5c;
+  --warning:#f0a955;
+  --surface-inv:#2c2c2c;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --container:1280px;
+  --gap:12px;
+  --on-primary:#ffffff;
+  --brand:"Dcard";
+}

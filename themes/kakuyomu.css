@@ -1,0 +1,12 @@
+/* Kakuyomu, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f2f1f0;   /* background/surface */
+  --text:#222222; --text-sub:#666666; --text-mute:#666666;   /* foreground/muted */
+  --line:#dddddd; --line-strong:#dddddd;   /* border */
+  --primary:#4baae0; --primary-hover:#0990cc; --on-primary:#ffffff; --primary-soft:#e9f5fb;   /* hero-surface */
+  --link:#0081c2; --accent:#4baae0;
+  --r-sm:3px; --r-md:3px; --r-lg:4px; --r-hero:0px;   /* m/1l/square */
+  --header-h:50px;   /* 50px 헤더 */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Kakuyomu";
+}

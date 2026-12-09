@@ -1,0 +1,19 @@
+/* banksalad : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f0f2f5;
+  --text:#111111;
+  --text-sub:#555c68;
+  --text-mute:#9fa4b0;
+  --line:#f0f2f5;
+  --primary:#13bd7e;
+  --primary-hover:#06a96c;
+  --on-primary:#ffffff;
+  --accent:#13bd7e;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:24px; --r-hero:24px;
+  --shadow:none;
+  --brand:"Banksalad";
+}
+.card,.item{box-shadow:none}

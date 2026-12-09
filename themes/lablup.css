@@ -1,0 +1,19 @@
+/* Lablup, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fafafa;  /* surface */
+  --text:#000000;  /* ink */
+  --text-sub:#606060;  /* muted */
+  --text-mute:#929292;  /* faint */
+  --line:#e5e5e5;  /* hairline */
+  --primary:#28ab6c;  /* primary */
+  --primary-hover:#249a61;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#03b5e5;  /* cyan */
+  --surface-inv:#1a1a1a;  /* dark-card */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:8px; --r-lg:18px; --r-hero:24px;
+  --btn-px:24px;  /* pill CTA pad 24-40 */
+  --brand:"Lablup";
+}

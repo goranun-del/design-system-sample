@@ -1,0 +1,29 @@
+/* Wavve, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#1b1b1b;
+  --surface:#252525;
+  --surface-2:#0b0b13;
+  --text:#ffffff;
+  --text-sub:#a5a5a5;
+  --text-mute:#717171;
+  --line:#2f2f2f;
+  --line-strong:#2f2f2f;
+  --primary:#ffffff;
+  --primary-hover:#a5a5a5;
+  --on-primary:#1b1b1b;
+  --primary-soft:#252525;
+  --accent:#a5a5a5;
+  --font:"Pretendard";
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:12px;
+  --header-h:74px;
+  --container:1240px;
+  --cols:5;
+  --gap:10px;
+  --hero-bg:#0b0b13;
+  --on-hero:#ffffff;
+  --brand:"Wavve";
+}
+.chip{background:#252525}

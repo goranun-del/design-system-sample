@@ -1,0 +1,14 @@
+/* idus (Backpackr) */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f5f5; --surface-inv:#111111; /* canvas, surface, ink */
+  --text:#333333; --text-sub:#666666; --text-mute:#999999; --line:#e5e7eb; --line-strong:#acacac; /* text, text-muted, text-faint, divider, border-strong */
+  --primary:#ef7014; --primary-hover:#d7650f; --primary-press:#bf5a0d; --on-primary:#ffffff;
+  --link:#ef7014; --accent:#ff4b50; --danger:#ff4b50; /* sale */
+  --font:-apple-system,"system-ui","Malgun Gothic","Apple SD Gothic Neo","Pretendard",sans-serif;
+  --fs-sm:14px; --fs-lg:18px; --fw-head:700; --ls-head:0;
+  --r-sm:2px; --r-md:6px; --r-lg:6px; --r-hero:6px; /* cta, card */
+  --shadow:none; --shadow-sm:none; --btn-h:48px; --btn-px:16px; --card-pad:10px;
+  --dur:0s;
+  --brand:"idus";
+}
+.chip,.seg,.seg a{border-radius:36px}

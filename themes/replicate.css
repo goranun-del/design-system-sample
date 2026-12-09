@@ -1,0 +1,9 @@
+/* Replicate */
+:root{
+  --bg:#fcfcfc; --surface:#ffffff; --text:#202020; --text-sub:#4e4e4e; --text-mute:#8d8d8d; --line-strong:#bbbbbb;
+  --primary:#202020; --primary-hover:#000000; --on-primary:#fcfcfc; --link:#202020; --accent:#ea2804; --success:#2b9a66; --danger:#ea2804;
+  --r-sm:9999px;
+  --font:basier-square,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Replicate";
+}
+.btn{border-radius:9999px}

@@ -1,0 +1,23 @@
+/* Soomgo, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f7f9;
+  --text:#293341;
+  --text-sub:#6a7685;
+  --text-mute:#aab4bf;
+  --line:#e0e5eb;
+  --line-strong:#eff1f5;
+  --primary:#693bf2;
+  --primary-hover:#6302fb;
+  --primary-soft:#f1eeff;
+  --accent:#693bf2;
+  --font:"Pretendard";
+  --r-sm:12px;
+  --r-md:12px;
+  --r-lg:16px;
+  --r-hero:20.5px;
+  --on-primary:#ffffff;
+  --brand:"Soomgo";
+}
+.chip{border-radius:16px}

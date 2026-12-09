@@ -1,0 +1,10 @@
+/* Workday */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f0f1f2; --surface-inv:#022043; --text:#333333; --text-sub:#494949; --text-mute:#787878;
+  --line:#dfe2e6; --line-strong:#b6c1cc; --primary:#0057ae; --primary-hover:#004387; --primary-press:#004387; --primary-soft:#d7eafc; --on-primary:#ffffff;
+  --link:#0875e1; --accent:#f38b00; --success:#43c463; --warning:#ffa126; --danger:#de2e21; --hero-align:center;
+  --r-sm:8px; --r-md:12px; --r-lg:24px; --r-hero:24px;
+  --font:"Acid Grotesk",Arial,Helvetica,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Workday";
+}
+.btn{border-radius:24px}

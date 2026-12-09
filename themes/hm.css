@@ -1,0 +1,15 @@
+/* H&M (dark) */
+:root{
+  --bg:#000000; --surface:#000000; --surface-2:#333333; --surface-inv:#f2f2f2; /* background, sunken, foreground */
+  --text:#f2f2f2; --text-sub:#a0a0a0; --text-mute:#a0a0a0; --line:#5a5a5a; --line-strong:#5a5a5a; /* foreground, text-subtle, border-subtle */
+  --primary:#f2f2f2; --primary-hover:#e6e6e6; --primary-press:#cccccc; --primary-soft:#4d4d4d; --on-primary:#000000; /* fill-primary-*, fill-secondary-hover */
+  --link:#66bdff; --accent:#eb0010; /* info, logo */
+  --success:#00713d; --warning:#995e00; --danger:#ed4d58; --info:#66bdff;
+  --hero-bg:#333333; --on-hero:#f2f2f2;
+  --font:"HM Slussen","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fw-reg:100;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:0 0 32px rgba(34,34,34,.05); --shadow-sm:none; --btn-h:48px;
+  --brand:"H&M";
+}
+.chip{background:#000;color:#f2f2f2}

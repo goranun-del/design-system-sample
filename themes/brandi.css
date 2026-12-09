@@ -1,0 +1,18 @@
+/* Brandi, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#ebeef2;  /* badge-surface */
+  --text:#202429;  /* ink */
+  --text-mute:#808893;  /* badge-text */
+  --line:#e6e6e6;  /* option-border */
+  --primary:#1e1e1e;  /* action-direct */
+  --primary-hover:#1b1b1b;  /* derived from primary */
+  --on-primary:#ffffff;  /* action-on */
+  --accent:#ff365d;  /* promo-active */
+  --success:#00c73c;  /* action-partner */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:6px; --r-hero:6px;
+  
+  --brand:"Brandi";
+}

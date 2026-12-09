@@ -1,0 +1,17 @@
+/* finda Finda, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#4e2eed; /* primary */
+  --primary-hover:#7164f8; /* accent-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#010a26; /* ink */
+  --text-sub:#444857; /* body */
+  --text-mute:#737a94; /* muted-alt */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f6f6f9; /* surface */
+  --line:#e9e9e9; /* hairline */
+  --accent:#5d4cf2; /* accent */
+  --font:"SUIT","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:10px; --r-lg:10px; --r-hero:10px;
+  --brand:"Finda";
+}

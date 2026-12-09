@@ -1,0 +1,22 @@
+/* wconcept : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6;
+  --text:#222222;
+  --text-sub:#555555;
+  --text-mute:#999999;
+  --line:#e2e2e2;
+  --primary:#000000;
+  --primary-hover:#000000;
+  --primary-soft:#eeeeee;
+  --on-primary:#ffffff;
+  --accent:#ff4600;
+  --hero-bg:#222222;
+  --on-hero:#ffffff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:none; --container:1280px;
+  --brand:"W Concept";
+}
+.btn,.card,.item,.hero{border-radius:0}

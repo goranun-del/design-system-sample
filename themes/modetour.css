@@ -1,0 +1,15 @@
+/* Modetour */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f6f6; --surface-inv:#111111; /* canvas, surface, nav-ink */
+  --text:#000000; --text-sub:#555555; --text-mute:#888888; --line:#eaeaea; --line-strong:#d3dbd9; /* foreground, muted, color-line-dark, color-line-normal, border */
+  --primary:#009c75; --primary-hover:#008a68; --primary-press:#007a5c; --on-primary:#ffffff;
+  --link:#03a373; --accent:#00454d; /* all-menu-fg, hero-controls-bg */
+  --hero-bg:#00454d; --on-hero:#ffffff;
+  --font:"Pretendard","Modetour","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-xl:30px; --fw-head:700;
+  --r-sm:5px; --r-md:5px; --r-lg:10px; --r-hero:10px; /* button, card */
+  --shadow:0 0 6px rgba(17,17,17,.15); --shadow-sm:none; --container:1200px; --btn-h:52px;
+  --dur:.2s;
+  --brand:"Modetour";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

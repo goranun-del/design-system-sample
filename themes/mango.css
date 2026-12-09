@@ -1,0 +1,28 @@
+/* Mango, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f1eb;
+  --text:#121212;
+  --text-sub:#424242;
+  --text-mute:#737373;
+  --line:#ececec;
+  --line-strong:#c7c7c7;
+  --primary:#131313;
+  --primary-hover:#434343;
+  --primary-soft:#f5f1eb;
+  --accent:#e0d4c2;
+  --danger:#ba0000;
+  --success:#008905;
+  --warning:#b25d2e;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --header-h:56px;
+  --hero-bg:#131313;
+  --on-hero:#fdfdfd;
+  --on-primary:#ffffff;
+  --brand:"Mango";
+}
+.chip{background:#2a2a2a}

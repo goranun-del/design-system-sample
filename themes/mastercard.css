@@ -1,0 +1,25 @@
+/* Mastercard, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#FFFFFF;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#F7F7F7;  /* surface */
+  --text:#141413;  /* foreground */
+  --text-sub:#5A5A5A;  /* body */
+  --text-mute:#767676;  /* muted */
+  --line:#E0E0E0;  /* hairline */
+  --line-strong:#CCCCCC;  /* border-strong */
+  --primary:#141413;  /* primary */
+  --primary-hover:#333333;  /* primary-hover */
+  --on-primary:#FFFFFF;  /* on-primary */
+  --accent:#EB001B;  /* brand */
+  --success:#008A00;  /* success */
+  --danger:#EB001B;  /* error */
+  --info:#1A73E8;  /* info */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --container:1280px;  /* max content 1280 */
+  --section-gap:64px;
+  --card-pad:24px;
+  --shadow:0 2px 8px rgba(0,0,0,.08);  /* raised */
+  --brand:"Mastercard";
+}

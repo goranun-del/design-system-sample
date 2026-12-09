@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700;900&display=swap");
+/* posthog : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#fdfdf8;
+  --surface:#fdfdf8;
+  --surface-2:#eeefe9;
+  --text:#23251d;
+  --text-sub:#4d4f46;
+  --text-mute:#9ea096;
+  --line:#bfc1b7;
+  --primary:#1e1f23;
+  --primary-hover:#1a1b1e;
+  --primary-soft:#e5e7e0;
+  --on-primary:#ffffff;
+  --accent:#F54E00;
+  --hero-bg:#F54E00;
+  --on-hero:#ffffff;
+  --font:"IBM Plex Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:6px; --r-hero:6px;
+  --shadow:none; --warning:#F7A501;
+  --brand:"PostHog";
+}

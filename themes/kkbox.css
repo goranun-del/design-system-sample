@@ -1,0 +1,21 @@
+/* kkbox KKBOX, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#09cef6; /* primary */
+  --primary-hover:#07b5d8; /* 계산(primary 어둡게) */
+  --on-primary:#111111; /* canvas */
+  --text:#ffffff; /* foreground */
+  --text-sub:#cdcdcd; /* secondary-foreground */
+  --text-mute:#a0a0a0; /* muted-foreground */
+  --bg:#111111; /* canvas */
+  --surface:#1e1e1e; /* card-surface */
+  --surface-2:#232323; /* feature-surface */
+  --line:#232323; /* feature-surface */
+  --line-strong:#7d7d7d; /* footer-foreground */
+  --primary-soft:#232323; /* feature-surface */
+  --accent:#09cef6; /* brand */
+  --surface-inv:#1e1e1e; /* card-surface */
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:17px; --r-hero:30px;
+  --brand:"KKBOX";
+}
+.btn-p{border-radius:999px}

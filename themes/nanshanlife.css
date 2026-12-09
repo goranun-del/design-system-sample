@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600&display=swap");
+/* nanshanlife Nan Shan Life, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#006fbc; /* primary */
+  --primary-hover:#003b64; /* primary-deep */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#333333; /* foreground */
+  --text-sub:#4d4d4d; /* utility */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f3f3f3; /* utility-pressed */
+  --line:#e3e3e6; /* border */
+  --line-strong:#89bfe5; /* border-hover */
+  --accent:#f3af00; /* service-yellow */
+  --font:"Lexend Deca","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:17px; --r-hero:36px;
+  --brand:"Nan Shan Life";
+}

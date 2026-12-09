@@ -1,0 +1,14 @@
+/* Hyundai, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#1c1b1b;   /* footer */
+  --text:#000000; --text-sub:#444444; --text-mute:#999999;   /* ink/utility/muted */
+  --line:#999999; --line-strong:#999999;
+  --primary:#002c5f; --primary-hover:#001f44; --on-primary:#ffffff;
+  --accent:#007fa8; --link:#00aad2;   /* accent-teal/accent-cyan */
+  --font:"HyundaiSansTextKR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"HyundaiSansHeadKR","HyundaiSansTextKR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;   /* none */
+  --shadow:none; --shadow-sm:none;
+  --brand:"Hyundai";
+}
+.btn{border-radius:0}

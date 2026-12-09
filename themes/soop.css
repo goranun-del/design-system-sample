@@ -1,0 +1,17 @@
+/* soop : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f6f9;
+  --text:#17191c;
+  --text-sub:#757b8a;
+  --primary:#0182ff;
+  --primary-hover:#0072e0;
+  --primary-soft:#e8ebed;
+  --on-primary:#ffffff;
+  --accent:#0182ff;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:30px; --r-md:30px; --r-lg:30px; --r-hero:30px;
+  --brand:"soop";
+}
+.btn,.chip,.mini-search{border-radius:999px}

@@ -1,0 +1,19 @@
+/* Hankyung, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;  /* module-light-bg */
+  --text:#121212;  /* ink */
+  --text-sub:#585858;  /* foreground */
+  --line:#dddddd;  /* col-line-color */
+  --primary:#ca002c;  /* primary */
+  --primary-hover:#b60028;  /* derived from primary */
+  --on-primary:#f2dfcf;  /* on-primary */
+  --accent:#ca002c;  /* primary */
+  --danger:#b50000;  /* hk-up */
+  --info:#2853b2;  /* hk-down */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  
+  --brand:"Hankyung";
+}

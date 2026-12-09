@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&display=swap");
+/* portaly */
+:root{
+  --primary:#862983;
+  --on-primary:#ffffff;
+  --text:#333333 /* ink */;
+  --text-mute:#969696 /* muted */;
+  --bg:#f8f8f8 /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f2f2f2 /* surface-alt */;
+  --surface-inv:#0c2340 /* navy */;
+  --line:#d9d9d9 /* hairline */;
+  --accent:#00a6a3 /* teal */;
+  --hero-bg:linear-gradient(135deg,#6e28af,#ac8ffe) /* purple-hero */;
+  --on-hero:#ffffff;
+  --hero-align:center /* centered marketing column */;
+  --r-sm:6px;
+  --r-md:12px;
+  --r-lg:20px;
+  --r-hero:20px;
+  --section-gap:64px;
+  --primary-hover:#752473;
+  --font:"Noto Sans","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Portaly";
+}

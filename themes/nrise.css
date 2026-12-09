@@ -1,0 +1,17 @@
+/* NRISE, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fafafa;  /* surface */
+  --text:#222222;  /* ink */
+  --text-mute:#767676;  /* muted */
+  --primary:#ff0056;  /* primary */
+  --primary-hover:#e6004d;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#ff0056;  /* primary */
+  --surface-inv:#111111;  /* section-dark */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:30px; --r-md:10px; --r-lg:12px; --r-hero:24px;
+  
+  --brand:"NRISE";
+}

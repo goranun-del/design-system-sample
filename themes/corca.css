@@ -1,0 +1,24 @@
+/* corca */
+:root{
+  --primary:#056eb9;
+  --primary-hover:#163272 /* brand-deep */;
+  --on-primary:#ffffff;
+  --text:#1a1a1a /* foreground */;
+  --text-sub:#526071 /* secondary */;
+  --text-mute:#626975 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#f5f7fb /* surface-subtle */;
+  --surface-2:#eef2f7 /* surface-hover */;
+  --primary-soft:#eef6ff /* action-soft */;
+  --line:#e5e7eb /* border */;
+  --line-strong:#cad7ea /* border-strong */;
+  --accent:#419eff;
+  --hero-bg:#163272 /* brand-deep */;
+  --on-hero:#ffffff;
+  --r-sm:999px /* pill */;
+  --r-md:0px /* square */;
+  --r-lg:0px;
+  --r-hero:0px;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Corca";
+}

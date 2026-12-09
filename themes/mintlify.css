@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Mintlify */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --text:#0d0d0d; --text-sub:#666666; --text-mute:#888888; --line:#e5e5e5;
+  --primary:#0d0d0d; --primary-hover:#333333; --primary-soft:#d4fae8; --on-primary:#ffffff;
+  --link:#0fa76e; --accent:#18e299; --success:#0fa76e; --warning:#c37d0d; --danger:#d45656; --info:#3772cf;
+  --r-sm:8px; --r-md:16px; --r-lg:24px; --r-hero:24px; --shadow:none;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Mintlify";
+}
+.btn{border-radius:9999px}

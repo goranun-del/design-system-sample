@@ -1,0 +1,15 @@
+/* Klarna, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f9f8f5; --surface-inv:#0b051d;   /* canvas/inverse/primary */
+  --text:#0b051d; --text-sub:#504f5f; --text-mute:#96959f;   /* foreground/text-subtle/text-disabled */
+  --line:#e2e2e7; --line-strong:#c4c3ca;   /* border/border-neutral */
+  --primary:#0b051d; --primary-hover:#2c2242; --on-primary:#ffffff; --primary-soft:#efecff;   /* accent-subtle */
+  --accent:#7039e2; --link:#582fb4; --success:#046234; --danger:#ae1d1d; --warning:#fbc64d;
+  --hero-bg:#ffa8cd; --on-hero:#0b051d;   /* brand-pink */
+  --font:"Klarna Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Klarna Title","Klarna Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:99999px; --r-md:12px; --r-lg:16px; --r-hero:32px;   /* pill 버튼 */
+  --hero-align:center;
+  --brand:"Klarna";
+}
+.chip{background:rgba(255,255,255,.55);color:#0b051d}

@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700;900&display=swap");
+/* toss : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f9fafb;
+  --surface:#ffffff;
+  --surface-2:#f2f4f6;
+  --text:#191f28;
+  --text-sub:#4e5968;
+  --text-mute:#8b95a1;
+  --line:#e5e8eb;
+  --primary:#3182f6;
+  --primary-hover:#2272eb;
+  --primary-soft:#e8f3ff;
+  --on-primary:#ffffff;
+  --link:#1b64da;
+  --accent:#3182f6;
+  --font:"Toss Product Sans","IBM Plex Sans","Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:10px; --r-lg:14px; --r-hero:16px;
+  --danger:#e42939; --success:#03b26c; --info:#3182f6; --line-strong:#d1d6db;
+  --brand:"Toss";
+}

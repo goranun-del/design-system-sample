@@ -1,0 +1,18 @@
+/* riiid Riiid, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#14161a; /* ink */
+  --primary-hover:#111316; /* 계산(primary 어둡게) */
+  --on-primary:#fcfcfc; /* canvas */
+  --text:#14161a; /* ink */
+  --text-mute:#6c727f; /* muted-fg */
+  --bg:#fcfcfc; /* canvas */
+  --surface:#fafafa; /* card */
+  --surface-2:#f1f2f4; /* secondary */
+  --line:#e5e7eb; /* border */
+  --primary-soft:#e8eaed; /* muted */
+  --accent:#3b82f6; /* interactive-blue */
+  --danger:#ef4343; /* destructive */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --brand:"Riiid";
+}

@@ -1,0 +1,24 @@
+/* Devsisters, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#666666;
+  --line:#dcdcdc;
+  --primary:#ff5f00;
+  --primary-hover:#ff8200;
+  --primary-soft:#f8e8da;
+  --accent:#ffce00;
+  --font:"Pretendard";
+  --r-sm:8px;
+  --r-md:20px;
+  --r-lg:36px;
+  --r-hero:36px;
+  --header-h:48px;
+  --fw-head:900;
+  --on-primary:#ffffff;
+  --brand:"Devsisters";
+}
+header{background:var(--primary)}
+.logo,nav a{color:#fff}
+nav a.on,nav a:hover{color:#fff;border-color:#fff}

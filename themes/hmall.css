@@ -1,0 +1,24 @@
+/* hmall Hyundai Hmall, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff4321; /* primary */
+  --primary-hover:#d8391c; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#111111; /* foreground */
+  --text-sub:#333333; /* text-secondary */
+  --text-mute:#999999; /* text-quaternary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f8f8f8; /* bg-primary */
+  --line:#eeeeee; /* border-primary */
+  --line-strong:#dddddd; /* border-secondary */
+  --primary-soft:#fff0ed; /* primary-tint */
+  --accent:#ff2b14; /* primary-accent */
+  --link:#0078fb; /* informative */
+  --danger:#ff0000; /* negative */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:10px; --r-lg:20px; --r-hero:20px;
+  --container:415px; /* 쇼핑 컬럼 415px */
+  --cols:1;
+  --header-h:55px; /* sticky top nav 55px */
+  --brand:"Hyundai Hmall";
+}

@@ -1,0 +1,21 @@
+/* lezhin : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f4f4f5;
+  --text:#111115;
+  --text-sub:#36363a;
+  --text-mute:#a1a1a9;
+  --line:#e9e9ec;
+  --primary:#eb0014;
+  --primary-hover:#ce0011;
+  --primary-press:#c40017;
+  --on-primary:#ffffff;
+  --accent:#eb0014;
+  --hero-bg:#09090b;
+  --on-hero:#ffffff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --primary-hover:#c40017;
+  --brand:"Lezhin Comics";
+}

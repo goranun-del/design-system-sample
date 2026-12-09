@@ -1,0 +1,17 @@
+/* yanolja Yanolja, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#000000; /* primary */
+  --primary-hover:#000000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1b1c1f; /* foreground */
+  --text-mute:#6e6f73; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f7f8fb; /* surface-muted */
+  --line:#dadbdf; /* hairline */
+  --primary-soft:#f2f3f7; /* surface-hover */
+  --accent:#f54b1e; /* brand-yanolja-orange */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:16px; --r-hero:16px;
+  --brand:"Yanolja";
+}

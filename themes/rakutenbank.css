@@ -1,0 +1,19 @@
+/* Rakuten Bank, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* background */
+  --surface:#ffffff;
+  --surface-2:#f7f7f7;  /* surface-hover */
+  --text:#424242;  /* foreground */
+  --text-sub:#686868;  /* muted */
+  --line:#d9d9d9;  /* border */
+  --primary:#bf0000;  /* primary */
+  --primary-hover:#ec0606;  /* header-hover */
+  --primary-press:#8c0000;  /* header-pressed */
+  --on-primary:#ffffff;
+  --link:#006ea7;  /* link */
+  --accent:#bf0000;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:5px; --r-lg:10px; --r-hero:10px;
+  --dur:.3s;
+  --brand:"Rakuten Bank";
+}

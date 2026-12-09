@@ -1,0 +1,18 @@
+/* Korea Expressway Corporation, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;  /* notice-hover */
+  --text:#333333;  /* foreground */
+  --text-sub:#464c53;  /* inactive-tab */
+  --text-mute:#999999;  /* muted-footer */
+  --line:#cdd1d5;  /* tile-border */
+  --primary:#063a74;  /* service-fill */
+  --primary-hover:#021a35;  /* service-hover */
+  --on-primary:#ffffff;
+  --accent:#03147c;  /* active-slide */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:12px; --r-lg:12px; --r-hero:12px;
+  --dur:.3s;--ease:ease-in-out;
+  --brand:"Korea Expressway Corporation";
+}

@@ -1,0 +1,19 @@
+/* gangnamunni */
+:root{
+  --primary:#131517 /* foreground */;
+  --on-primary:#ffffff;
+  --text:#131517 /* foreground */;
+  --text-sub:#697683 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#eff2f5 /* surface */;
+  --line:#b5bfc9 /* border */;
+  --accent:#131517;
+  --r-sm:6px /* cta */;
+  --r-md:6px;
+  --r-lg:20px /* card */;
+  --r-hero:20px;
+  --primary-hover:#101214;
+  --font:"PretendardVariable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"gangnamunni";
+}

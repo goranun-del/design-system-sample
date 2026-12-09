@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+/* sakura-internet : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#1d1d1d;
+  --text-sub:#6d6d75;
+  --line:#cccccf;
+  --primary:#ff5577;
+  --primary-hover:#e04a68;
+  --on-primary:#ffffff;
+  --accent:#ff5577;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --brand:"Sakura Internet";
+}
+.btn{border-radius:46px}

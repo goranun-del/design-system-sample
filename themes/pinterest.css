@@ -1,0 +1,17 @@
+/* Pinterest, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#211922;  /* consumer-ink */
+  --text-sub:#62625b;  /* muted */
+  --line-strong:#91918c;  /* control-border */
+  --primary:#e60023;  /* primary */
+  --primary-hover:#cf0020;  /* derived from primary */
+  --primary-soft:#e5e5e0;  /* secondary-surface */
+  --on-primary:#ffffff;  /* on-action */
+  --accent:#e60023;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --btn-h:48px;--input-h:48px;  /* 48px controls */
+  --brand:"Pinterest";
+}

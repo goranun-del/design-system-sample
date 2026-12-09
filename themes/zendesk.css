@@ -1,0 +1,12 @@
+/* Zendesk Garden, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#293239;   /* canvas/foreground */
+  --text:#293239; --text-sub:#5c6970; --text-mute:#5c6970;   /* foreground/muted */
+  --line:#b0b8be; --line-strong:#b0b8be;   /* border */
+  --primary:#1f73b7; --primary-hover:#17598f; --on-primary:#ffffff;
+  --accent:#1f73b7; --success:#4eab89; --danger:#cd3642;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;   /* control */
+  --header-h:80px;   /* 80px 헤더 */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Zendesk Garden";
+}

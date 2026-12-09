@@ -1,0 +1,19 @@
+/* Genesis, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#111111;  /* primary */
+  --text-sub:#535356;  /* foreground */
+  --text-mute:#929296;  /* muted */
+  --line:#ceced0;  /* primary-mid */
+  --primary:#111111;  /* primary */
+  --primary-hover:#3a3a3c;  /* primary-hover */
+  --primary-press:#252527;  /* primary-pressed */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#af6249;  /* secondary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --container:1680px;  /* content max 1680 */
+  --gutter:50px;  /* 50px inset */
+  --brand:"Genesis";
+}

@@ -1,0 +1,17 @@
+/* ohouse : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#2f3438;
+  --text-sub:#424242;
+  --text-mute:#828c94;
+  --line:#e0e0e0;
+  --primary:#00a1ff;
+  --primary-hover:#008de0;
+  --on-primary:#ffffff;
+  --accent:#00a1ff;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none;
+  --brand:"Ohouse";
+}

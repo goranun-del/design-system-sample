@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+/* retool */
+:root{
+  --primary:#3c3c3c /* action-primary */;
+  --primary-hover:#1a1a1a /* cod-gray */;
+  --on-primary:#ffffff;
+  --text:#1a1a1a /* cod-gray */;
+  --text-sub:#6b6b6b /* muted */;
+  --text-mute:#8a8a8a /* caption */;
+  --bg:#f4f5ef /* light-100 */;
+  --surface:#ffffff;
+  --surface-2:#e9ebdf /* green-white */;
+  --surface-inv:#232323 /* panel */;
+  --line:#dcded2 /* light-200 */;
+  --line-strong:#cacbbf /* light-border */;
+  --accent:#e0613a /* burnt-sienna */;
+  --success:#2fa86a;
+  --danger:#e5484d /* error */;
+  --warning:#e0a23a;
+  --hero-bg:#1a1a1a /* cod-gray */;
+  --on-hero:#e9ebdf /* green-white */;
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --container:1200px /* max-width */;
+  --section-gap:64px;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Retool";
+}
+.chip{background:rgba(233,235,223,.14);color:#e9ebdf}

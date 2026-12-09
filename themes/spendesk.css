@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+/* Spendesk */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f3f4ef; --surface-inv:#191b1b; --text:#191b1b; --text-sub:#636363; --line-strong:#cccccc;
+  --primary:#7136ed; --primary-hover:#5d21d2; --primary-press:#4b1baf; --primary-soft:#f7f4fd; --on-primary:#ffffff;
+  --link:#5d21d2; --accent:#4ac8c6; --danger:#f04c74; --font-head:Roobert,Inter,Pretendard,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px; --btn-h:44px;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Spendesk";
+}

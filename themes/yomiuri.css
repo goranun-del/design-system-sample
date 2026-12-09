@@ -1,0 +1,24 @@
+/* yomiuri */
+:root{
+  --primary:#ff7600 /* cta-orange */;
+  --primary-hover:#ff8c29 /* cta-orange-hover */;
+  --on-primary:#ffffff;
+  --text:#1e2428 /* ink */;
+  --text-sub:#4d5760 /* foreground */;
+  --text-mute:#8e9193 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f4f4f4 /* surface-grey */;
+  --surface-inv:#4b0082 /* brand-purple */;
+  --primary-soft:#f3e3ff /* tint-lavender */;
+  --line:#e5e5e5 /* border-light */;
+  --accent:#4b0082 /* brand-purple */;
+  --hero-bg:#4b0082 /* brand-purple */;
+  --on-hero:#ffffff;
+  --r-sm:2px;
+  --r-md:3px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Yomiuri Shimbun";
+}

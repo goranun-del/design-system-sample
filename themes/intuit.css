@@ -1,0 +1,8 @@
+/* Intuit QuickBooks */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#000000; --text-mute:#6b6c72;
+  --primary:#0d333f; --primary-hover:#082229; --on-primary:#ffffff; --link:#055393; --accent:#055393;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;
+  --font:"Avenir Next forINTUIT","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Intuit QuickBooks";
+}

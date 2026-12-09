@@ -1,0 +1,19 @@
+/* otto : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f0f0f0;
+  --surface:#ffffff;
+  --surface-2:#f0f0f0;
+  --text:#212121;
+  --text-sub:#6d6d6d;
+  --text-mute:#949494;
+  --line:#f0f0f0;
+  --primary:#dc001d;
+  --primary-hover:#c10019;
+  --on-primary:#ffffff;
+  --link:#2366cb;
+  --accent:#eb001f;
+  --font:"OTTO Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --line-strong:#cccccc; --success:#227642; --warning:#ae4518; --danger:#b30023;
+  --brand:"OTTO";
+}

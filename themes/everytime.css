@@ -1,0 +1,12 @@
+/* Everytime */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f9f9f9; --surface-inv:#292929; /* background, subtle, dark */
+  --text:#444444; --text-sub:#737373; --text-mute:#a6a6a6; --line:#ededed; --line-strong:#a6a6a6; /* foreground, secondary, muted, border */
+  --primary:#f91f15; --primary-hover:#dd1a10; --primary-press:#c2160d; --primary-soft:#f2f2f2; --on-primary:#ffffff; /* primary, field */
+  --link:#f91f15; --accent:#f91f15;
+  --fs-sm:14px; --fs-xl:22px; --fw-bold:700;
+  --r-sm:12px; --r-md:12px; --r-lg:12px; --r-hero:12px; /* control */
+  --shadow:none; --shadow-sm:none; --btn-h:44px; --btn-px:24px; --input-h:44px;
+  --dur:0s;
+  --brand:"Everytime";
+}

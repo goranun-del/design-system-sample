@@ -1,0 +1,9 @@
+/* Dr.Now */
+:root{
+  --bg:#fbfcfd; --surface:#ffffff; --surface-2:#f7f9fa; --text:#1a1b1c; --text-sub:#707882; --text-mute:#9aa0aa;
+  --line:#dce0e6; --primary:#ff8d00; --primary-hover:#fd7e14; --primary-press:#f76707; --primary-soft:#fff4e6; --on-primary:#ffffff;
+  --link:#f76707; --accent:#ff8d00; --info:#228be6; --warning:#fcc419; --danger:#fa5252; --surface-inv:#383c43;
+  --r-sm:8px; --r-md:12px; --r-lg:20px; --r-hero:20px;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Dr.Now";
+}

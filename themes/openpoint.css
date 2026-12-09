@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* OPENPOINT, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f3f3f3;
+  --text:#000000;
+  --text-sub:#48484e;
+  --text-mute:#9696ad;
+  --line:#eeeef5;
+  --line-strong:#cccccc;
+  --primary:#8081ff;
+  --primary-soft:#f5f2ff;
+  --accent:#0abbb5;
+  --danger:#e60012;
+  --font:"Noto Sans TC","Microsoft JhengHei","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --container:1200px;
+  --cols:3;
+  --primary-hover:#7071e0;
+  --on-primary:#ffffff;
+  --brand:"OPENPOINT";
+}

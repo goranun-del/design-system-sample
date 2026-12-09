@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap");
+/* dealicious : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#ebeef6;
+  --text:#000000;
+  --text-sub:#3e4149;
+  --text-mute:#8f97a7;
+  --line:#dfe3ed;
+  --primary:#222222;
+  --primary-hover:#1d1d1d;
+  --on-primary:#ffffff;
+  --accent:#1a2241;
+  --hero-bg:#222222;
+  --on-hero:#ffffff;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:40px; --r-md:40px; --r-lg:50px; --r-hero:40px;
+  --container:1200px;
+  --brand:"Sinsang Market";
+}
+.btn,.chip{border-radius:50px}

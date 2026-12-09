@@ -1,0 +1,12 @@
+/* Warp, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#faf9f6; --surface:#faf9f6; --surface-2:#faf9f6; --surface-inv:#1a1a18;   /* parchment/input-bg */
+  --text:#353534; --text-sub:#454545; --text-mute:#868584;   /* earth-gray/charcoal/stone-gray */
+  --line:#afaeac; --line-strong:#afaeac;   /* ash-gray */
+  --primary:#353534; --primary-hover:#454545; --on-primary:#faf9f6;   /* button-dark-pill */
+  --accent:#666469;   /* muted-purple */
+  --font:"Matter Regular","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:50px; --r-md:8px; --r-lg:12px; --r-hero:12px;   /* full pill */
+  --section-gap:80px; --hero-align:center;   /* 섹션 80-120px */
+  --brand:"Warp";
+}

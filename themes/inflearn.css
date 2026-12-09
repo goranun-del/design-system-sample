@@ -1,0 +1,19 @@
+/* inflearn : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f8f9fa;
+  --text:#212529;
+  --text-sub:#495057;
+  --line:#dee2e6;
+  --primary:#00c471;
+  --primary-hover:#00a760;
+  --primary-soft:#f1f3f5;
+  --on-primary:#ffffff;
+  --link:#228be6;
+  --accent:#00c471;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:32px; --r-hero:32px;
+  --info:#228be6;
+  --brand:"Inflearn";
+}

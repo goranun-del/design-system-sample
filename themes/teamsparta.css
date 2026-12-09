@@ -1,0 +1,18 @@
+/* teamsparta Team Sparta, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#fa0030; /* primary */
+  --primary-hover:#dc002a; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#0c0e13; /* ink */
+  --text-sub:#41414b; /* slate */
+  --text-mute:#858793; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f6f7; /* surface */
+  --line:#f1f1f3; /* surface-alt */
+  --accent:#ff4660; /* coral */
+  --surface-inv:#1d1e22; /* charcoal */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:16px; --r-hero:38px;
+  --brand:"Team Sparta";
+}

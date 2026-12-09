@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* GMO Pepabo */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f8fa; --surface-inv:#000000; /* canvas, surface-soft, ink-black */
+  --text:#393c41; --text-sub:#585c63; --text-mute:#767b85; --line:#dee0e3; --line-strong:#9297a1; /* ink, body, muted, hairline, faint */
+  --primary:#1f7ccc; --primary-hover:#0a62ad; --primary-press:#0a62ad; --primary-soft:#edeef0; --on-primary:#ffffff; /* primary-strong, surface */
+  --link:#005bac; --accent:#30f4c5; --success:#1dc487; --warning:#debf43; --danger:#cc1f24; --info:#1f7ccc; /* brand-mint, positive, notice, negative */
+  --hero-bg:#000000; --on-hero:#ffffff;
+  --font:"Open Sans","Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-xl:24px; --fw-head:700; --ls-head:0;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:0 1px 2px rgba(0,0,0,.12),0 -0.1px 1px rgba(0,0,0,.12); --shadow-sm:none; --btn-h:40px; --input-h:40px;
+  --dur:.2s;
+  --brand:"GMO Pepabo";
+}
+.chip{background:#30f4c5;color:#0e7365}

@@ -1,0 +1,21 @@
+/* justeat */
+:root{
+  --primary:#ff8000 /* brand-orange */;
+  --primary-hover:#f36805 /* product-orange */;
+  --on-primary:#2b2a28 /* interactive-primary */;
+  --text:#242e30 /* foreground-solid */;
+  --bg:#ffffff /* container-default */;
+  --surface:#ffffff;
+  --surface-2:#f6f3ef /* container-subtle */;
+  --line:#f0ece6 /* container-strong */;
+  --line-strong:#8c867e /* interactive-form */;
+  --link:#3147ad /* link-distinct */;
+  --accent:#c1dade /* support-brand-03 */;
+  --focus-ring:0 0 0 3px rgba(43,62,151,.35) /* focus-outer #2b3e97 */;
+  --r-sm:8px /* b */;
+  --r-md:12px /* c */;
+  --r-lg:16px /* d */;
+  --r-hero:24px /* g */;
+  --font:"JETSansDigital","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Just Eat";
+}

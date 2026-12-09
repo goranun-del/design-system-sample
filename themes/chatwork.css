@@ -1,0 +1,16 @@
+/* Chatwork, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#13202f;  /* foreground */
+  --text-sub:#645b4a;  /* secondary */
+  --text-mute:#949aa2;  /* muted */
+  --primary:#f03748;  /* brand */
+  --primary-hover:#df1c13;  /* link */
+  --on-primary:#ffffff;
+  --accent:#f03748;  /* brand */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:6px; --r-lg:15px; --r-hero:20px;
+  --brand:"Chatwork";
+}
+.btn{box-shadow:none}

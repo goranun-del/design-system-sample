@@ -1,0 +1,16 @@
+/* Thumbtack Thumbprint, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#2f3033;  /* foreground */
+  --text-sub:#676d73;  /* muted */
+  --line:#e9eced;  /* hairline */
+  --primary:#009fd9;  /* primary */
+  --primary-hover:#008fc3;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#009fd9;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --btn-px:24px;  /* doc primary pad 24 */
+  --brand:"Thumbtack Thumbprint";
+}

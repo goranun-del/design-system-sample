@@ -1,0 +1,22 @@
+/* Books.com.tw, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#fafafa;
+  --text:#000000;
+  --text-sub:#626364;
+  --line:#f0f0f0;
+  --primary:#12ae57;
+  --primary-soft:#f0f0f0;
+  --accent:#ef7a31;
+  --danger:#d0021b;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --container:1180px;
+  --header-h:40px;
+  --primary-hover:#0f994c;
+  --on-primary:#ffffff;
+  --brand:"Books.com.tw";
+}

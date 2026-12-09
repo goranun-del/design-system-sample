@@ -1,0 +1,28 @@
+/* malt */
+:root{
+  --primary:#fc5757;
+  --primary-hover:#d4524f;
+  --on-primary:#ffffff;
+  --text:#333330 /* heading */;
+  --text-sub:#4b4b4b /* foreground */;
+  --text-mute:#737370 /* text-support */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f7f5 /* surface */;
+  --primary-soft:#fff4f4 /* primary-10 */;
+  --line:#e0ded9 /* border */;
+  --accent:#0f6378 /* secondary */;
+  --danger:#e02d2d;
+  --success:#81b928;
+  --warning:#ffc200;
+  --hero-bg:#f7f7f5 /* warm off-white */;
+  --on-hero:#333330;
+  --font-head:"Agrandir Tight","Moderat",sans-serif;
+  --r-sm:30px /* pill */;
+  --r-md:12px;
+  --r-lg:24px;
+  --r-hero:24px;
+  --font:"Moderat","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Malt";
+}
+.chip{background:#ffffff;color:#333330}

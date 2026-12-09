@@ -1,0 +1,13 @@
+/* Jumpit, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fbfbfb; --surface-inv:#000000;   /* canvas/footer-plate */
+  --text:#000000; --text-sub:#444444; --text-mute:#888888;   /* heading/body/muted */
+  --line:#e5e5e5; --line-strong:#888888;
+  --primary:#000000; --primary-hover:#222222; --on-primary:#ffffff;   /* button-primary 검정 */
+  --accent:#00dd6d;   /* brand */
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:20px; --r-lg:20px; --r-hero:20px;
+  --hero-bg:#ffffff; --on-hero:#000000;   /* 흰 단일 캔버스 */
+  --brand:"Jumpit";
+}
+.chip{background:#fbfbfb;color:#000}

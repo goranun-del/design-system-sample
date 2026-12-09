@@ -1,0 +1,18 @@
+/* vinted Vinted, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#007782; /* primary */
+  --primary-hover:#004654; /* primary-dark */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#15191a; /* foreground */
+  --text-sub:#5a6566; /* text-subtle */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#edf2f2; /* surface-subtle */
+  --line:#b6bebf; /* border */
+  --primary-soft:#e6fafa; /* primary-extra-light */
+  --accent:#007782; /* primary */
+  --danger:#d04555; /* error */
+  --font:"V_INTER","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:12px; --r-lg:12px; --r-hero:12px;
+  --brand:"Vinted";
+}

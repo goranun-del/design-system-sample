@@ -1,0 +1,19 @@
+/* NHN Cloud, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#111111;
+  --text-mute:#727781;
+  --line-strong:#51565f;
+  --primary:#125de6;
+  --accent:#125de6;
+  --font:"Pretendard Variable";
+  --r-sm:30px;
+  --r-md:6px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --btn-h:40px;
+  --primary-hover:#0f51ca;
+  --on-primary:#ffffff;
+  --brand:"NHN Cloud";
+}

@@ -1,0 +1,30 @@
+/* 42dot, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f6f9;
+  --surface-inv:#32353f;
+  --text:#171717;
+  --text-sub:#333333;
+  --text-mute:#666666;
+  --line:#dddddd;
+  --primary:#5a46fa;
+  --primary-soft:#f6f6f9;
+  --accent:#737d8c;
+  --font:"Asta Sans","techSans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:67.5px;
+  --r-md:6.75px;
+  --r-lg:33.75px;
+  --r-hero:33.75px;
+  --shadow:none;
+  --hero-bg:#0d0d0d;
+  --on-hero:#ffffff;
+  --hero-pad:96px 48px;
+  --fs-hero:67.5px;
+  --fw-head:400;
+  --ls-head:-2.025px;
+  --primary-hover:#4f3ddc;
+  --on-primary:#ffffff;
+  --brand:"42dot";
+}
+.chip{background:#32353f}

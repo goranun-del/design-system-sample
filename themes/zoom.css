@@ -1,0 +1,20 @@
+/* zoom Zoom, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0b5cff; /* primary */
+  --primary-hover:#0d6bde; /* primary-hover */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* heading */
+  --text-sub:#222325; /* body */
+  --text-mute:#696b6e; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f3f8ff; /* surface-blue */
+  --line:#dfe3e8; /* hairline */
+  --line-strong:#d1dee2; /* border-light */
+  --primary-soft:#e6f0ff; /* surface-tint */
+  --accent:#00053d; /* brand-dark */
+  --surface-inv:#00053d; /* brand-dark */
+  --font:"Almaden Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --brand:"Zoom";
+}

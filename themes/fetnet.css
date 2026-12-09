@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* fetnet : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#202020;
+  --line:#ebebeb;
+  --primary:#d3060f;
+  --primary-hover:#b9050d;
+  --on-primary:#ffffff;
+  --accent:#ef3123;
+  --hero-bg:#d3060f;
+  --on-hero:#ffffff;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;
+  --shadow:none;
+  --brand:"Far EasTone";
+}

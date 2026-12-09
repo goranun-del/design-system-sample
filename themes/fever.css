@@ -1,0 +1,22 @@
+/* Fever, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fafbfb;  /* surface */
+  --text:#031419;  /* ink */
+  --text-sub:#536b75;  /* text-secondary */
+  --text-mute:#a7b2ba;  /* text-disabled */
+  --line:#ccd2d8;  /* border */
+  --primary:#0079ca;  /* primary */
+  --primary-hover:#0068b0;  /* primary-hover */
+  --primary-soft:#e6f4ff;  /* primary-weak */
+  --on-primary:#ffffff;
+  --accent:#6f41d7;  /* accent */
+  --success:#18824c;  /* success */
+  --warning:#9f5800;  /* warning */
+  --danger:#eb0052;  /* danger */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:100px; --r-md:32px; --r-lg:32px; --r-hero:32px;
+  --focus-ring:0 0 0 3px #add4ee;  /* focus-glow */
+  --brand:"Fever";
+}

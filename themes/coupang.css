@@ -1,0 +1,16 @@
+/* Coupang, DESIGN.md 토큰 매핑 (브랜드 색 없음, 전경색 대표) */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#555555;
+  --line:#e5e7eb;
+  --primary:#000000;
+  --primary-hover:#333333;
+  --r-sm:0;
+  --r-md:0;
+  --r-lg:0;
+  --r-hero:0;
+  --on-primary:#ffffff;
+  --brand:"Coupang";
+}

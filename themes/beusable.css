@@ -1,0 +1,12 @@
+/* Beusable, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#e0f6fa; --surface-inv:#181818;   /* canvas/tint-cyan/surface-dark */
+  --text:#222222; --text-sub:#444444; --text-mute:#777777;   /* heading-strong/body/muted */
+  --line:#ebebeb; --line-strong:#d9d9d9;   /* hairline */
+  --primary:#ec0047; --primary-hover:#ff1553; --on-primary:#ffffff;
+  --accent:#00b7ff;
+  --font:"NewRubrik","Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:5px; --r-lg:21px; --r-hero:21px;
+  --btn-px:30px;   /* 히어로 pill CTA 28-32px */
+  --brand:"Beusable";
+}

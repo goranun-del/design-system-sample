@@ -1,0 +1,8 @@
+/* Toyota */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --text:#212121;
+  --primary:#034f6d; --primary-hover:#023a50; --on-primary:#ffffff; --link:#034f6d; --accent:#034f6d;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --font:toyotatext_rg,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Toyota";
+}

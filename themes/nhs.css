@@ -1,0 +1,24 @@
+/* nhs : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f0f4f5;
+  --surface:#ffffff;
+  --surface-2:#f0f4f5;
+  --text:#212b32;
+  --text-sub:#4c6272;
+  --text-mute:#768692;
+  --line:#d8dde0;
+  --primary:#005eb8;
+  --primary-hover:#004b93;
+  --primary-press:#002f5c;
+  --primary-soft:#d9e7f4;
+  --on-primary:#ffffff;
+  --link:#005eb8;
+  --accent:#007f3b;
+  --font:"Frutiger","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none; --danger:#d5281b; --warning:#ffb81c; --info:#005eb8;
+  --brand:"NHS";
+}
+.card,.item{box-shadow:0 3px 0 #d8dde0;border-radius:4px}
+.btn-p{background:#007f3b}
+.btn-p:hover{background:#00662f}

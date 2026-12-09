@@ -1,0 +1,25 @@
+/* airbridge */
+:root{
+  --primary:#155dfc;
+  --on-primary:#fafafa;
+  --link:#0970ff;
+  --accent:#0970ff /* link */;
+  --bg:#0a0a0c /* canvas */;
+  --surface:#18181b /* surface */;
+  --surface-2:#262629 /* surface-raised */;
+  --text:#fafafa /* ink */;
+  --text-sub:#98989f /* muted */;
+  --text-mute:#98989f;
+  --line:#262629 /* surface-raised */;
+  --primary-soft:#262629;
+  --surface-inv:#262629 /* surface-raised */;
+  --r-sm:8px /* cta */;
+  --r-md:12px /* segment */;
+  --r-lg:18px /* card */;
+  --r-hero:26px /* band */;
+  --card-pad:20px;
+  --hero-pad:96px 32px /* band */;
+  --primary-hover:#1251dd;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Airbridge";
+}

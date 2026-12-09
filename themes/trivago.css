@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap");
+/* trivago : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f2f2f1;
+  --text:#171717;
+  --text-sub:#4d4d4c;
+  --text-mute:#6c6c6b;
+  --line:#d9d8d6;
+  --primary:#0079c2;
+  --primary-hover:#006aaa;
+  --primary-press:#00578b;
+  --primary-soft:#bde7ff;
+  --on-primary:#ffffff;
+  --accent:#e27423;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --danger:#e22851; --success:#0a850e; --warning:#e27423;
+  --brand:"trivago";
+}

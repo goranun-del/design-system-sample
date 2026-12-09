@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* vocus */
+:root{
+  --primary:#ff485a;
+  --on-primary:#ffffff;
+  --text:#141413 /* ink */;
+  --text-sub:#535150 /* body */;
+  --text-mute:#7a7574 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6 /* surface */;
+  --line:#ddd9d8 /* hairline */;
+  --accent:#00b3c6 /* accent-link */;
+  --r-sm:6px;
+  --r-md:8px;
+  --r-lg:16px;
+  --r-hero:16px;
+  --primary-hover:#e03f4f;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Vocus";
+}

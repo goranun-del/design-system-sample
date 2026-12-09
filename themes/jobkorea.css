@@ -1,0 +1,20 @@
+/* jobkorea JobKorea, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#083ccc; /* primary */
+  --primary-hover:#012ca2; /* primary-hover */
+  --on-primary:#ffffff; /* white */
+  --text:#1a1a1e; /* text */
+  --text-sub:#575f6c; /* text-tertiary */
+  --text-mute:#949ba8; /* placeholder */
+  --bg:#f6f7f8; /* canvas */
+  --surface:#ffffff; /* white */
+  --line:#e6e8ea; /* border */
+  --primary-soft:#f0f2fa; /* primary-50 */
+  --accent:#ff6d12; /* point-orange */
+  --link:#083ccc; /* primary */
+  --danger:#fc3b3b; /* error */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:10px; --r-lg:16px; --r-hero:16px;
+  --container:1024px; /* 단일 max-width 1024px */
+  --brand:"JobKorea";
+}

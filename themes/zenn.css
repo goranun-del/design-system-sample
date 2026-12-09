@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+/* zenn */
+:root{
+  --primary:#3ea8ff;
+  --primary-hover:#0f83fd;
+  --primary-press:#0868ce /* primary-pressed */;
+  --on-primary:#ffffff;
+  --text:#000000 /* foreground */;
+  --text-sub:#65717b /* text-low-priority */;
+  --text-mute:#8f9faa /* text-lower-priority */;
+  --bg:#edf2f7 /* bg-outer */;
+  --surface:#ffffff /* canvas */;
+  --surface-2:#f5f9fc /* bg-neutral-lightest */;
+  --primary-soft:#e0efff /* bg-primary */;
+  --line:#d6e3ed /* border */;
+  --link:#0f83fd /* text-link */;
+  --accent:#807aff /* secondary */;
+  --danger:#ff6868 /* alert */;
+  --focus-ring:0 0 0 3px #bfdcff /* focus-shadow */;
+  --r-sm:1584px /* full pill 99rem */;
+  --r-md:10px;
+  --r-lg:14px;
+  --r-hero:20px /* xl */;
+  --font:"Hiragino Kaku Gothic ProN","Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Zenn";
+}

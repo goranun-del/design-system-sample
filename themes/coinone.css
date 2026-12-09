@@ -1,0 +1,13 @@
+/* Coinone */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f7f9; --surface-inv:#062554; /* canvas, home-card, brand-navy */
+  --text:#17181b; --text-sub:#79818f; --text-mute:#9e9e9e; --line:#dde4eb; --line-strong:#aeb3bb; /* foreground, login-text, control-border */
+  --primary:#0b59d5; --primary-hover:#0a50c0; --primary-press:#094aad; --primary-soft:#ebf0f5; --on-primary:#ffffff; /* product-primary, app-download */
+  --link:#1772f8; --accent:#0090ff; --danger:#e12343; --info:#006bd6; /* point, trading-order, brand */
+  --hero-bg:#194386; /* brand-deep */
+  --font:"Pretendard","Spoqa Han Sans","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:13px; --fs-md:15px; --fw-head:700;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px; /* control, cta, card */
+  --shadow:none; --shadow-sm:none; --btn-h:49px; --btn-px:18px; --input-h:40px; --card-pad:20px;
+  --brand:"Coinone";
+}

@@ -1,0 +1,9 @@
+/* ANDPAD */
+:root{
+  --bg:#ffffff; --surface:#f9f9f9; --surface-2:#f9f9f9; --text:#000000;
+  --primary:#ef3340; --primary-hover:#b02d36; --primary-press:#95102a; --on-primary:#ffffff;
+  --link:#c8102e; --accent:#c8102e;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --font:"Hiragino Sans","Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"ANDPAD";
+}

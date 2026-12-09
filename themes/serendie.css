@@ -1,0 +1,14 @@
+/* Serendie */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#eff2fc; --surface-inv:#073165; /* canvas, tertiary, on-tertiary */
+  --text:#073165; --text-sub:#0650a0; --text-mute:#afaeaa; --line:#efeeeb; --line-strong:#afaeaa; /* on-tertiary, secondary, surface-dimmest, surface-dim */
+  --primary:#0a69cf; --primary-hover:#024288; --primary-press:#024288; --primary-soft:#eff2fc; --on-primary:#ffffff;
+  --link:#0650a0; --accent:#0650a0;
+  --hero-bg:#0650a0; --on-hero:#ffffff;
+  --font:"Roboto","Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:64px; --fs-xl:32px; --fw-head:400; --lh:1.6;
+  --r-sm:9999px; /* action */
+  --shadow:none; --shadow-sm:none; --btn-h:40px; --btn-px:16px;
+  --brand:"Serendie";
+}
+.chip{background:rgba(255,255,255,.18);color:#fff}

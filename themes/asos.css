@@ -1,0 +1,20 @@
+/* ASOS, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f8f8f8;  /* surface */
+  --text:#2d2d2d;  /* primary */
+  --text-sub:#666666;  /* muted */
+  --text-mute:#858585;  /* muted-alt */
+  --line:#dddddd;  /* hairline */
+  --primary:#2d2d2d;  /* primary */
+  --primary-hover:#282828;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#018849;  /* cta-green */
+  --danger:#d01345;  /* sale-red */
+  --info:#27455c;  /* info-blue */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  
+  --brand:"ASOS";
+}

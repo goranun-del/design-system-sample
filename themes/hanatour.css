@@ -1,0 +1,27 @@
+/* Hanatour, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;
+  --text:#111111;
+  --text-sub:#333333;
+  --text-mute:#666666;
+  --line:#e5e5e5;
+  --line-strong:#dddddd;
+  --primary:#5e2bb8;
+  --primary-hover:#5123af;
+  --primary-soft:#ede6f7;
+  --accent:#08d1d9;
+  --danger:#c62828;
+  --success:#288828;
+  --font:"Pretendard";
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:12px;
+  --r-hero:20px;
+  --container:1200px;
+  --gap:24px;
+  --section-gap:40px;
+  --on-primary:#ffffff;
+  --brand:"Hanatour";
+}

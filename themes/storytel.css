@@ -1,0 +1,21 @@
+/* Storytel, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#101010;  /* foreground */
+  --text-sub:#5c5c5c;  /* text-secondary */
+  --text-mute:#c2c2c2;  /* text-muted */
+  --line:#dcd5cd;  /* sand */
+  --primary:#101010;  /* primary */
+  --primary-hover:#333333;  /* primary-hover */
+  --primary-soft:#f2eeeb;  /* invert-hover */
+  --on-primary:#ffffff;
+  --accent:#ff501c;  /* brand */
+  --success:#1fa37d;  /* green */
+  --warning:#ffc739;  /* yellow */
+  --info:#50a2ef;  /* info */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  
+  --brand:"Storytel";
+}

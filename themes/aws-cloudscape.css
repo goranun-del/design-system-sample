@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* AWS Cloudscape, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff;   /* canvas */
+  --text:#0f141a; --text-sub:#424650;   /* foreground/muted */
+  --line:#8c8c94; --line-strong:#8c8c94;   /* border */
+  --primary:#295eff; --primary-hover:#1f4ad6; --on-primary:#ffffff;   /* link */
+  --link:#295eff; --accent:#295eff;
+  --font:"Open Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-hero:12px;   /* control/card */
+  --shadow:none; --shadow-sm:none;   /* 정적 카드, 그림자 없음 */
+  --brand:"AWS Cloudscape";
+}

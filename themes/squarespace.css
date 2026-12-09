@@ -1,0 +1,20 @@
+/* Squarespace, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#000000;  /* primary */
+  --text-sub:#2f2f2f;  /* charcoal */
+  --text-mute:#999999;  /* muted */
+  --line:#dddddd;  /* hairline */
+  --primary:#000000;  /* primary */
+  --primary-hover:#2f2f2f;  /* charcoal */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#000000;  /* primary */
+  --surface-inv:#1a1a1a;  /* dark-surface */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:100px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --btn-px:32px;  /* primary pad 24 32 */
+  --section-gap:80px;
+  --shadow:none;--shadow-sm:none;  /* shadowless */
+  --brand:"Squarespace";
+}

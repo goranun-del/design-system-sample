@@ -1,0 +1,18 @@
+/* xiaohongshu : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;
+  --text:#333333;
+  --line:#eaeaea;
+  --primary:#ff2442;
+  --primary-hover:#e01f3a;
+  --primary-soft:#ffedf0;
+  --on-primary:#ffffff;
+  --link:#13386c;
+  --accent:#ff2442;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:12px; --r-hero:16px;
+  --cols:5; --header-h:72px; --success:#02b940; --warning:#ff7d03; --info:#3d8af5; --gap:32px;
+  --brand:"Xiaohongshu";
+}

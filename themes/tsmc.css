@@ -1,0 +1,17 @@
+/* TSMC, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#333333;  /* navigation-hover */
+  --text-sub:#666666;  /* navigation */
+  --text-mute:#808080;  /* muted */
+  --primary:#b32a2a;  /* primary */
+  --primary-hover:#a12626;  /* derived from primary */
+  --on-primary:#ffffff;
+  --accent:#b32a2a;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:5px; --r-lg:0px; --r-hero:0px;
+  --header-h:80px;  /* fixed header 80 */
+  --dur:.2s;
+  --brand:"TSMC";
+}

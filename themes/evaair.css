@@ -1,0 +1,15 @@
+/* EVA Air, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#000000;  /* foreground */
+  --line-strong:#666666;  /* hairline */
+  --primary:#4b7d6b;  /* green-panel */
+  --primary-hover:#447060;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-green */
+  --accent:#cc4b00;  /* accent */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:3px; --r-lg:3px; --r-hero:3px;
+  --shadow:0 3px 6px rgba(0,0,0,.16);  /* travel-card */
+  --brand:"EVA Air";
+}

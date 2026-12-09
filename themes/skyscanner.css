@@ -1,0 +1,12 @@
+/* Skyscanner, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5f7fa; --surface-inv:#05203c;   /* canvas/surface-low-contrast/brand-dark */
+  --text:#161616; --text-sub:#626971; --text-mute:#626971;   /* foreground/muted */
+  --line:#c1c7cf; --line-strong:#c1c7cf;   /* line */
+  --primary:#0062e3; --primary-hover:#024daf; --primary-press:#154679; --on-primary:#ffffff; --primary-soft:#e3f0ff;   /* primary-deep/surface-subtle */
+  --accent:#0fa1a9; --danger:#e70866; --success:#0c838a; --warning:#f55d42;   /* eco */
+  --hero-bg:#05203c; --on-hero:#ffffff;
+  --font:"Skyscanner Relative","Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:12px; --r-hero:12px;
+  --brand:"Skyscanner";
+}

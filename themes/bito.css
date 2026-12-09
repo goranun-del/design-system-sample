@@ -1,0 +1,19 @@
+/* Bito, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#000000;  /* ink */
+  --text-sub:#707070;  /* muted */
+  --text-mute:#bebebe;  /* faint */
+  --line:#e2e2e2;  /* hairline */
+  --primary:#f92c16;  /* primary */
+  --primary-hover:#e74118;  /* accent-deep */
+  --on-primary:#ffffff;  /* on-accent */
+  --accent:#4419fe;  /* accent-blue */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --header-h:96px;  /* top bar 96px */
+  --section-gap:96px;  /* section 96px */
+  --shadow:none;--shadow-sm:none;
+  --brand:"Bito";
+}

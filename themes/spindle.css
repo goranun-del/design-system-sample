@@ -1,0 +1,12 @@
+/* Spindle, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f5f6f6; --surface:#ffffff; --surface-2:#f5f6f6; --surface-inv:#08121a;   /* background/canvas/ink */
+  --text:#08121a; --text-sub:#08121a; --text-mute:#08121a;   /* ink */
+  --line:#c6e5c9; --line-strong:#c6e5c9;   /* accent-light-active */
+  --primary:#298737; --primary-hover:#0f5c1f; --on-primary:#ffffff; --primary-soft:#e7f5e9;   /* accent-light */
+  --accent:#82be28; --link:#237b31; --danger:#d91c0b;   /* accent-secondary/caution */
+  --font:"Hiragino Sans",Meiryo,"Yu Gothic Medium","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:15px; --r-lg:16px; --r-hero:16px;
+  --container:960px;   /* 중앙 단일 컬럼 문서형 */
+  --brand:"Spindle";
+}

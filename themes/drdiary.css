@@ -1,0 +1,18 @@
+/* drdiary Dr.diary, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#3eaeff; /* primary */
+  --primary-hover:#3699e0; /* 계산(primary 어둡게) */
+  --on-primary:#111111; /* 계산(대비) */
+  --text:#232f4d; /* ink */
+  --text-sub:#4f5971; /* slate */
+  --text-mute:#9197a6; /* muted */
+  --bg:#ffffff; /* white */
+  --surface:#ffffff; /* white */
+  --surface-2:#f5f8fb; /* surface */
+  --line:#dee0e4; /* hairline */
+  --primary-soft:#ecf7ff; /* primary-tint */
+  --accent:#4970f5; /* violet */
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:16px; --r-hero:20px;
+  --brand:"Dr.diary";
+}

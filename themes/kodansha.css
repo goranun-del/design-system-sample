@@ -1,0 +1,19 @@
+/* kodansha : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f2f4f5;
+  --surface:#ffffff;
+  --surface-2:#f2f4f5;
+  --text:#000000;
+  --text-sub:#333333;
+  --text-mute:#666666;
+  --line:#cccccc;
+  --primary:#001a70;
+  --primary-hover:#001662;
+  --primary-soft:#e1e4f7;
+  --on-primary:#ffffff;
+  --accent:#e00e0e;
+  --font:"TazuganeGothicForKodanshaMd","Maax","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:0px; --r-hero:0px;
+  --header-h:80px; --container:1236px; --danger:#e00e0e;
+  --brand:"Kodansha";
+}

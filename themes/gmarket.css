@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* gmarket */
+:root{
+  --primary:#00c400;
+  --on-primary:#ffffff;
+  --text:#222222 /* foreground */;
+  --text-sub:#757575 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --line:#e0e0e0 /* hairline */;
+  --accent:#ffd200 /* accent-smile */;
+  --success:#00c400;
+  --danger:#da120d /* price */;
+  --font-head:"Gmarket Sans","Noto Sans KR",sans-serif;
+  --r-sm:3px;
+  --r-md:6px /* banner */;
+  --r-lg:20px;
+  --r-hero:24px /* search */;
+  --container:1200px /* --minWidth */;
+  --primary-hover:#00ac00;
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Gmarket";
+}

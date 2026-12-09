@@ -1,0 +1,14 @@
+/* LikeLion */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fcf4ee; --surface-inv:#222222; /* promo, foreground */
+  --text:#222222; --text-sub:#737373; --text-mute:#a3a3a3; --line:#e5e5e5; --line-strong:#d4d4d4; /* foreground, muted-secondary, muted, hairline, nav-border */
+  --primary:#ff6000; --primary-hover:#e65600; --primary-press:#cc4c00; --primary-soft:#fcf4ee; --on-primary:#ffffff;
+  --link:#ff6000; --accent:#ff6000;
+  --hero-bg:#fcf4ee; --on-hero:#222222;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-xl:32px; --fw-head:700;
+  --r-sm:9999px; --r-md:12px; --r-lg:16px; --r-hero:16px; /* account-pill, section-tab, promo */
+  --shadow:none; --shadow-sm:none; --btn-h:43px; --btn-px:16px; --card-pad:40px;
+  --brand:"LikeLion";
+}
+.chip{background:#ffffff;color:#222}

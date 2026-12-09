@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* 11st 11st, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff0038; /* brand-red */
+  --primary-hover:#e00031; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-brand */
+  --text:#111111; /* foreground */
+  --text-sub:#666666; /* body */
+  --text-mute:#a9a9a9; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --line:#eeeeee; /* hairline */
+  --line-strong:#cccccc; /* footer-outline-button border */
+  --accent:#ff0038; /* primary */
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --header-h:66px; /* gnb-category-link height */
+  --brand:"11st";
+}

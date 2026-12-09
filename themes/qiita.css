@@ -1,0 +1,22 @@
+/* Qiita, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f5f6f6;
+  --text:rgba(0,0,0,.87);
+  --text-sub:#494b4b;
+  --line:#edeeee;
+  --line-strong:#dfe0e0;
+  --primary:#55c500;
+  --primary-hover:#4cb100;
+  --primary-soft:#dff4cf;
+  --link:#2c6897;
+  --accent:#4097db;
+  --danger:#bd0505;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --on-primary:#ffffff;
+  --brand:"Qiita";
+}

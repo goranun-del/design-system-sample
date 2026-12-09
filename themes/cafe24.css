@@ -1,0 +1,26 @@
+/* Cafe24, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f9fafb;
+  --surface-inv:#1b1e26;
+  --text:#1c1c1c;
+  --text-sub:#444b59;
+  --text-mute:#757575;
+  --line:#e0e0e0;
+  --primary:#084fff;
+  --primary-soft:#f0f2f3;
+  --accent:#235bf5;
+  --success:#10b981;
+  --font:"Pretendard";
+  --font-head:"Cafe24Ohsquare","Pretendard";
+  --r-sm:3.96px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:20px;
+  --container:1280px;
+  --card-pad:32px;
+  --primary-hover:#0745e0;
+  --on-primary:#ffffff;
+  --brand:"Cafe24";
+}

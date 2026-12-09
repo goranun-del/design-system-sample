@@ -1,0 +1,10 @@
+/* TVING */
+:root{
+  --bg:#000000; --surface:#2e2e2e; --surface-2:#2e2e2e; --surface-inv:#2e2e2e;
+  --text:#ffffff; --text-sub:#a3a3a3; --text-mute:#6e6e6e; --line:#4f4f4f; --line-strong:#6e6e6e;
+  --primary:#ffffff; --primary-hover:#a3a3a3; --primary-soft:#2e2e2e; --on-primary:#000000; --link:#ffffff; --accent:#ffffff;
+  --r-sm:5px; --r-md:5px; --r-lg:5px; --r-hero:5px; --shadow:none;
+  --font:Pretendard,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"TVING";
+}
+.chip{border-radius:110px}

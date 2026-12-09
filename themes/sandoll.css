@@ -1,0 +1,26 @@
+/* sandoll */
+:root{
+  --primary:#ff0600;
+  --on-primary:#ffffff;
+  --text:#1c1c1c /* ink */;
+  --text-sub:#333333 /* graphite */;
+  --text-mute:#999999 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-inv:#3b3b3b /* footer-ink */;
+  --primary-soft:#ebf0ff /* cloud-surface */;
+  --line:#eeeeee /* hairline */;
+  --line-strong:#dddddd /* cloud-hairline */;
+  --link:#4173fa /* cloud-action */;
+  --accent:#4173fa;
+  --font-head:"SDGretaSans-hBd","SandollGothicNeo1Unicode",sans-serif;
+  --r-sm:4px /* cta */;
+  --r-md:6px /* cloud-button */;
+  --r-lg:19px /* cloud-tab */;
+  --r-hero:19px;
+  --btn-px:30px;
+  --container:1220px /* corporate content */;
+  --primary-hover:#e00500;
+  --font:"SDGretaSans-eRg","SandollGothicNeo1Unicode","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Sandoll";
+}

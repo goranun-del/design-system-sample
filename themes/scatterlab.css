@@ -1,0 +1,12 @@
+/* Scatter Lab, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f5; --surface-inv:#222222;   /* canvas/blog-tab-fill/ink */
+  --text:#222222; --text-sub:#646470; --text-mute:#8c8c8c;   /* ink/blog-muted/muted */
+  --line:#f4f4f5; --line-strong:#8c8c8c;
+  --primary:#fbb401; --primary-hover:#e0a000; --on-primary:#ffffff;
+  --accent:#fbb401;
+  --font:"Pretendard","IBM Plex Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:6px; --r-hero:6px;
+  --container:960px;   /* 단일 960px 컬럼 */
+  --brand:"Scatter Lab";
+}

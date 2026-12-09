@@ -1,0 +1,22 @@
+/* Webflow, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#080808;  /* ink */
+  --text-sub:#5a5a5a;  /* gray-500 */
+  --text-mute:#ababab;  /* gray-300 */
+  --line:#d8d8d8;  /* border */
+  --line-strong:#898989;  /* border-hover */
+  --primary:#146ef5;  /* primary */
+  --primary-hover:#0055d4;  /* button-hover */
+  --on-primary:#ffffff;
+  --accent:#7a3dff;  /* purple */
+  --success:#00d722;  /* green */
+  --warning:#ffae13;  /* yellow */
+  --danger:#ee1d36;  /* red */
+  --info:#3b89ff;  /* blue-400 */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  
+  --brand:"Webflow";
+}

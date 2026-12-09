@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap");
+/* PIXNET */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f4; --text:#423e3c; --text-sub:#575451; --text-mute:#817f7d;
+  --line:#eaeae9; --line-strong:#c0bfbe; --primary:#ff7200; --primary-hover:#e85f00; --on-primary:#ffffff;
+  --link:#ff7200; --accent:#ff432b; --font-head:"Noto Serif TC",serif;
+  --r-sm:4px; --r-md:6px; --r-lg:12px; --r-hero:12px;
+  --font:system-ui,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"PIXNET";
+}

@@ -1,0 +1,11 @@
+/* Bloom & Wild */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f9ecd7; --text:#262626; --text-sub:#534e46; --line:#e2e0dc;
+  --primary:#262626; --primary-hover:#000000; --primary-soft:#fcf5ea; --on-primary:#ffffff;
+  --link:#447964; --accent:#447964; --danger:#db4141; --info:#2771fc;
+  --hero-bg:#447964; --on-hero:#ffffff; --font-head:"Tiempos Headline",Georgia,serif;
+  --r-sm:2px; --r-md:8px; --r-lg:12px; --r-hero:16px;
+  --font:"Unica 77 LL TT","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Bloom & Wild";
+}
+.chip{background:rgba(255,255,255,.2)}

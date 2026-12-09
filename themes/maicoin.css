@@ -1,0 +1,21 @@
+/* maicoin MaiCoin - MAX, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ee5457; /* primary */
+  --primary-hover:#dd4c4a; /* coral-deep */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#262626; /* ink */
+  --text-sub:#424242; /* body */
+  --text-mute:#9d9d9d; /* faint */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f2f4fb; /* surface */
+  --line:#eaeaea; /* hairline */
+  --line-strong:#d5dbee; /* border-navy */
+  --accent:#2e4692; /* navy */
+  --link:#007aff; /* accent-blue */
+  --danger:#ec5b5c; /* down-pro */
+  --surface-inv:#272727; /* dark-card */
+  --font:"-apple-system","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --brand:"MaiCoin - MAX";
+}

@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+/* bolt */
+:root{
+  --primary:#32bb78 /* action-primary */;
+  --primary-hover:#1d965c /* action-active */;
+  --on-primary:#ffffff;
+  --text:#2f313f /* foreground */;
+  --text-sub:#414a55 /* neutral-active */;
+  --bg:#f7f9f8 /* background */;
+  --surface:#ffffff /* canvas */;
+  --surface-2:#f5f6f7 /* floor-grouped */;
+  --accent:#5b68f6 /* promo */;
+  --danger:#eb4755;
+  --warning:#f58300;
+  --r-sm:9999px /* pill */;
+  --r-hero:40px /* lg */;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Bolt";
+}

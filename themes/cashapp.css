@@ -1,0 +1,15 @@
+/* Cash App */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f8f8f8; --surface-inv:#000000; /* canvas, surface, ink */
+  --text:#000000; --text-sub:#555555; --text-mute:#737373; --line:#f6f6f6; --line-strong:#999999; /* ink, muted-strong, muted, surface-alt, muted-soft */
+  --primary:#00e013; --primary-hover:#00c911; --primary-press:#00b210; --primary-soft:#f9fffa; --on-primary:#000000; /* primary, primary-tint */
+  --link:#3860be; --accent:#d8ff14; /* blue-accent, citron */
+  --hero-bg:#000000; --on-hero:#ffffff;
+  --font:"Cash Sans","Helvetica Neue","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:86px; --fw-head:500; --ls-head:0;
+  --r-sm:999px; --r-md:20px; --r-lg:20px; --r-hero:20px; /* lg, md */
+  --shadow:none; --shadow-sm:none; --btn-h:46px; --btn-px:20px; --section-gap:64px;
+  --dur:.22s;
+  --brand:"Cash App";
+}
+.chip{background:#d8ff14;color:#000}

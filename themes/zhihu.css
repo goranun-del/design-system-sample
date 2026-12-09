@@ -1,0 +1,18 @@
+/* zhihu : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f4f6f9;
+  --surface:#ffffff;
+  --surface-2:#f8f8fa;
+  --text:#191b1f;
+  --text-sub:#373a40;
+  --text-mute:#8491a5;
+  --line:#d3d3d3;
+  --primary:#1772f6;
+  --primary-hover:#1464d8;
+  --on-primary:#ffffff;
+  --accent:#18afff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:6px; --r-hero:20px;
+  --success:#11a668; --shadow:none;
+  --brand:"Zhihu";
+}

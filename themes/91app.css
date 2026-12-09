@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* 91app 91APP, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#061C3D; /* primary */
+  --primary-hover:#051835; /* 계산(primary 어둡게) */
+  --on-primary:#FFFFFF; /* on-primary */
+  --text:#061C3D; /* foreground */
+  --text-sub:#061C3D; /* body */
+  --bg:#FFFFFF; /* canvas */
+  --surface:#FFFFFF; /* canvas */
+  --surface-2:#F7F6FB; /* muted */
+  --accent:#E85040; /* accent */
+  --danger:#CB200E; /* error */
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:16px; --r-hero:16px;
+  --fs-hero:44px; /* hero typography */
+  --brand:"91APP";
+}

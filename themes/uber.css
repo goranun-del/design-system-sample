@@ -1,0 +1,18 @@
+/* Uber, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#efefef;  /* surface-soft */
+  --text:#000000;  /* foreground */
+  --text-sub:#757575;  /* muted */
+  --text-mute:#afafaf;  /* subtle */
+  --line-strong:#e2e2e2;  /* surface-hover */
+  --primary:#000000;  /* primary */
+  --primary-hover:#333333;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#000000;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --shadow:0 4px 16px rgba(0,0,0,.16);  /* menu */
+  --brand:"Uber";
+}

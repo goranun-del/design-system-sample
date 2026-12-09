@@ -1,0 +1,17 @@
+/* clay Clay, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#000000; /* ink */
+  --primary-hover:#000000; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* ink */
+  --text-mute:#79756d; /* nav-muted */
+  --bg:#fefdfb; /* canvas */
+  --surface:#fefdfb; /* canvas */
+  --surface-2:#f4f3f0; /* tab-default */
+  --line:#f3f2ed; /* oat-action */
+  --primary-soft:#aaebfd; /* tab-active */
+  --accent:#aaebfd; /* tab-active */
+  --font:"Roobertvf","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:12px; --r-md:12px; --r-lg:18px; --r-hero:18px;
+  --brand:"Clay";
+}

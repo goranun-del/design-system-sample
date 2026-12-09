@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap");
+/* timee Timee, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ffd700; /* primary */
+  --primary-hover:#e0bd00; /* 계산(primary 어둡게) */
+  --on-primary:#212121; /* on-primary */
+  --text:#212121; /* ink */
+  --text-sub:#666666; /* muted */
+  --text-mute:#999999; /* faint */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f4; /* surface-business */
+  --line:#eaeaea; /* surface-inactive */
+  --accent:#007aff; /* action-blue */
+  --danger:#ff3b30; /* alert */
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:16px; --r-md:16px; --r-lg:25px; --r-hero:48px;
+  --on-hero:#111111;
+  --brand:"Timee";
+}
+.chip{background:rgba(0,0,0,.1)}

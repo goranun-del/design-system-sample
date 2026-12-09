@@ -1,0 +1,20 @@
+/* meituan : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f7f8f9;
+  --surface:#ffffff;
+  --text:#111925;
+  --text-sub:#656a72;
+  --text-mute:#b8babe;
+  --line:#f3f3f4;
+  --primary:#ffd100;
+  --primary-hover:#e0b700;
+  --on-primary:#111925;
+  --accent:#ffd100;
+  --hero-bg:#ffd100;
+  --on-hero:#111925;
+  --font:"MTTiJ","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:0px; --r-hero:0px;
+  --shadow:none;
+  --brand:"Meituan";
+}
+.chip{background:rgba(17,25,37,.1)}

@@ -1,0 +1,18 @@
+/* Melon, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fbfbfb;  /* panel */
+  --text:#1a1a1a;  /* text-primary */
+  --text-sub:#666666;  /* text-muted */
+  --text-mute:#999999;  /* text-quiet */
+  --line:#e0e0e0;  /* line */
+  --primary:#00cd3c;  /* signature-green */
+  --primary-hover:#01b925;  /* green-login-hover */
+  --on-primary:#ffffff;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --container:1008px;  /* content span 1008 */
+  --shadow:none;--shadow-sm:none;
+  --brand:"Melon";
+}

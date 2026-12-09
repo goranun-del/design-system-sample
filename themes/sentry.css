@@ -1,0 +1,19 @@
+/* Sentry, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#1f1633;  /* canvas */
+  --surface:#150f23;  /* canvas-deep */
+  --surface-2:#150f23;  /* canvas-deep */
+  --text:#ffffff;  /* foreground */
+  --text-sub:#e5e7eb;  /* muted */
+  --text-mute:#cfcfdb;  /* hairline */
+  --line:#362d59;  /* border-dark */
+  --primary:#79628c;  /* primary */
+  --primary-hover:#6a5fc1;  /* primary-hover */
+  --primary-soft:#362d59;  /* brand */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#c2ef4e;  /* accent-lime */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:13px; --r-hero:13px;
+  --container:1152px;  /* XL breakpoint */
+  --brand:"Sentry";
+}

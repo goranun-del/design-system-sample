@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap");
+/* 3o3 */
+:root{
+  --primary:#fbbd41 /* primary */;
+  --primary-hover:#237af2 /* action-hover */;
+  --on-primary:#000000;
+  --text:#2b2f34 /* heading */;
+  --text-sub:#606a76;
+  --text-mute:#788391 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#f5f6f8;
+  --surface-2:#f3f8ff /* tint-blue */;
+  --surface-inv:#141618 /* selected */;
+  --line:#dadee3 /* outline */;
+  --primary-soft:#f3f8ff;
+  --accent:#3e79ff /* action-blue */;
+  --link:#3e79ff;
+  --r-sm:7px /* cta */;
+  --r-md:16px /* image-sm */;
+  --r-lg:24px /* image */;
+  --r-hero:24px;
+  --fs-hero:33px /* featured-title */;
+  --fw-head:700;
+  --shadow:none /* Flat */;
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"3o3";
+}

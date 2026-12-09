@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
+/* epidemicsound */
+:root{
+  --primary:#ff82c2 /* brand-pink */;
+  --primary-hover:#e575af /* pink-hovered */;
+  --primary-press:#cc689b /* pink-pressed */;
+  --on-primary:#000000 /* foreground */;
+  --text:#000000 /* foreground */;
+  --text-sub:#292c33 /* brand-off-black */;
+  --text-mute:#9793a5 /* brand-stone */;
+  --bg:#f1f0eb /* brand-off-white */;
+  --surface:#ffffff /* canvas */;
+  --surface-2:#e4d9cf /* brand-ecru */;
+  --surface-inv:#121418 /* background-base */;
+  --line:#cfd6e5 /* brand-fog */;
+  --accent:#20afff /* brand-azur */;
+  --success:#5ad363;
+  --warning:#ffda40 /* brand-yellow */;
+  --danger:#ff6138 /* brand-red */;
+  --hero-bg:#121418 /* background-base */;
+  --on-hero:#ffffff;
+  --r-sm:10000px /* pill */;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Epidemic Sound";
+}

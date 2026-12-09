@@ -1,0 +1,22 @@
+/* stores : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#fafaf8;
+  --text:#0a0a0a;
+  --text-sub:#737368;
+  --line:#d0d0cc;
+  --primary:#0066ff;
+  --primary-hover:#0059e0;
+  --primary-soft:#f2f2f0;
+  --on-primary:#ffffff;
+  --accent:#ffe145;
+  --hero-bg:#0a0a0a;
+  --on-hero:#ffffff;
+  --font:"ShoraiSansStdN","Hiragino Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:30px; --r-hero:40px;
+  --hero-align:center;
+  --brand:"STORES";
+}
+.hero{text-align:center}
+.hero .search{margin:0 auto}

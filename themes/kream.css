@@ -1,0 +1,20 @@
+/* kream */
+:root{
+  --primary:#222222;
+  --primary-hover:#4e4e4e /* muted */;
+  --on-primary:#ffffff;
+  --text:#222222 /* foreground */;
+  --text-sub:#4e4e4e /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5 /* surface */;
+  --line:#f0f0f0 /* hairline */;
+  --accent:#222222;
+  --r-sm:6px;
+  --r-md:8px /* recovery */;
+  --r-lg:16px /* merchandising-panel */;
+  --r-hero:16px;
+  --shadow:none;
+  --font:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"KREAM";
+}

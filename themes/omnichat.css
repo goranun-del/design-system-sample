@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap");
+/* omnichat Omnichat, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#006aff; /* primary */
+  --primary-hover:#005de0; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#333333; /* ink */
+  --text-mute:#666666; /* muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f8f9fa; /* surface */
+  --line:#d9e8ff; /* tint-blue-deep */
+  --line-strong:#c5c5c5; /* input-border */
+  --primary-soft:#ecf4ff; /* tint-blue */
+  --accent:#0202a6; /* deep */
+  --link:#006aff; /* primary */
+  --font:"Outfit","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:10px; --r-lg:20px; --r-hero:20px;
+  --hero-bg:linear-gradient(135deg,#3337f6,#379afd); /* gradient-base, gradient-sky */
+  --brand:"Omnichat";
+}

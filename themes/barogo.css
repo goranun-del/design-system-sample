@@ -1,0 +1,20 @@
+/* Barogo, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f6f6f6;  /* surface */
+  --text:#000000;  /* ink */
+  --text-sub:#666666;  /* body */
+  --text-mute:#999999;  /* muted */
+  --line:#dcdcdc;  /* hairline */
+  --primary:#fa5014;  /* primary */
+  --primary-hover:#e14812;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#2d3ce6;  /* accent-blue */
+  --surface-inv:#1a1a1a;  /* dark */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:12px; --r-lg:16px; --r-hero:20px;
+  --btn-px:30px;  /* outline btn pad 30 */
+  --card-pad:20px;  /* card pad 20 */
+  --brand:"Barogo";
+}

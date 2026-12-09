@@ -1,0 +1,25 @@
+/* Too Good To Go, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f9f3f0;
+  --surface:#ffffff;
+  --surface-2:#f3ebe8;
+  --text:#013d3c;
+  --text-sub:#5f6d6d;
+  --line:#f3ebe8;
+  --primary:#00615f;
+  --primary-hover:#005250;
+  --primary-soft:#f3ebe8;
+  --accent:#79e4a7;
+  --danger:#ff7973;
+  --font:"Tenon","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Korolev","Tenon";
+  --r-sm:120px;
+  --hero-bg:#00615f;
+  --on-hero:#ffffff;
+  --fs-hero:72px;
+  --fw-head:900;
+  --on-primary:#ffffff;
+  --brand:"Too Good To Go";
+}
+#s-hero h1{text-transform:uppercase}
+.chip{background:#013d3c}

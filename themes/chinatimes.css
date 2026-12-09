@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* chinatimes China Times, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#bc0614; /* primary */
+  --primary-hover:#a00511; /* primary-hover */
+  --on-primary:#ffffff; /* 계산(대비) */
+  --text:#000000; /* foreground */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#f5f5f5; /* subscription-surface */
+  --line:#cccccc; /* border */
+  --line-strong:#ced4da; /* input-border */
+  --primary-soft:#fef2f2; /* secondary-hover */
+  --accent:#003388; /* topic-foreground */
+  --link:#003388; /* topic-foreground */
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --container:1240px; /* 광고 iframe 폭 1240px */
+  --brand:"China Times";
+}

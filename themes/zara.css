@@ -1,0 +1,10 @@
+/* Zara */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f7; --text:#000000; --text-sub:#666666; --text-mute:#999999;
+  --line:#e5e5e5; --line-strong:#cccccc; --primary:#000000; --primary-hover:#333333; --primary-press:#666666; --on-primary:#ffffff;
+  --link:#000000; --accent:#ff3b30; --success:#0a882a; --warning:#b66009; --danger:#e90d01;
+  --font-head:Didot,"Times New Roman",serif; --hero-align:center;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px; --shadow:none;
+  --font:"Helvetica Now Text","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Zara";
+}

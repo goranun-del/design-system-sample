@@ -1,0 +1,16 @@
+/* cursor Cursor, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#26251e; /* primary */
+  --primary-hover:#21201a; /* 계산(primary 어둡게) */
+  --on-primary:#f7f7f4; /* on-primary */
+  --text:#26251e; /* primary */
+  --bg:#f7f7f4; /* canvas */
+  --surface:#f7f7f4; /* canvas */
+  --surface-2:#ebeae5; /* surface-emphasis */
+  --line:#e6e5e0; /* surface-muted */
+  --primary-soft:#e6e5e0; /* surface-muted */
+  --accent:#f54e00; /* accent */
+  --font:"CursorGothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:8px;
+  --brand:"Cursor";
+}

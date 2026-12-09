@@ -1,0 +1,17 @@
+/* kb-kookmin : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#333333;
+  --text-sub:#5a5a5a;
+  --line:#dddddd;
+  --primary:#0c4ad1;
+  --primary-hover:#0a41b7;
+  --on-primary:#ffffff;
+  --link:#0c4ad1;
+  --accent:#ffcc00;
+  --font:"Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --shadow:none;
+  --brand:"KB Kookmin";
+}

@@ -1,0 +1,26 @@
+/* bigin */
+:root{
+  --primary:#006fff;
+  --on-primary:#ffffff;
+  --link:#0066cc;
+  --text:#3d4046 /* heading */;
+  --text-sub:#53585f /* body */;
+  --text-mute:#7e8696 /* muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#f4f9ff /* surface-blue */;
+  --surface-2:#f1f5fd /* surface-tint */;
+  --primary-soft:#e1f1ff /* accent-surface */;
+  --line:#e8eaee /* hairline */;
+  --accent:#7edbb9 /* mint-border */;
+  --hero-bg:#0b1335 /* navy */;
+  --on-hero:#ffffff;
+  --r-sm:8px;
+  --r-md:20px;
+  --r-lg:24px;
+  --r-hero:32px;
+  --card-pad:26px /* compact item card */;
+  --section-gap:48px;
+  --primary-hover:#0061e0;
+  --font:"SpoqaHanSansNeo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Bigin";
+}

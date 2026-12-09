@@ -1,0 +1,21 @@
+/* getyourguide GetYourGuide, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff5533; /* brand */
+  --primary-hover:#e04a2c; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#1a2b49; /* foreground */
+  --text-sub:#63687a; /* label-secondary */
+  --text-mute:#858995; /* label-tertiary */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --surface-2:#ebeef1; /* surface-secondary */
+  --line:#dcdfe4; /* border */
+  --line-strong:#a0a8b6; /* border-hover */
+  --primary-soft:#e1f0ff; /* highlight */
+  --accent:#0071eb; /* primary */
+  --link:#0071eb; /* primary */
+  --danger:#c72a3d; /* critical */
+  --font:"GT Eesti","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:80px;
+  --brand:"GetYourGuide";
+}

@@ -1,0 +1,26 @@
+/* Sanity, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#ededed;
+  --surface-inv:#212121;
+  --text:#0b0b0b;
+  --text-mute:#b9b9b9;
+  --line:#d6d6d6;
+  --primary:#ff5500;
+  --info:#0052ef;
+  --accent:#ff5500;
+  --font:"Waldenburg","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:99999px;
+  --r-md:3px;
+  --r-lg:3px;
+  --r-hero:3px;
+  --hero-bg:#212121;
+  --on-hero:#ffffff;
+  --fs-hero:48px;
+  --fw-head:400;
+  --primary-hover:#e04a00;
+  --on-primary:#ffffff;
+  --brand:"Sanity";
+}
+.chip{background:#0b0b0b}

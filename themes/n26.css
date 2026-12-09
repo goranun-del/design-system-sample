@@ -1,0 +1,21 @@
+/* N26, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#faf8f5;  /* cream */
+  --text:#1b1b1b;  /* foreground */
+  --text-sub:#6d6d6d;  /* gray-strong */
+  --line:#d9d9d9;  /* gray-line */
+  --primary:#088177;  /* primary */
+  --primary-hover:#045e58;  /* primary-strong */
+  --primary-soft:#d8edeb;  /* primary-bright */
+  --on-primary:#ffffff;
+  --accent:#1d6ea2;  /* lagoon */
+  --danger:#8e1b44;  /* rhubarb-deep */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:32px; --r-hero:40px;
+  --header-h:63px;
+  --dur:.15s;
+  --shadow:none;--shadow-sm:none;
+  --brand:"N26";
+}

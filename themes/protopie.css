@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Figtree:wght@600;700;800&display=swap");
+/* ProtoPie */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --text:#181818; --text-sub:#373737; --text-mute:#999999;
+  --primary:#8169ff; --primary-hover:#5b3ee0; --on-primary:#ffffff; --link:#6d4ff0; --accent:#6d4ff0;
+  --font-head:Figtree,Inter,Pretendard,sans-serif;
+  --r-sm:4px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --font:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"ProtoPie";
+}
+.chip{border-radius:100px}

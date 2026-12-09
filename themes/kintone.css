@@ -1,0 +1,18 @@
+/* kintone : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f5f5f5;
+  --surface:#ffffff;
+  --surface-2:#f5f5f5;
+  --text:#333333;
+  --text-sub:#555555;
+  --text-mute:#999999;
+  --line:#dddddd;
+  --primary:#ef3f24;
+  --primary-hover:#d63b22;
+  --on-primary:#ffffff;
+  --accent:#00afec;
+  --font:"Meiryo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --danger:#e74c3c; --success:#3fa862; --warning:#ffba00; --info:#00afec; --container:1080px;
+  --brand:"kintone";
+}

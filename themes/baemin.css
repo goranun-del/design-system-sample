@@ -1,0 +1,21 @@
+/* baemin */
+:root{
+  --primary:#0cefd3;
+  --on-primary:#222222 /* foreground */;
+  --text:#222222 /* foreground */;
+  --text-sub:#6c6d6f /* corporate-muted */;
+  --bg:#ffffff /* canvas */;
+  --surface:#f6f6f6 /* baemin-panel */;
+  --surface-2:#f3f4f5 /* corporate-surface */;
+  --surface-inv:#000000 /* baemin-dark */;
+  --line:#cccccc /* corporate-disabled */;
+  --line-strong:#a6a7a9 /* corporate-border */;
+  --accent:#0cefd3;
+  --r-sm:8px /* corporate-control */;
+  --r-md:12px /* download-card */;
+  --r-lg:16px /* media-control */;
+  --r-hero:16px;
+  --primary-hover:#0ad2b9;
+  --font:"BAEMINWORK","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Baemin";
+}

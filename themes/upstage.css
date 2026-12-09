@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap");
+/* Upstage, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#0a0d14;
+  --text-sub:#52525b;
+  --text-mute:#525866;
+  --line:#cdd0d5;
+  --primary:#5b52ff;
+  --accent:#5b52ff;
+  --font:"Geist","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px;
+  --r-md:8px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --btn-px:18px;
+  --fs-hero:64px;
+  --fw-head:600;
+  --primary-hover:#5048e0;
+  --on-primary:#ffffff;
+  --brand:"Upstage";
+}

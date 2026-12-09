@@ -1,0 +1,15 @@
+/* SIONIC AI */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f5faff; --surface-inv:#282a2b; /* canvas, primary-wash, dark-surface */
+  --text:#000000; --text-sub:#596066; --text-mute:#7a8287; --line:#e2e8f0; --line-strong:#cdd1d5; /* ink, muted-alt, muted, hairline, border */
+  --primary:#007ff5; --primary-hover:#006fd9; --primary-press:#005fbd; --primary-soft:#e7f3ff; --on-primary:#ffffff; /* primary, primary-tint */
+  --link:#007ff5; --accent:#3b4043; /* cta-dark */
+  --hero-bg:#282a2b; --on-hero:#f9fafb; --hero-align:center;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:44px; --fs-xl:32px; --fw-head:700; --ls-head:-0.01em;
+  --r-sm:90px; --r-md:20px; --r-lg:30px; --r-hero:30px; /* pill, md, lg */
+  --shadow:none; --shadow-sm:none; --btn-h:56px; --btn-px:30px; --card-pad:28px; --section-gap:48px;
+  --dur:.2s;
+  --brand:"SIONIC AI";
+}
+.chip{background:rgba(255,255,255,.15);color:#f9fafb}

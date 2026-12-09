@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* Yourator, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#fbfbfb;
+  --surface:#ffffff;
+  --surface-2:#eceff6;
+  --text:#333333;
+  --text-sub:#566881;
+  --text-mute:#8596ad;
+  --line:#e5e7eb;
+  --primary:#0063d1;
+  --primary-hover:#2668a0;
+  --primary-soft:#edf8ff;
+  --accent:#00265a;
+  --font:"Noto Sans TC","Helvetica Neue","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --hero-align:center;
+  --hero-bg:#edf8ff;
+  --on-hero:#00265a;
+  --on-primary:#ffffff;
+  --brand:"Yourator";
+}
+.chip{background:#ffffff}

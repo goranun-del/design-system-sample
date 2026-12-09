@@ -1,0 +1,18 @@
+/* iCook, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fbfaf8;  /* surface */
+  --text:#564e4a;  /* ink */
+  --text-sub:#706860;  /* muted-light */
+  --text-mute:#89817d;  /* muted */
+  --line:#e0d9d5;  /* hairline */
+  --primary:#f04646;  /* primary */
+  --primary-hover:#d83f3f;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#f0993c;  /* amber */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  
+  --brand:"iCook";
+}

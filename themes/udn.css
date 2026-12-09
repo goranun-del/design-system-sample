@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap");
+/* udn UDN, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#2f76aa; /* primary */
+  --primary-hover:#296795; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* foreground */
+  --text-mute:#777777; /* muted */
+  --bg:#fafafa; /* canvas */
+  --surface:#ffffff; /* white */
+  --line:#c7c7c7; /* action-muted */
+  --accent:#ee5103; /* accent */
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:3px; --r-lg:3px; --r-hero:3px;
+  --brand:"UDN";
+}

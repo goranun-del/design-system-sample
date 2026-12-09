@@ -1,0 +1,14 @@
+/* Netflix (dark) */
+:root{
+  --bg:#141414; --surface:#181818; --surface-2:#181818; --surface-inv:#000000; /* canvas, surface */
+  --text:#ffffff; --text-sub:#b3b3b3; --text-mute:#b3b3b3; --line:#404040; --line-strong:#808080; /* foreground, muted, hairline, input border */
+  --primary:#e50914; --primary-hover:#b20710; --primary-soft:#2a2a2a; --on-primary:#ffffff; /* primary, button-circle */
+  --link:#ffffff; --accent:#46d369; --success:#2a9d3c; --warning:#e87c03; --danger:#e50914; /* accent-match, error */
+  --hero-bg:linear-gradient(90deg,#000000,#141414); --on-hero:#ffffff;
+  --font:"Netflix Sans","Helvetica Neue",Helvetica,"Pretendard","Noto Sans KR",sans-serif;
+  --fs-hero:56px; --fs-xl:24px; --fw-head:700; --ls-head:-0.01em;
+  --r-sm:4px; --r-md:4px; --r-lg:6px; --r-hero:6px;
+  --shadow:0 12px 24px rgba(0,0,0,.8); --shadow-sm:none; --btn-px:24px; --section-gap:60px;
+  --brand:"Netflix";
+}
+.chip{background:rgba(51,51,51,.6);color:#fff}

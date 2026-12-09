@@ -1,0 +1,17 @@
+/* lotteon : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#333333;
+  --text-sub:#666666;
+  --text-mute:#757575;
+  --line:#e5e5e5;
+  --primary:#000000;
+  --primary-hover:#000000;
+  --on-primary:#ffffff;
+  --accent:#000000;
+  --font:"Pretendard","Noto Sans KR","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:23px;
+  --line-strong:#dddddd; --shadow:none;
+  --brand:"Lotte ON";
+}

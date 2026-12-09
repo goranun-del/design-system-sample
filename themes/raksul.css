@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+/* raksul */
+:root{
+  --primary:#0264bf;
+  --primary-hover:#00529e;
+  --on-primary:#ffffff;
+  --text:#222222 /* label-ink */;
+  --text-mute:#a6afba /* search-category */;
+  --bg:#ffffff /* background */;
+  --surface:#ffffff;
+  --surface-2:#fafafa /* surface */;
+  --primary-soft:#eef0f4 /* input-hover */;
+  --line:#c0c7d1 /* search-border */;
+  --link:#00a0e8;
+  --accent:#e7560d;
+  --focus-ring:0 0 0 3px rgba(63,162,243,.35) /* focus-ring */;
+  --r-sm:4px /* button */;
+  --r-md:4px;
+  --r-lg:0px /* square */;
+  --r-hero:0px;
+  --container:1156px /* --width-container-outer */;
+  --font:"Roboto","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Raksul";
+}

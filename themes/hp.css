@@ -1,0 +1,29 @@
+/* hp */
+:root{
+  --primary:#0096d6;
+  --primary-hover:#0073a8;
+  --primary-press:#005c87 /* primary-pressed */;
+  --on-primary:#ffffff;
+  --text:#212121 /* ink */;
+  --text-sub:#595959 /* body */;
+  --text-mute:#767676 /* caption */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f7f7 /* grey-50 */;
+  --primary-soft:#e6f4fb /* primary-light */;
+  --line:#e0e0e0 /* border */;
+  --line-strong:#cccccc;
+  --accent:#0278ab /* electric-blue */;
+  --success:#0c7d2f;
+  --danger:#d32f2f /* error */;
+  --warning:#f5a623;
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --container:1280px /* max content width */;
+  --gap:24px /* gutters */;
+  --section-gap:64px;
+  --font:"Forma DJR UI","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"HP";
+}

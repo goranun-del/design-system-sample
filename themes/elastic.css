@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* Elastic UI */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ecf1f9; --surface-inv:#111c2c; /* canvas, surface-subdued, foreground-strong */
+  --text:#1d2a3e; --text-sub:#1d2a3e; --text-mute:#69707d; --line:#cad3e2; --line-strong:#cad3e2; /* foreground, hairline */
+  --primary:#0b64dd; --primary-hover:#0a56bd; --primary-press:#08489e; --primary-soft:#d9e8ff; --on-primary:#ffffff; /* action, action-subtle */
+  --link:#0b64dd; --accent:#0b64dd;
+  --hero-bg:#111c2c; --on-hero:#ffffff;
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-xl:20px; --fw-head:600; --ls-head:0;
+  --r-sm:4px; --r-md:4px; --r-lg:4px; --r-hero:4px;
+  --shadow:none; --shadow-sm:none; --gap:12px; --card-pad:16px;
+  --brand:"Elastic UI";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

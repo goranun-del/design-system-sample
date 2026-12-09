@@ -1,0 +1,25 @@
+/* Reddit, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#FFFFFF;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#F6F8F9;  /* canvas-weak */
+  --text:#181C1F;  /* foreground-strong */
+  --text-sub:#333D42;  /* foreground */
+  --text-mute:#5C6C74;  /* foreground-weak */
+  --line:#E5EBEE;  /* divider */
+  --primary:#FF4500;  /* primary */
+  --primary-hover:#AE2C00;  /* primary-hover */
+  --primary-soft:#EEF1F3;  /* canvas-container */
+  --on-primary:#FFFFFF;  /* on-primary */
+  --link:#115BCA;  /* link */
+  --accent:#FF4500;  /* brand-orangered */
+  --success:#008A10;  /* success */
+  --warning:#B78800;  /* warning */
+  --danger:#BC0117;  /* error */
+  --info:#1870F4;  /* alien-blue */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:16px; --r-hero:16px;
+  --container:1200px;  /* max content ~1200 */
+  --card-pad:16px;
+  --brand:"Reddit";
+}

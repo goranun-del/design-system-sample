@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+/* MOZE (dark) */
+:root{
+  --bg:#0d0d12; --surface:#1a1d31; --surface-2:#323648; --surface-inv:#000000; /* canvas, panel, panel-raised, black */
+  --text:#ffffff; --text-sub:#d0d0d0; --text-mute:#7b7c8c; --line:#323648; --line-strong:#7b7c8c; /* on-dark, body, muted */
+  --primary:#ff367c; --primary-hover:#e62d6e; --primary-press:#cc2562; --primary-soft:#323648; --on-primary:#ffffff;
+  --link:#bba2e0; --accent:#a963ff; --success:#4dff64; --warning:#f0c732; --info:#6e86ff; /* accent-lavender, violet, accent-green, gold, primary-blue */
+  --hero-bg:linear-gradient(274deg,#6e86ff,#ff367c); --on-hero:#ffffff; --hero-align:center;
+  --font:"Poppins","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-hero:52px; --fs-xl:32px; --fw-head:400; --ls-head:-0.04em;
+  --r-sm:999px; --r-md:20px; --r-lg:20px; --r-hero:40px;
+  --shadow:0 0 24px rgba(255,54,124,.25); --shadow-sm:none; --card-pad:32px; --section-gap:64px;
+  --dur:.24s;
+  --brand:"MOZE";
+}
+.chip{background:rgba(0,0,0,.25);color:#fff}

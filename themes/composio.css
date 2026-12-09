@@ -1,0 +1,21 @@
+/* composio Composio, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#0007cd; /* primary */
+  --primary-hover:#0006b4; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#ffffff; /* foreground */
+  --text-sub:#e0e0e0; /* light-border */
+  --text-mute:#444444; /* muted */
+  --bg:#0f0f0f; /* canvas */
+  --surface:#000000; /* surface */
+  --surface-2:#2c2c2c; /* hairline */
+  --line:#2c2c2c; /* hairline */
+  --line-strong:#444444; /* muted */
+  --primary-soft:#2c2c2c; /* hairline */
+  --accent:#00ffff; /* accent-cyan */
+  --link:#0089ff; /* accent-signal */
+  --surface-inv:#000000; /* surface */
+  --font:"abcDiatype","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:4px; --r-lg:37px; --r-hero:37px;
+  --brand:"Composio";
+}

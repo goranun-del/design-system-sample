@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap");
+/* mixi : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#5c5c5c;
+  --primary:#e5004d;
+  --primary-hover:#c90043;
+  --on-primary:#ffffff;
+  --accent:#e5004d;
+  --font:"Noto Sans JP","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:3px; --r-md:3px; --r-lg:5px; --r-hero:5px;
+  --header-h:70px;
+  --brand:"MIXI";
+}

@@ -1,0 +1,22 @@
+/* caddi */
+:root{
+  --primary:#224bd2;
+  --primary-hover:#0d34b5 /* primary-deep */;
+  --on-primary:#ffffff;
+  --text:#1f2533 /* foreground */;
+  --text-sub:#606985 /* text-secondary */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f4f5f8;
+  --line:#d5d7e0 /* border */;
+  --accent:#2ec7cc /* status-success */;
+  --success:#2ec7cc;
+  --danger:#ff4e57;
+  --warning:#e9c212;
+  --r-sm:4px;
+  --r-md:6px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --font:"NB International Pro","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"CADDi";
+}

@@ -1,0 +1,10 @@
+/* IICOMBINED */
+:root{
+  --bg:#f3f4f6; --surface:#ffffff; --text:#111111; --text-mute:#858585; --line-strong:#ababab;
+  --primary:#111111; --primary-hover:#000000; --primary-soft:#dfe3e8; --on-primary:#ffffff; --link:#111111; --accent:#111111;
+  --font-head:gentleMonsterSerif,"Noto Serif KR",serif;
+  --r-sm:8px; --r-md:8px; --r-lg:8px; --r-hero:8px; --shadow:none;
+  --font:gentleSansRegularKo,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"IICOMBINED";
+}
+.chip{border-radius:35px}

@@ -1,0 +1,20 @@
+/* hyundaicard */
+:root{
+  --primary:#000000 /* ink */;
+  --primary-hover:#333333;
+  --on-primary:#ffffff /* inverse */;
+  --text:#000000 /* ink */;
+  --bg:#ffffff /* canvas */;
+  --surface:#ffffff;
+  --link:#0070f0 /* link-product */;
+  --accent:#1e75d6 /* link-corporate */;
+  --hero-bg:#000000;
+  --on-hero:#ffffff /* inverse hero */;
+  --fs-hero:54px /* corporate hero */;
+  --r-sm:3px /* corporate outline action */;
+  --r-md:5px /* carousel-control */;
+  --r-lg:5px;
+  --r-hero:0px;
+  --font:"YouandiNewKr","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Hyundai Card";
+}

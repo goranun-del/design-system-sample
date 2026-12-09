@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;700;900&family=Red+Hat+Display:wght@400;500;700;900&display=swap");
+/* patternfly : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#151515;
+  --text-sub:#4d4d4d;
+  --primary:#0066cc;
+  --primary-hover:#0059b3;
+  --on-primary:#ffffff;
+  --accent:#0066cc;
+  --font:"Red Hat Text","Red Hat Display","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:16px; --r-hero:16px;
+  --brand:"PatternFly";
+}
+h1,h2,h3{font-family:"Red Hat Display","Pretendard",sans-serif}

@@ -1,0 +1,16 @@
+/* taishinbank */
+:root{
+  --primary:#0056b3 /* link */;
+  --on-primary:#ffffff;
+  --text:#212529 /* foreground */;
+  --bg:#f9f9f9 /* canvas */;
+  --link:#0056b3;
+  --accent:#0056b3;
+  --r-sm:0px /* square */;
+  --r-md:0px;
+  --r-lg:0px;
+  --r-hero:0px;
+  --primary-hover:#004b9d;
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Taishin Bank";
+}

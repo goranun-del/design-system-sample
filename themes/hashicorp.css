@@ -1,0 +1,14 @@
+/* HashiCorp */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#15181e; /* canvas, surface, surface-dark */
+  --text:#3b3d45; --text-sub:#3b3d45; --text-mute:#656a76; --line:#f1f2f3; --line-strong:#b2b6bd; /* foreground, muted, surface-muted, hairline */
+  --primary:#1060ff; --primary-hover:#0c56e9; --primary-press:#0c56e9; --primary-soft:#f1f2f3; --on-primary:#ffffff; /* primary, primary-border */
+  --link:#1060ff; --accent:#7b42bc; --danger:#f24c53; /* terraform, boundary */
+  --hero-bg:#15181e; --on-hero:#efeff1; /* surface-dark, on-dark */
+  --font:"HashiCorp Sans",system-ui,"Pretendard","Noto Sans KR",sans-serif;
+  --fs-md:16px; --fw-head:600; --ls-head:-0.01em;
+  --r-sm:5px; --r-md:5px; --r-lg:6px; --r-hero:6px; /* control, card */
+  --shadow:0 0 0 1px rgba(101,106,118,.2); --shadow-sm:none;
+  --brand:"HashiCorp";
+}
+.chip{background:rgba(255,255,255,.12);color:#efeff1}

@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
+/* Fugle */
+:root{
+  --bg:#f5f5f5; --surface:#ffffff; --surface-2:#f5f5f5; --surface-inv:#131313; /* bg-secondary, canvas, dark-surface */
+  --text:#323232; --text-mute:#8b8a8a; --line:#eaeaea; --line-strong:#dfdfdf; /* text, text-muted, border, border-heavy */
+  --primary:#f4af1c; --primary-hover:#e49b00; --primary-soft:#fef4cf; --on-primary:#ffffff;
+  --link:#36708c; --accent:#4c85a0; --danger:#d12a2a; --success:#6c9c46; /* secondary-hover, secondary, error, fall */
+  --hero-bg:#131313; --on-hero:#ffffff;
+  --font:"Lato","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-xl:24px; --fw-head:700; --ls-head:0;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --shadow:0 2px 2px 0 rgba(0,0,0,.08),0 2px 7px 0 rgba(0,0,0,.1); --shadow-sm:none;
+  --container:1508px; --header-h:50px; --gap:16px; --card-pad:20px;
+  --dur:.2s;
+  --brand:"Fugle";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

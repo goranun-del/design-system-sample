@@ -1,0 +1,26 @@
+/* friendliai */
+:root{
+  --primary:#2a62db;
+  --primary-hover:#2453ba /* link */;
+  --on-primary:#ffffff;
+  --text:#0a101a /* ink */;
+  --text-sub:#486581 /* muted */;
+  --text-mute:#6e7a84 /* grey */;
+  --bg:#f7f8fa /* canvas */;
+  --surface:#ffffff;
+  --surface-2:#f7f8fa;
+  --surface-inv:#102a43 /* navy */;
+  --line:#d9e2ec /* hairline */;
+  --accent:#0095ff;
+  --link:#2453ba;
+  --hero-bg:#102a43 /* navy */;
+  --on-hero:#ffffff;
+  --r-sm:4px;
+  --r-md:8px;
+  --r-lg:12px;
+  --r-hero:32px /* xl */;
+  --card-pad:32px;
+  --hero-align:center /* centered hero */;
+  --font:"Saans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"FriendliAI";
+}

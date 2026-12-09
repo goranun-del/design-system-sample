@@ -1,0 +1,16 @@
+/* Toss Securities, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#fbfcfd;  /* dialog-canvas */
+  --text:#1a1f29;  /* foreground */
+  --text-sub:#4e5968;  /* body */
+  --primary:#3182f6;  /* primary */
+  --primary-hover:#2c75dd;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#3182f6;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --shadow:0 16px 24px -2px rgba(0,0,0,.06),0 8px 56px rgba(0,0,0,.1);  /* shadow.menu */
+  --brand:"Toss Securities";
+}

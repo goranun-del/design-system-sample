@@ -1,0 +1,12 @@
+/* Samsung Medical Center, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f7f7f9;   /* canvas/surface */
+  --text:#333333; --text-sub:#666666; --text-mute:#888888;   /* input-foreground/foreground/muted-foreground */
+  --line:#dfe1e5; --line-strong:#dfe1e5;   /* card-divider */
+  --primary:#0b50a1; --primary-hover:#3378c1; --on-primary:#ffffff; --primary-soft:#ececf1;   /* navigation-highlight/input-surface */
+  --accent:#11a0d8; --link:#1428a0;   /* callback-cyan/upload-navy */
+  --font:"NanumBarunGothic","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:13px; --r-hero:13px;   /* none/program */
+  --container:1200px; --cols:6;   /* 200px x 6 서비스 스트립 */
+  --brand:"Samsung Medical Center";
+}

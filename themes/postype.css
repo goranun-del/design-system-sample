@@ -1,0 +1,22 @@
+/* POSTYPE, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* white */
+  --surface:#ffffff;
+  --surface-2:#f2f2f3;  /* surface */
+  --text:#141415;  /* ink */
+  --text-sub:#62626a;  /* body */
+  --text-mute:#76767f;  /* muted */
+  --line:#eaeaeb;  /* hairline */
+  --primary:#2c2c2f;  /* primary */
+  --primary-hover:#000000;  /* primary-hover */
+  --primary-press:#3e3e43;  /* primary-pressed */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#3478ff;  /* link */
+  --accent:#3478ff;  /* link */
+  --danger:#f33d4d;  /* alert-red */
+  --info:#1a66ff;  /* info */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  
+  --brand:"POSTYPE";
+}

@@ -1,0 +1,22 @@
+/* voltagent : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#050507;
+  --surface:#101010;
+  --surface-2:#101010;
+  --text:#f2f2f2;
+  --text-sub:#b8b3b0;
+  --text-mute:#8b949e;
+  --line:#3d3a39;
+  --primary:#00d992;
+  --primary-hover:#00be80;
+  --primary-soft:#101010;
+  --on-primary:#050507;
+  --link:#2fd6a1;
+  --accent:#2fd6a1;
+  --hero-bg:#101010;
+  --on-hero:#f2f2f2;
+  --font:"system-ui","SFMono-Regular","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:6px; --r-lg:8px; --r-hero:8px;
+  --surface-inv:#f2f2f2; --success:#008b00; --warning:#ffba00; --danger:#fb565b; --info:#4cb3d4; --shadow:none;
+  --brand:"VoltAgent";
+}

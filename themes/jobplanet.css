@@ -1,0 +1,9 @@
+/* Jobplanet */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f3f3f4; --text:#323438; --text-sub:#686a6d; --text-mute:#85878c;
+  --line:#e5e6e9; --primary:#00c362; --primary-hover:#00a866; --primary-soft:#e3f8ed; --on-primary:#ffffff;
+  --link:#00a866; --accent:#00a866; --danger:#fff0f2; --info:#083ccc; --surface-inv:#242628;
+  --hero-align:center; --r-sm:6px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --font:"Pretendard Variable",Roboto,"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Jobplanet";
+}

@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap");
+/* yuanta : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#ffffff;
+  --text:#636363;
+  --text-sub:#777777;
+  --primary:#0067b3;
+  --primary-hover:#005a9d;
+  --on-primary:#ffffff;
+  --link:#0067b3;
+  --accent:#dfaf4a;
+  --hero-bg:#273647;
+  --on-hero:#ffffff;
+  --font:"Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px; --r-md:2px; --r-lg:0px; --r-hero:0px;
+  --shadow:none;
+  --brand:"Yuanta Securities";
+}

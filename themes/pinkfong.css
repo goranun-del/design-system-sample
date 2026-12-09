@@ -1,0 +1,20 @@
+/* The Pinkfong Company, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --text:#000000;
+  --text-sub:#5a5a5a;
+  --primary:#ff66af;
+  --accent:#ff66af;
+  --font:"Spoqa Han Sans Neo","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Pinkfong Baby Shark Font","Spoqa Han Sans Neo";
+  --r-sm:32px;
+  --r-md:8px;
+  --r-lg:8px;
+  --r-hero:40px;
+  --fs-hero:48px;
+  --fw-head:700;
+  --primary-hover:#e0599a;
+  --on-primary:#ffffff;
+  --brand:"The Pinkfong Company";
+}

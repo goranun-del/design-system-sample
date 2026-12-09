@@ -1,0 +1,12 @@
+/* Taiwan Railway, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#eeeeee;   /* canvas/secondary-pressed */
+  --text:#333333; --text-sub:#4d4d4d; --text-mute:#4d4d4d;   /* foreground/quick-label */
+  --line:#b1b1b1; --line-strong:#b1b1b1;   /* control-border */
+  --primary:#256fa0; --primary-hover:#009bad; --on-primary:#ffffff;   /* action-hover */
+  --accent:#007a91; --link:#007bff; --danger:#c70000;   /* train-query-tab/quick-hover/priority-ink */
+  --focus-ring:0 0 0 3px rgba(255,0,4,.35);   /* focus-ring */
+  --r-sm:6px; --r-md:6px; --r-lg:0px; --r-hero:0px;   /* button/none */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Taiwan Railway";
+}

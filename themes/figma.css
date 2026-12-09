@@ -1,0 +1,15 @@
+/* Figma */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#ffffff; --surface-inv:#000000; /* canvas, primary */
+  --text:#000000; --line:#ebebeb; --line-strong:#ebebeb; /* border */
+  --primary:#000000; --primary-hover:#000000; --primary-press:#000000; --primary-soft:rgba(0,0,0,.08); --on-primary:#ffffff; /* product-segment */
+  --link:#4d49fc; --accent:#4d49fc; /* indigo-action */
+  --hero-bg:#000000; --on-hero:#ffffff;
+  --font:"figmaSans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:16px; --fs-hero:86px; --fw-head:400; --ls-head:-0.02em;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:16px; /* control, hero */
+  --shadow:none; --shadow-sm:none; --shadow-lg:0 24px 70px rgba(0,0,0,.1); --btn-h:49px; --btn-px:21px;
+  --brand:"Figma";
+}
+.btn,.tabs a,.seg a{letter-spacing:-0.01em}
+.chip{background:rgba(255,255,255,.18);color:#fff}

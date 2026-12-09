@@ -1,0 +1,20 @@
+/* Greenvines, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f1f1f1;  /* stepper-grey */
+  --text:#0a2d1b;  /* ink-alt */
+  --text-sub:#666464;  /* helper-grey */
+  --text-mute:#9b9b9b;  /* footer-heading */
+  --line:#ced5d1;  /* sage-button */
+  --primary:#002d18;  /* primary */
+  --primary-hover:#3b5647;  /* green-soft */
+  --primary-soft:#e6eae8;  /* sage-pale */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#c84600;  /* accent */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:999px; --r-md:0px; --r-lg:0px; --r-hero:0px;
+  --btn-px:20px;  /* button pad 12 20 */
+  --dur:.15s;
+  --brand:"Greenvines";
+}

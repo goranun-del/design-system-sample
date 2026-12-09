@@ -1,0 +1,19 @@
+/* PAYCO, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#f4f6fa;  /* surface */
+  --text:#2d2d2d;  /* heading */
+  --text-sub:#666666;  /* muted */
+  --text-mute:#999999;  /* placeholder */
+  --line:#ededed;  /* divider */
+  --line-strong:#d4d4d4;  /* border */
+  --primary:#FF2233;  /* primary */
+  --primary-hover:#e61f2e;  /* derived from primary */
+  --on-primary:#ffffff;  /* on-primary */
+  --accent:#FF2233;  /* primary */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:8px; --r-lg:20px; --r-hero:20px;
+  --container:1026px;  /* .wrap width */
+  --brand:"PAYCO";
+}

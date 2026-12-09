@@ -1,0 +1,17 @@
+/* Olive Young, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* storefront-canvas */
+  --surface:#ffffff;
+  --text:#131518;  /* storefront-ink */
+  --text-sub:#666666;  /* storefront-body */
+  --text-mute:#888888;  /* storefront-muted */
+  --line:#ebebeb;  /* storefront-line */
+  --primary:#82dc28;  /* corporate-brand-green */
+  --primary-hover:#75c624;  /* derived from primary */
+  --on-primary:#131518;  /* storefront-ink */
+  --accent:#82dc28;  /* corporate-brand-green */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:5px; --r-lg:12px; --r-hero:12px;
+  
+  --brand:"Olive Young";
+}

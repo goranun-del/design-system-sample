@@ -1,0 +1,18 @@
+/* line LINE, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#06c755; /* primary */
+  --primary-hover:#05af4a; /* 계산(primary 어둡게) */
+  --on-primary:#ffffff; /* on-primary */
+  --text:#000000; /* foreground */
+  --text-sub:#616161; /* text-secondary */
+  --text-mute:#949494; /* text-muted */
+  --bg:#ffffff; /* canvas */
+  --surface:#ffffff; /* canvas */
+  --line:#e8e8e8; /* border */
+  --line-strong:#efefef; /* outline */
+  --accent:#638dff; /* action-blue */
+  --danger:#ff334b; /* danger */
+  --font:"LINE Seed","system-ui","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:5px; --r-md:6px; --r-lg:6px; --r-hero:6px;
+  --brand:"LINE";
+}

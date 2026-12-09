@@ -1,0 +1,22 @@
+/* cjonstyle */
+:root{
+  --primary:#640faf;
+  --on-primary:#ffffff;
+  --text:#111111 /* ink-strong */;
+  --text-sub:#333333 /* tab-ink */;
+  --text-mute:#767676 /* muted */;
+  --bg:#ffffff /* white */;
+  --surface:#ffffff;
+  --surface-2:#f0f0f0 /* surface */;
+  --surface-inv:#26292a /* chrome */;
+  --line:#d1d1d1;
+  --line-strong:#b2b2b2 /* border-strong */;
+  --accent:#26292a /* chrome */;
+  --r-sm:4px /* button */;
+  --r-md:4px;
+  --r-lg:2px /* tag */;
+  --r-hero:0px /* square */;
+  --primary-hover:#580d9a;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"CJ ONSTYLE";
+}

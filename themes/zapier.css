@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+/* zapier Zapier, DESIGN.md 토큰 매핑 (주석 = 원문 토큰) */
+:root{
+  --primary:#ff4f00; /* primary */
+  --primary-hover:#e04500; /* 계산(primary 어둡게) */
+  --on-primary:#fffefb; /* on-primary */
+  --text:#201515; /* ink */
+  --text-sub:#605d52; /* body */
+  --text-mute:#c5c0b1; /* sand */
+  --bg:#fffefb; /* canvas */
+  --surface:#fffefb; /* canvas */
+  --surface-2:#f8f4f0; /* surface-soft */
+  --line:#eceae3; /* divider */
+  --line-strong:#c5c0b1; /* sand */
+  --accent:#ff4f00; /* primary */
+  --font:"Inter","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:4px; --r-lg:8px; --r-hero:8px;
+  --brand:"Zapier";
+}

@@ -1,0 +1,21 @@
+/* Bahamut, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#f8f8f8;
+  --surface:#ffffff;
+  --surface-2:#f3f3f3;
+  --text:#2d2d2d;
+  --text-sub:#464646;
+  --text-mute:#8c8c8c;
+  --line:#e5e7eb;
+  --primary:#11aac1;
+  --primary-hover:#117e96;
+  --accent:#e60012;
+  --danger:#e60012;
+  --font:"Helvetica Neue","Helvetica","Roboto","Arial","PingFang TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:2px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:8px;
+  --on-primary:#ffffff;
+  --brand:"Bahamut";
+}

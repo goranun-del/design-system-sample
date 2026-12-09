@@ -1,0 +1,22 @@
+/* Moreh, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --text:#050403;  /* ink */
+  --text-sub:#65635f;  /* muted */
+  --text-mute:#888682;  /* subtle */
+  --line:#dfdeda;  /* hairline */
+  --line-strong:#d2d1cd;  /* outline */
+  --primary:#ff5700;  /* primary */
+  --primary-hover:#f34600;  /* primary-hover */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#dd4300;  /* link */
+  --accent:#ff5700;  /* primary */
+  --surface-inv:#050403;  /* inverse */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:6px; --r-md:6px; --r-lg:6px; --r-hero:6px;
+  --hero-bg:#050403;--on-hero:#f8f7f4;  /* hero band */
+  --card-pad:28px;
+  --btn-px:18px;
+  --brand:"Moreh";
+}

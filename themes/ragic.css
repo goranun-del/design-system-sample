@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap");
+/* Ragic */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#2b333f; --text:#222222; --text-sub:#333333; --text-mute:#aaaaaa;
+  --line:#dddddd; --primary:#f70e0e; --primary-hover:#d50e0e; --primary-soft:#efefef; --on-primary:#ffffff;
+  --link:#0066cc; --accent:#65a4f4;
+  --r-sm:2px; --r-md:5px; --r-lg:6px; --r-hero:6px;
+  --font:"Open Sans","Noto Sans TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"Ragic";
+}

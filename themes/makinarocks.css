@@ -1,0 +1,14 @@
+/* MakinaRocks, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-inv:#2b2b3b;   /* canvas/primary */
+  --text:#000000; --text-sub:#5a5a72; --text-mute:#8d8da5;   /* ink/slate/muted */
+  --line:#8d8da5; --line-strong:#5a5a72;
+  --primary:#2b2b3b; --primary-hover:#000000; --on-primary:#ffffff;
+  --accent:#5a5a72;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"KmrApparat","Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:0px; --r-md:0px; --r-lg:0px; --r-hero:0px;   /* nav-control 0px */
+  --shadow:none; --shadow-sm:none;
+  --brand:"MakinaRocks";
+}
+.btn{border-radius:0}

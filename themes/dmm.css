@@ -1,0 +1,10 @@
+/* DMM.com */
+:root{
+  --bg:#323232; --surface:#252525; --surface-2:#252525; --surface-inv:#252525;
+  --text:#ffffff; --text-sub:#e3e3e3; --text-mute:#b9b9b9; --line:rgba(255,255,255,.14); --line-strong:rgba(255,255,255,.3);
+  --primary:#94bcff; --primary-hover:#7fabf5; --primary-press:#6a9ae6; --primary-soft:#3a4a66; --on-primary:#242424;
+  --link:#94bcff; --accent:#98e467; --warning:#ffc847; --danger:#dc0000;
+  --r-sm:8px; --r-md:12px; --r-lg:12px; --r-hero:12px; --shadow:none;
+  --font:"Helvetica Neue","Hiragino Kaku Gothic ProN","Hiragino Sans","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --brand:"DMM.com";
+}

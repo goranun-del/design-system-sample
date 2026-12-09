@@ -1,0 +1,23 @@
+/* Microsoft, DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#fefefe;
+  --surface-2:#f2f2f2;
+  --text:#0e1726;
+  --text-sub:#17253d;
+  --text-mute:#616161;
+  --primary:#0078d4;
+  --link:#0067b8;
+  --accent:#0067b8;
+  --font:"Segoe UI Variable Text","Segoe UI","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --font-head:"Segoe UI Variable Display","Segoe UI";
+  --r-sm:4px;
+  --r-md:4px;
+  --r-lg:8px;
+  --r-hero:24px;
+  --hero-bg:#091f2c;
+  --on-hero:#ffffff;
+  --primary-hover:#0069ba;
+  --on-primary:#ffffff;
+  --brand:"Microsoft";
+}

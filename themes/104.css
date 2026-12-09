@@ -1,0 +1,18 @@
+/* 104 Job Bank, DESIGN.md token mapping (comment = source token) */
+:root{
+  --bg:#ffffff;  /* canvas */
+  --surface:#ffffff;
+  --surface-2:#eeeeee;  /* surface */
+  --text:#292929;  /* foreground */
+  --text-mute:#7e7e7e;  /* muted */
+  --line:#dddddd;  /* hairline */
+  --primary:#ff9100;  /* primary */
+  --primary-hover:#ff7800;  /* primary-deep */
+  --on-primary:#ffffff;  /* on-primary */
+  --link:#1654b9;  /* link */
+  --accent:#00afb8;  /* teal */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:12px; --r-hero:12px;
+  --shadow:0 2px 8px #dddddd;  /* topic-tab */
+  --brand:"104 Job Bank";
+}

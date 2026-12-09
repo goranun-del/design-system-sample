@@ -1,0 +1,14 @@
+/* n8n (dark) */
+:root{
+  --bg:#0e0918; --surface:#1b1728; --surface-2:#1f192a; --surface-inv:#0e0918; /* midnight-navy, dark-navy, deep-navy */
+  --text:#ffffff; --text-sub:#d1cece; --text-mute:#9d9797; --line:#48556a; --line-strong:#48556a; /* heading, text-primary, text-secondary, slate-blue */
+  --primary:#ee4f27; --primary-hover:#f96e49; --primary-soft:#1f192a; --on-primary:#ffffff; /* primary-600, primary-400 */
+  --link:#ff9b26; --accent:#ea4b71; --success:#35a670; /* secondary-orange, brand-pink, green */
+  --hero-bg:linear-gradient(90deg,#fd8925,#ff0c00); --on-hero:#ffffff; /* cta-from, cta-to */
+  --font:"Geomanist","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-hero:48px; --fw-head:400; --ls-head:-0.01em;
+  --r-sm:8px; --r-md:8px; --r-lg:16px; --r-hero:24px;
+  --shadow:none; --shadow-sm:none; --btn-h:40px; --btn-px:20px;
+  --brand:"n8n";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

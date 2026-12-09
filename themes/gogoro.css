@@ -1,0 +1,22 @@
+/* gogoro : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#000000;
+  --surface:#141719;
+  --surface-2:#323237;
+  --text:#ffffff;
+  --text-sub:#b9bcbf;
+  --text-mute:#737d82;
+  --line:#323237;
+  --primary:#0074ff;
+  --primary-hover:#0066e0;
+  --primary-soft:#323237;
+  --on-primary:#ffffff;
+  --link:#28c3ff;
+  --accent:#28c3ff;
+  --hero-bg:#0074ff;
+  --on-hero:#ffffff;
+  --font:"Graphik","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:8px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --surface-inv:#f6f6f6; --line-strong:#737d82; --shadow:none;
+  --brand:"Gogoro";
+}

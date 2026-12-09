@@ -1,0 +1,16 @@
+/* JKOPay */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f4f6; --surface-inv:#171718; /* white, surface, dark-bg */
+  --text:#42434a; --text-sub:#42434a; --text-mute:#b7b8c4; --line:#ededf1; --line-strong:#b7b8c4; /* body, placeholder, border */
+  --primary:#c9191d; --primary-hover:#d51b1f; --primary-press:#851113; --primary-soft:#f4f4f6; --on-primary:#ffffff; /* primary, primary-dark */
+  --link:#2e7dd9; --accent:#2e7dd9; /* blue-accent */
+  --hero-bg:#171718; --on-hero:#ffffff;
+  --font:"PingFang TC","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --fs-md:17px; --fs-lg:18px; --fs-hero:56px; --fw-head:700;
+  --r-sm:9px; --r-md:12px; --r-lg:16px; --r-hero:16px;
+  --shadow:0 5px 40px -20px rgba(0,0,0,.078); --shadow-sm:none;
+  --container:1280px; --btn-px:29px; --section-gap:64px;
+  --dur:.15s;
+  --brand:"JKOPay";
+}
+.chip{background:rgba(255,255,255,.15);color:#fff}

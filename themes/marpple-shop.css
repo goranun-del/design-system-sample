@@ -1,0 +1,20 @@
+/* marpple-shop : DESIGN.md 토큰 매핑 */
+:root{
+  --bg:#ffffff;
+  --surface:#ffffff;
+  --surface-2:#f6f6f6;
+  --text:#141414;
+  --text-sub:#6b6b6b;
+  --text-mute:#a2a2a2;
+  --line:#d9d9d9;
+  --primary:#1c75ff;
+  --primary-hover:#0056d6;
+  --primary-press:#0056d6;
+  --primary-soft:#f3f4f5;
+  --on-primary:#ffffff;
+  --accent:#ff6a00;
+  --font:"Pretendard","Pretendard","Noto Sans KR",system-ui,sans-serif;
+  --r-sm:4px; --r-md:8px; --r-lg:8px; --r-hero:20px;
+  --warning:#ff6b00; --danger:#d92a0f; --success:#009444;
+  --brand:"Marpple Shop";
+}
