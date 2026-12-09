@@ -31,13 +31,13 @@
   --brand:"Brand";
 }
 </style>
-<script>/* ?b=<slug> 브랜드 테마 덧씌움 */const b=new URLSearchParams(location.search).get('b');if(b)document.write('<link rel="stylesheet" href="themes/'+encodeURIComponent(b)+'.css">')</script>
 <style>
 *{box-sizing:border-box;margin:0}
 body{font-family:var(--font);background:var(--bg);color:var(--text);font-size:var(--fs-md);line-height:var(--lh)}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:var(--font-head);letter-spacing:var(--ls-head)}
 .wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+main{display:flex;flex-direction:column}
 section{margin-top:var(--section-gap)}
 h2.sec{font-size:var(--fs-xl);font-weight:var(--fw-bold);margin-bottom:16px;display:flex;align-items:baseline;gap:12px}
 h2.sec small{font-size:var(--fs-xs);color:var(--text-mute);font-weight:var(--fw-reg);letter-spacing:0}
@@ -237,6 +237,7 @@ nav a,.btn{white-space:nowrap}
 }
 footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid var(--line);color:var(--text-mute);font-size:var(--fs-xs)}
 </style>
+<script>/* ?b=<slug> 브랜드 테마 덧씌움 */const b=new URLSearchParams(location.search).get('b');if(b)document.write('<link rel="stylesheet" href="themes/'+encodeURIComponent(b)+'.css">')</script>
 </head>
 <body>
 <header><div class="wrap">
@@ -250,16 +251,16 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
 </div></header>
 
 <main class="wrap">
-  <div class="crumb">홈 › 탐색 › <b>전체 보기</b></div>
+  <div class="crumb" id="s-crumb">홈 › 탐색 › <b>전체 보기</b></div>
 
-  <div class="hero"><span class="deco"></span>
+  <div class="hero" id="s-hero"><span class="deco"></span>
     <h1>원하는 것을 가장 빠르게 찾으세요</h1>
     <p>검색, 추천, 저장까지 한 화면에서</p>
     <div class="search"><select><option>카테고리</option></select><span class="sep"></span><select><option>지역</option></select><span class="sep"></span><input placeholder="검색어를 입력하세요"><button class="btn btn-p">검색</button></div>
     <div class="chips"><span class="chip">인기 키워드</span><span class="chip">신규</span><span class="chip">이번 주 추천</span><span class="chip">마감 임박</span></div>
   </div>
 
-  <section>
+  <section id="s-shortcut">
     <h2 class="sec">바로가기 <small>서비스 카드</small></h2>
     <div class="grid">
       <a class="card" href="#"><div class="ico">★</div><b>서비스 A</b><span>짧은 설명 한 줄</span></a>
@@ -269,7 +270,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-stats">
     <h2 class="sec">지표 <small>통계 카드</small></h2>
     <div class="grid">
       <div class="stat"><div class="k">방문자</div><div class="v">12,480</div><span class="up">▲ 8.2%</span></div>
@@ -279,7 +280,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-tabs">
     <h2 class="sec">탭 <small>밑줄 · 세그먼트 · 알약</small></h2>
     <div class="tabs"><a class="on" href="#">전체</a><a href="#">추천</a><a href="#">인기</a><a href="#">최신</a></div>
     <div class="row-wrap" style="margin-top:16px;justify-content:space-between">
@@ -288,7 +289,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-items">
     <h2 class="sec">상품 · 콘텐츠 <small>이미지 카드 + 배지</small></h2>
     <div class="grid">
       <div class="item"><div class="img"></div><div class="body"><span class="badge b-p">NEW</span> <span class="badge b-no">HOT</span><div class="t">이미지 카드 제목이 두 줄까지 들어갑니다</div><div class="m">브랜드명 · 서울</div><div class="price"><em>20%</em>39,000원<s>49,000원</s></div></div></div>
@@ -298,7 +299,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-list">
     <h2 class="sec">목록 <small>리스트 행 + 페이지네이션</small></h2>
     <div class="list">
       <div class="lrow"><div class="t"><a href="#">리스트 항목 제목 1</a><div>보조 정보 · 위치 · 경력 · 날짜</div></div><span class="badge b-s">정규직</span><button class="btn btn-o btn-sm">저장</button></div>
@@ -308,7 +309,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     <div class="pager"><a href="#">‹</a><a class="on" href="#">1</a><a href="#">2</a><a href="#">3</a><a href="#">4</a><a href="#">5</a><a href="#">›</a></div>
   </section>
 
-  <section>
+  <section id="s-buttons">
     <h2 class="sec">버튼 <small>종류 · 크기 · 상태</small></h2>
     <div class="row-wrap">
       <button class="btn btn-p">주요 액션</button><button class="btn btn-s">보조</button><button class="btn btn-o">아웃라인</button><button class="btn btn-t">텍스트</button><button class="btn btn-d">삭제</button><button class="btn btn-p" disabled>비활성</button>
@@ -319,7 +320,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-form">
     <h2 class="sec">폼 <small>입력 · 선택 · 토글</small></h2>
     <div class="form">
       <div class="field"><label>이름</label><input class="inp" value="홍길동"><div class="help">실명을 입력하세요</div></div>
@@ -338,7 +339,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-feedback">
     <h2 class="sec">피드백 <small>알림 · 토스트 · 진행</small></h2>
     <div style="display:grid;gap:8px">
       <div class="alert a-info">ℹ️ 정보: 새로운 기능이 추가되었습니다.</div>
@@ -353,7 +354,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-table">
     <h2 class="sec">데이터 <small>테이블</small></h2>
     <table>
       <tr><th>항목</th><th>담당</th><th>상태</th><th style="text-align:right">금액</th></tr>
@@ -363,7 +364,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </table>
   </section>
 
-  <section>
+  <section id="s-pricing">
     <h2 class="sec">요금제 <small>가격 카드</small></h2>
     <div class="grid" style="--cols:3">
       <div class="price-card"><b>Basic</b><div class="amt">₩0 <small>/월</small></div><ul><li>기본 기능</li><li>저장 10개</li></ul><button class="btn btn-o">시작하기</button></div>
@@ -372,7 +373,7 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section class="cols2">
+  <section id="s-faq" class="cols2">
     <div>
       <h2 class="sec">FAQ <small>아코디언</small></h2>
       <details open><summary>자주 묻는 질문 1</summary><p>펼쳐진 답변 영역입니다. 본문 보조색이 적용됩니다.</p></details>
@@ -385,12 +386,12 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
     </div>
   </section>
 
-  <section>
+  <section id="s-empty">
     <h2 class="sec">빈 상태</h2>
     <div class="empty"><div class="big">🗂️</div><b>아직 저장한 항목이 없어요</b><p style="margin:4px 0 16px">관심 있는 항목을 저장해 보세요</p><button class="btn btn-s">둘러보기</button></div>
   </section>
 
-  <section>
+  <section id="s-cta">
     <div class="cta"><div><h3>지금 바로 시작해 보세요</h3><p style="opacity:.7">가입은 1분이면 충분합니다</p></div><button class="btn btn-p btn-lg">무료로 시작하기</button></div>
   </section>
 </main>

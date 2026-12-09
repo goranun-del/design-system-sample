@@ -34,7 +34,6 @@
   --focus-ring:0 0 0 3px rgba(32,102,236,.12);
   /* 레이아웃 (Layout) */
   --container:1320px;         /* 1440 뷰포트에서 히어로 1320px */
-  --gutter:0px;
   --header-h:64px;            /* 헤더 64px */
   --cols:4;                   /* 4열 공고 그리드 */
   --btn-h:40px; --input-h:40px; --btn-px:16px;
