@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root Sample</title>
+<style id="theme">
+/* 브랜드별로 이 블록만 교체 */
+:root{
+  /* 색 */
+  --bg:#f5f5f5; --surface:#ffffff; --surface-2:#fafafa; --surface-inv:#222222;
+  --text:#222222; --text-sub:#666666; --text-mute:#999999; --line:#e5e5e5; --line-strong:#cccccc;
+  --primary:#333333; --primary-hover:#111111; --primary-press:#000000; --primary-soft:#eeeeee; --on-primary:#ffffff;
+  --link:#333333; --accent:#888888;
+  --success:#2e9e5b; --warning:#e0a100; --danger:#d93a3a; --info:#3a7bd9;
+  --hero-bg:var(--primary); --on-hero:var(--on-primary);
+  /* 글꼴 */
+  --font:"Pretendard","Noto Sans KR",system-ui,sans-serif; --font-head:var(--font);
+  --fs-xs:12px; --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fs-xl:24px; --fs-hero:40px;
+  --fw-reg:400; --fw-med:500; --fw-bold:700; --fw-head:800; --lh:1.6; --ls-head:-0.02em;
+  /* 모양 */
+  --r-sm:6px; --r-md:10px; --r-lg:16px; --r-hero:20px; --r-pill:999px; --border-w:1px;
+  --shadow-sm:0 1px 2px rgba(0,0,0,.06); --shadow:0 2px 12px rgba(0,0,0,.08); --shadow-lg:0 12px 40px rgba(0,0,0,.16);
+  --focus-ring:0 0 0 3px rgba(0,0,0,.15);
+  /* 레이아웃 */
+  --container:1120px; --gutter:24px; --header-h:64px; --cols:4; --gap:16px; --section-gap:48px;
+  --hero-pad:56px 48px; --hero-align:left; --card-pad:20px;
+  --btn-h:40px; --btn-px:20px; --input-h:40px;
+  /* 모션 */
+  --dur:.2s; --ease:ease;
+  --brand:"Brand";
+}
+</style>
+<script>/* ?b=<slug> 브랜드 테마 덧씌움 */const b=new URLSearchParams(location.search).get('b');if(b)document.write('<link rel="stylesheet" href="themes/'+encodeURIComponent(b)+'.css">')</script>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--font);background:var(--bg);color:var(--text);font-size:var(--fs-md);line-height:var(--lh)}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--font-head);letter-spacing:var(--ls-head)}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 var(--gutter)}
+section{margin-top:var(--section-gap)}
+h2.sec{font-size:var(--fs-xl);font-weight:var(--fw-bold);margin-bottom:16px;display:flex;align-items:baseline;gap:12px}
+h2.sec small{font-size:var(--fs-xs);color:var(--text-mute);font-weight:var(--fw-reg);letter-spacing:0}
+*{transition:background-color var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease),color var(--dur) var(--ease)}
+
+/* 헤더 */
+header{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:var(--border-w) solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:28px;height:var(--header-h)}
+.logo{font-weight:var(--fw-head);font-size:22px;color:var(--accent)}
+.logo::after{content:var(--brand)}
+nav{display:flex;gap:24px;flex:1}
+nav a{font-weight:var(--fw-med);height:var(--header-h);display:flex;align-items:center;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:var(--primary);border-color:var(--primary)}
+.mini-search{height:36px;width:220px;border:var(--border-w) solid var(--line);border-radius:var(--r-pill);padding:0 14px;font:var(--fs-sm) var(--font);background:var(--surface-2)}
+.icon-btn{width:36px;height:36px;border-radius:var(--r-pill);border:0;background:transparent;font-size:18px;cursor:pointer;position:relative}
+.icon-btn:hover{background:var(--primary-soft)}
+.dot{position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:var(--danger)}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-weight:var(--fw-bold);font-size:var(--fs-sm)}
+
+/* 버튼 */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:var(--btn-h);padding:0 var(--btn-px);border-radius:var(--r-sm);font:var(--fw-med) 15px var(--font);border:var(--border-w) solid transparent;cursor:pointer;white-space:nowrap}
+.btn:focus-visible{outline:0;box-shadow:var(--focus-ring)}
+.btn-p{background:var(--primary);color:var(--on-primary)}
+.btn-p:hover{background:var(--primary-hover)} .btn-p:active{background:var(--primary-press)}
+.btn-s{background:var(--primary-soft);color:var(--primary)}
+.btn-o{background:var(--surface);color:var(--text);border-color:var(--line-strong)}
+.btn-o:hover{border-color:var(--primary);color:var(--primary)}
+.btn-t{background:transparent;color:var(--primary)}
+.btn-d{background:var(--danger);color:#fff}
+.btn[disabled]{background:var(--line);color:var(--text-mute);cursor:not-allowed}
+.btn-sm{height:32px;padding:0 12px;font-size:var(--fs-sm)} .btn-lg{height:52px;padding:0 28px;font-size:var(--fs-lg)}
+.btn-pill{border-radius:var(--r-pill)}
+.row-wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* 브레드크럼 */
+.crumb{font-size:var(--fs-sm);color:var(--text-mute);margin-top:20px}
+.crumb b{color:var(--text)}
+
+/* 히어로 */
+.hero{margin-top:16px;padding:var(--hero-pad);border-radius:var(--r-hero);background:var(--hero-bg);color:var(--on-hero);text-align:var(--hero-align);position:relative;overflow:hidden}
+.hero h1{font-size:var(--fs-hero);line-height:1.25;margin-bottom:8px;font-weight:var(--fw-head)}
+.hero p{opacity:.85;margin-bottom:28px}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border-radius:var(--r-md);padding:8px;max-width:720px;box-shadow:var(--shadow);color:var(--text)}
+.hero[style*=center] .search{margin:0 auto}
+.search select{height:var(--input-h);border:0;border-radius:var(--r-md);padding:0 14px;font:var(--fw-med) var(--fs-md) var(--font);background:transparent;color:var(--text)}
+.search select:hover{background:var(--primary-soft)}
+.search .sep{width:1px;height:24px;background:var(--line)}
+.search input{flex:1;border:0;outline:0;font:var(--fs-md) var(--font);color:var(--text);padding:0 12px;background:transparent;height:var(--input-h)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{padding:4px 14px;border-radius:var(--r-pill);background:rgba(255,255,255,.18);font-size:var(--fs-sm);font-weight:var(--fw-med)}
+.hero .deco{position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.12)}
+
+/* 탭, 세그먼트 */
+.tabs{display:flex;gap:4px;border-bottom:var(--border-w) solid var(--line)}
+.tabs a{padding:12px 16px;font-weight:var(--fw-med);color:var(--text-sub);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs a.on{color:var(--primary);border-color:var(--primary)}
+.seg{display:inline-flex;background:var(--primary-soft);padding:4px;border-radius:var(--r-pill);gap:4px}
+.seg a{padding:6px 16px;border-radius:var(--r-pill);font-size:var(--fs-sm);font-weight:var(--fw-med);color:var(--text-sub)}
+.seg a.on{background:var(--surface);color:var(--text);box-shadow:var(--shadow-sm)}
+.pilltabs{display:flex;gap:8px}
+.pilltabs a{padding:8px 18px;border-radius:var(--r-hero);border:var(--border-w) solid var(--line);font-weight:var(--fw-med);font-size:var(--fs-sm)}
+.pilltabs a.on{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+
+/* 그리드, 카드 */
+.grid{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:var(--gap)}
+.card{background:var(--surface-2);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);padding:var(--card-pad)}
+.card:hover{box-shadow:var(--shadow)}
+.card b{display:block;font-size:var(--fs-md);font-weight:var(--fw-med);margin-bottom:4px}
+.card span{color:var(--text-sub);font-size:var(--fs-sm)}
+.ico{width:40px;height:40px;border-radius:var(--r-md);background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.stat{background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);padding:var(--card-pad)}
+.stat .k{font-size:var(--fs-sm);color:var(--text-sub)}
+.stat .v{font-size:32px;font-weight:var(--fw-head);font-family:var(--font-head)}
+.up{color:var(--success);font-size:var(--fs-sm);font-weight:var(--fw-med)} .down{color:var(--danger);font-size:var(--fs-sm);font-weight:var(--fw-med)}
+.item{background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.item .img{aspect-ratio:4/3;background:linear-gradient(135deg,var(--primary-soft),var(--line))}
+.item .body{padding:16px}
+.item .t{font-size:var(--fs-lg);font-weight:var(--fw-med);color:var(--link);line-height:1.4}
+.item .m{font-size:var(--fs-sm);color:var(--text-sub)}
+.item .price{font-weight:var(--fw-bold);font-size:var(--fs-lg);margin-top:6px}
+.item .price s{color:var(--text-mute);font-weight:var(--fw-reg);font-size:var(--fs-sm);margin-left:6px}
+.item .price em{color:var(--danger);font-style:normal;margin-right:6px}
+
+/* 배지 */
+.badge{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:var(--r-sm);font-size:var(--fs-xs);font-weight:var(--fw-bold)}
+.b-p{background:var(--primary);color:var(--on-primary)} .b-s{background:var(--primary-soft);color:var(--primary)}
+.b-ok{background:color-mix(in srgb,var(--success) 15%,transparent);color:var(--success)}
+.b-warn{background:color-mix(in srgb,var(--warning) 18%,transparent);color:color-mix(in srgb,var(--warning) 70%,#000)}
+.b-no{background:color-mix(in srgb,var(--danger) 15%,transparent);color:var(--danger)}
+.b-line{border:var(--border-w) solid var(--line-strong);color:var(--text-sub)}
+
+/* 리스트 */
+.list{background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg)}
+.lrow{display:flex;align-items:center;gap:16px;padding:18px 24px;border-top:var(--border-w) solid var(--line)}
+.lrow:first-child{border-top:0}
+.lrow:hover{background:var(--surface-2)}
+.lrow .t{flex:1}
+.lrow .t a{color:var(--link);font-size:var(--fs-lg);font-weight:var(--fw-med)}
+.lrow .t div{color:var(--text-sub);font-size:var(--fs-sm)}
+
+/* 테이블 */
+table{width:100%;border-collapse:collapse;background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);overflow:hidden;font-size:var(--fs-sm)}
+th{background:var(--surface-2);color:var(--text-sub);font-weight:var(--fw-med);text-align:left}
+th,td{padding:12px 16px;border-bottom:var(--border-w) solid var(--line)}
+tr:last-child td{border-bottom:0}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+
+/* 폼 */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px;background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);padding:28px}
+.field label{display:block;font-size:var(--fs-sm);font-weight:var(--fw-med);margin-bottom:6px}
+.field .help{font-size:var(--fs-xs);color:var(--text-mute);margin-top:4px}
+.field.err .help{color:var(--danger)}
+.inp{width:100%;height:var(--input-h);border:var(--border-w) solid var(--line-strong);border-radius:var(--r-sm);padding:0 12px;font:var(--fs-md) var(--font);background:var(--surface);color:var(--text)}
+.inp:focus{outline:0;border-color:var(--primary);box-shadow:var(--focus-ring)}
+.field.err .inp{border-color:var(--danger)}
+textarea.inp{height:88px;padding:10px 12px;resize:none}
+.checks{display:flex;gap:20px;align-items:center;font-size:var(--fs-sm)}
+.checks input{accent-color:var(--primary);width:18px;height:18px;vertical-align:-4px;margin-right:6px}
+.toggle{width:44px;height:24px;border-radius:var(--r-pill);background:var(--line-strong);position:relative;display:inline-block;vertical-align:middle}
+.toggle::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:var(--shadow-sm)}
+.toggle.on{background:var(--primary)} .toggle.on::after{left:23px}
+input[type=range]{accent-color:var(--primary);width:100%}
+.full{grid-column:1/-1}
+
+/* 알림, 토스트 */
+.alert{display:flex;gap:12px;padding:14px 18px;border-radius:var(--r-md);font-size:var(--fs-sm);border-left:4px solid}
+.a-info{background:color-mix(in srgb,var(--info) 10%,var(--surface));border-color:var(--info)}
+.a-ok{background:color-mix(in srgb,var(--success) 10%,var(--surface));border-color:var(--success)}
+.a-warn{background:color-mix(in srgb,var(--warning) 12%,var(--surface));border-color:var(--warning)}
+.a-no{background:color-mix(in srgb,var(--danger) 10%,var(--surface));border-color:var(--danger)}
+.toast{display:inline-flex;gap:12px;align-items:center;background:var(--surface-inv);color:#fff;padding:12px 18px;border-radius:var(--r-md);box-shadow:var(--shadow-lg);font-size:var(--fs-sm)}
+.toast a{color:color-mix(in srgb,var(--primary) 50%,#fff);font-weight:var(--fw-bold)}
+.tip{position:relative;display:inline-block}
+.tip span{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--surface-inv);color:#fff;font-size:var(--fs-xs);padding:6px 10px;border-radius:var(--r-sm);white-space:nowrap}
+
+/* 모달 */
+.modal-bg{background:rgba(0,0,0,.45);border-radius:var(--r-lg);padding:40px;display:grid;place-items:center}
+.modal{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow-lg);width:420px;padding:28px}
+.modal h3{font-size:var(--fs-xl);margin-bottom:8px}
+.modal p{color:var(--text-sub);font-size:var(--fs-sm);margin-bottom:24px}
+.modal .act{display:flex;gap:8px;justify-content:flex-end}
+
+/* 진행 */
+.progress{height:8px;background:var(--primary-soft);border-radius:var(--r-pill);overflow:hidden}
+.progress i{display:block;height:100%;width:64%;background:var(--primary);border-radius:inherit}
+.steps{display:flex;align-items:center}
+.step{display:flex;align-items:center;gap:8px;font-size:var(--fs-sm);font-weight:var(--fw-med);color:var(--text-mute)}
+.step i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;border:2px solid var(--line-strong)}
+.step.done i{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.step.now{color:var(--text)} .step.now i{border-color:var(--primary);color:var(--primary)}
+.steps .bar{flex:1;height:2px;background:var(--line);margin:0 12px}
+.steps .bar.done{background:var(--primary)}
+
+/* 아코디언 */
+details{background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-md);padding:0 20px;margin-bottom:8px}
+summary{padding:16px 0;font-weight:var(--fw-med);cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--primary);font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:16px;color:var(--text-sub);font-size:var(--fs-sm)}
+
+/* 페이지네이션 */
+.pager{display:flex;gap:6px;justify-content:center;margin-top:20px}
+.pager a{min-width:36px;height:36px;display:grid;place-items:center;border-radius:var(--r-sm);font-size:var(--fs-sm);color:var(--text-sub)}
+.pager a:hover{background:var(--primary-soft)}
+.pager a.on{background:var(--primary);color:var(--on-primary);font-weight:var(--fw-bold)}
+
+/* 요금제 */
+.price-card{background:var(--surface);border:var(--border-w) solid var(--line);border-radius:var(--r-lg);padding:28px;display:flex;flex-direction:column;gap:12px}
+.price-card.best{border:2px solid var(--primary);box-shadow:var(--shadow)}
+.price-card .amt{font-size:36px;font-weight:var(--fw-head);font-family:var(--font-head)}
+.price-card .amt small{font-size:var(--fs-sm);color:var(--text-sub);font-weight:var(--fw-reg)}
+.price-card ul{padding-left:18px;color:var(--text-sub);font-size:var(--fs-sm);flex:1}
+
+/* 아바타 그룹, 빈 상태, CTA */
+.avs{display:flex} .avs .avatar{border:2px solid var(--surface);margin-left:-10px} .avs .avatar:first-child{margin-left:0}
+.empty{text-align:center;padding:48px;background:var(--surface);border:var(--border-w) dashed var(--line-strong);border-radius:var(--r-lg);color:var(--text-sub)}
+.empty .big{font-size:40px;margin-bottom:8px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px 40px;border-radius:var(--r-hero);background:var(--surface-inv);color:#fff}
+.cta h3{font-size:var(--fs-xl)}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+
+/* 푸터 */
+footer{margin-top:72px;padding:48px 0;background:var(--surface);border-top:var(--border-w) solid var(--line);color:var(--text-sub);font-size:var(--fs-sm)}
+footer .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+footer b{display:block;color:var(--text);margin-bottom:8px}
+footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid var(--line);color:var(--text-mute);font-size:var(--fs-xs)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#"></a>
+  <nav><a class="on" href="#">홈</a><a href="#">탐색</a><a href="#">추천</a><a href="#">이벤트</a><a href="#">고객센터</a></nav>
+  <input class="mini-search" placeholder="빠른 검색">
+  <button class="icon-btn">🔔<span class="dot"></span></button>
+  <button class="btn btn-t btn-sm">로그인</button>
+  <button class="btn btn-p btn-sm">시작하기</button>
+  <div class="avatar">KD</div>
+</div></header>
+
+<main class="wrap">
+  <div class="crumb">홈 › 탐색 › <b>전체 보기</b></div>
+
+  <div class="hero"><span class="deco"></span>
+    <h1>원하는 것을 가장 빠르게 찾으세요</h1>
+    <p>검색, 추천, 저장까지 한 화면에서</p>
+    <div class="search"><select><option>카테고리</option></select><span class="sep"></span><select><option>지역</option></select><span class="sep"></span><input placeholder="검색어를 입력하세요"><button class="btn btn-p">검색</button></div>
+    <div class="chips"><span class="chip">인기 키워드</span><span class="chip">신규</span><span class="chip">이번 주 추천</span><span class="chip">마감 임박</span></div>
+  </div>
+
+  <section>
+    <h2 class="sec">바로가기 <small>서비스 카드</small></h2>
+    <div class="grid">
+      <a class="card" href="#"><div class="ico">★</div><b>서비스 A</b><span>짧은 설명 한 줄</span></a>
+      <a class="card" href="#"><div class="ico">◆</div><b>서비스 B</b><span>짧은 설명 한 줄</span></a>
+      <a class="card" href="#"><div class="ico">●</div><b>서비스 C</b><span>짧은 설명 한 줄</span></a>
+      <a class="card" href="#"><div class="ico">▲</div><b>서비스 D</b><span>짧은 설명 한 줄</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">지표 <small>통계 카드</small></h2>
+    <div class="grid">
+      <div class="stat"><div class="k">방문자</div><div class="v">12,480</div><span class="up">▲ 8.2%</span></div>
+      <div class="stat"><div class="k">전환율</div><div class="v">3.4%</div><span class="down">▼ 0.6%</span></div>
+      <div class="stat"><div class="k">신규 가입</div><div class="v">864</div><span class="up">▲ 12%</span></div>
+      <div class="stat"><div class="k">평점</div><div class="v">4.8</div><span class="up">▲ 0.1</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">탭 <small>밑줄 · 세그먼트 · 알약</small></h2>
+    <div class="tabs"><a class="on" href="#">전체</a><a href="#">추천</a><a href="#">인기</a><a href="#">최신</a></div>
+    <div class="row-wrap" style="margin-top:16px;justify-content:space-between">
+      <div class="pilltabs"><a class="on" href="#">카테고리 1</a><a href="#">카테고리 2</a><a href="#">카테고리 3</a></div>
+      <div class="seg"><a class="on" href="#">목록</a><a href="#">카드</a><a href="#">지도</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">상품 · 콘텐츠 <small>이미지 카드 + 배지</small></h2>
+    <div class="grid">
+      <div class="item"><div class="img"></div><div class="body"><span class="badge b-p">NEW</span> <span class="badge b-no">HOT</span><div class="t">이미지 카드 제목이 두 줄까지 들어갑니다</div><div class="m">브랜드명 · 서울</div><div class="price"><em>20%</em>39,000원<s>49,000원</s></div></div></div>
+      <div class="item"><div class="img"></div><div class="body"><span class="badge b-s">추천</span><div class="t">이미지 카드 제목</div><div class="m">브랜드명 · 부산</div><div class="price">12,900원</div></div></div>
+      <div class="item"><div class="img"></div><div class="body"><span class="badge b-ok">진행중</span><div class="t">이미지 카드 제목</div><div class="m">브랜드명 · 온라인</div><div class="price">무료</div></div></div>
+      <div class="item"><div class="img"></div><div class="body"><span class="badge b-warn">마감임박</span> <span class="badge b-line">D-2</span><div class="t">이미지 카드 제목</div><div class="m">브랜드명 · 대구</div><div class="price">8,000원</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">목록 <small>리스트 행 + 페이지네이션</small></h2>
+    <div class="list">
+      <div class="lrow"><div class="t"><a href="#">리스트 항목 제목 1</a><div>보조 정보 · 위치 · 경력 · 날짜</div></div><span class="badge b-s">정규직</span><button class="btn btn-o btn-sm">저장</button></div>
+      <div class="lrow"><div class="t"><a href="#">리스트 항목 제목 2</a><div>보조 정보 · 위치 · 경력 · 날짜</div></div><span class="badge b-line">계약직</span><button class="btn btn-o btn-sm">저장</button></div>
+      <div class="lrow"><div class="t"><a href="#">리스트 항목 제목 3</a><div>보조 정보 · 위치 · 경력 · 날짜</div></div><span class="badge b-ok">상시</span><button class="btn btn-o btn-sm">저장</button></div>
+    </div>
+    <div class="pager"><a href="#">‹</a><a class="on" href="#">1</a><a href="#">2</a><a href="#">3</a><a href="#">4</a><a href="#">5</a><a href="#">›</a></div>
+  </section>
+
+  <section>
+    <h2 class="sec">버튼 <small>종류 · 크기 · 상태</small></h2>
+    <div class="row-wrap">
+      <button class="btn btn-p">주요 액션</button><button class="btn btn-s">보조</button><button class="btn btn-o">아웃라인</button><button class="btn btn-t">텍스트</button><button class="btn btn-d">삭제</button><button class="btn btn-p" disabled>비활성</button>
+    </div>
+    <div class="row-wrap" style="margin-top:12px">
+      <button class="btn btn-p btn-sm">Small</button><button class="btn btn-p">Medium</button><button class="btn btn-p btn-lg">Large</button><button class="btn btn-p btn-pill">알약형</button><button class="btn btn-o btn-pill">＋ 아이콘 버튼</button>
+      <span class="tip"><button class="btn btn-o">툴팁</button><span>도움말 말풍선</span></span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">폼 <small>입력 · 선택 · 토글</small></h2>
+    <div class="form">
+      <div class="field"><label>이름</label><input class="inp" value="홍길동"><div class="help">실명을 입력하세요</div></div>
+      <div class="field err"><label>이메일</label><input class="inp" value="abc@"><div class="help">이메일 형식이 올바르지 않습니다</div></div>
+      <div class="field"><label>분야</label><select class="inp"><option>선택하세요</option></select></div>
+      <div class="field"><label>예산 범위</label><input type="range" value="60"></div>
+      <div class="field full"><label>메모</label><textarea class="inp" placeholder="자유롭게 입력하세요"></textarea></div>
+      <div class="field full checks">
+        <label><input type="checkbox" checked>이용약관 동의</label>
+        <label><input type="checkbox">마케팅 수신</label>
+        <label><input type="radio" name="r" checked>개인</label>
+        <label><input type="radio" name="r">기업</label>
+        <span class="toggle on"></span> 알림 받기
+      </div>
+      <div class="full row-wrap" style="justify-content:flex-end"><button class="btn btn-o">취소</button><button class="btn btn-p">제출하기</button></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">피드백 <small>알림 · 토스트 · 진행</small></h2>
+    <div style="display:grid;gap:8px">
+      <div class="alert a-info">ℹ️ 정보: 새로운 기능이 추가되었습니다.</div>
+      <div class="alert a-ok">✅ 성공: 저장이 완료되었습니다.</div>
+      <div class="alert a-warn">⚠️ 주의: 입력값을 다시 확인하세요.</div>
+      <div class="alert a-no">⛔ 오류: 요청을 처리하지 못했습니다.</div>
+    </div>
+    <div class="cols2" style="margin-top:20px;align-items:center">
+      <div><div class="steps"><div class="step done"><i>✓</i>정보 입력</div><div class="bar done"></div><div class="step now"><i>2</i>확인</div><div class="bar"></div><div class="step"><i>3</i>완료</div></div>
+        <div style="margin-top:20px"><div class="row-wrap" style="justify-content:space-between;font-size:14px;margin-bottom:6px"><span>업로드 중</span><b>64%</b></div><div class="progress"><i></i></div></div></div>
+      <div style="text-align:right"><div class="toast">저장되었습니다 <a href="#">실행 취소</a></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">데이터 <small>테이블</small></h2>
+    <table>
+      <tr><th>항목</th><th>담당</th><th>상태</th><th style="text-align:right">금액</th></tr>
+      <tr><td>프로젝트 A</td><td><div class="avs"><div class="avatar">AB</div><div class="avatar">CD</div><div class="avatar">+3</div></div></td><td><span class="badge b-ok">완료</span></td><td class="num">1,200,000</td></tr>
+      <tr><td>프로젝트 B</td><td>김디자</td><td><span class="badge b-warn">검토중</span></td><td class="num">830,000</td></tr>
+      <tr><td>프로젝트 C</td><td>이개발</td><td><span class="badge b-no">반려</span></td><td class="num">450,000</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2 class="sec">요금제 <small>가격 카드</small></h2>
+    <div class="grid" style="--cols:3">
+      <div class="price-card"><b>Basic</b><div class="amt">₩0 <small>/월</small></div><ul><li>기본 기능</li><li>저장 10개</li></ul><button class="btn btn-o">시작하기</button></div>
+      <div class="price-card best"><span class="badge b-p" style="align-self:flex-start">인기</span><b>Pro</b><div class="amt">₩9,900 <small>/월</small></div><ul><li>모든 기능</li><li>무제한 저장</li><li>우선 지원</li></ul><button class="btn btn-p">업그레이드</button></div>
+      <div class="price-card"><b>Team</b><div class="amt">₩29,000 <small>/월</small></div><ul><li>팀 관리</li><li>권한 설정</li></ul><button class="btn btn-o">문의하기</button></div>
+    </div>
+  </section>
+
+  <section class="cols2">
+    <div>
+      <h2 class="sec">FAQ <small>아코디언</small></h2>
+      <details open><summary>자주 묻는 질문 1</summary><p>펼쳐진 답변 영역입니다. 본문 보조색이 적용됩니다.</p></details>
+      <details><summary>자주 묻는 질문 2</summary><p>답변</p></details>
+      <details><summary>자주 묻는 질문 3</summary><p>답변</p></details>
+    </div>
+    <div>
+      <h2 class="sec">모달 <small>대화상자</small></h2>
+      <div class="modal-bg"><div class="modal"><h3>삭제할까요?</h3><p>삭제한 항목은 30일 동안 휴지통에 보관됩니다.</p><div class="act"><button class="btn btn-o">취소</button><button class="btn btn-d">삭제</button></div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">빈 상태</h2>
+    <div class="empty"><div class="big">🗂️</div><b>아직 저장한 항목이 없어요</b><p style="margin:4px 0 16px">관심 있는 항목을 저장해 보세요</p><button class="btn btn-s">둘러보기</button></div>
+  </section>
+
+  <section>
+    <div class="cta"><div><h3>지금 바로 시작해 보세요</h3><p style="opacity:.7">가입은 1분이면 충분합니다</p></div><button class="btn btn-p btn-lg">무료로 시작하기</button></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><div class="logo" style="margin-bottom:8px"></div>고객센터 0000-0000<br>평일 09:00 - 18:00</div>
+    <div><b>서비스</b>소개<br>요금제<br>공지사항</div>
+    <div><b>고객지원</b>자주 묻는 질문<br>1:1 문의</div>
+    <div><b>정책</b>이용약관<br>개인정보처리방침</div>
+  </div>
+  <div class="copy">© Brand. All rights reserved.</div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* 1111 Job Bank, DESIGN.md 토큰 매핑 (괄호 = 원문 토큰/절) */
+:root{
+  /* 색 (colors) */
+  --bg:#f7f7f7;               /* body-background */
+  --surface:#ffffff;          /* surface */
+  --surface-2:#f8f9fa;        /* service-surface */
+  --surface-inv:#212529;      /* control-heading */
+  --text:#212529;             /* control-heading */
+  --text-sub:#495057;         /* foreground */
+  --text-mute:#adb5bd;        /* color-gray-300 (선언만) */
+  --line:#e9ecef;             /* control-line */
+  --line-strong:#ced4da;      /* divider */
+  --primary:#2066ec;          /* main */
+  --primary-hover:#1e5fdb;    /* search-hover */
+  --primary-press:#1b57ca;    /* search-pressed */
+  --primary-soft:#e9ecef;     /* occupation hover fill */
+  --on-primary:#ffffff;
+  --link:#0f47b8;             /* job-title */
+  --accent:#cf2323;           /* active-job-tab, 로고 레드 */
+  --danger:#cd2742;           /* preference-action */
+  --info:#1a66ff;             /* active-section */
+  --success:#26a67b;          /* color-green-500 (선언만) */
+  /* 글꼴 (Typography) */
+  --font:"Noto Sans TC","Noto Sans KR",system-ui,sans-serif;
+  --fs-sm:14px; --fs-md:16px; --fs-lg:18px; --fs-xl:20px;
+  --fw-med:500; --fw-bold:700; --fw-head:700; --ls-head:0;
+  /* 모양 (rounded, Elevation) */
+  --r-sm:8px;                 /* search */
+  --r-md:10px;                /* filter */
+  --r-lg:16px;                /* service-card */
+  --r-hero:40px;              /* hero-and-tabs */
+  --shadow:0 0 1px rgba(33,37,41,.2),0 2px 16px rgba(33,37,41,.08);
+  --shadow-sm:0 1px 2px rgba(0,0,0,.05);
+  --focus-ring:0 0 0 3px rgba(32,102,236,.12);
+  /* 레이아웃 (Layout) */
+  --container:1320px;         /* 1440 뷰포트에서 히어로 1320px */
+  --gutter:0px;
+  --header-h:64px;            /* 헤더 64px */
+  --cols:4;                   /* 4열 공고 그리드 */
+  --btn-h:40px; --input-h:40px; --btn-px:16px;
+  /* 모션 (Motion) */
+  --dur:.3s; --ease:cubic-bezier(.4,0,.2,1);
+  --brand:"1111";
+}
