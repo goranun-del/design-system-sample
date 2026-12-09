@@ -39,5 +39,6 @@
   --btn-h:40px; --input-h:40px; --btn-px:16px;
   /* 모션 (Motion) */
   --dur:.3s; --ease:cubic-bezier(.4,0,.2,1);
+  --logo:#cf2323;            /* 로고 레드 */
   --brand:"1111";
 }
