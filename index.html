@@ -405,5 +405,19 @@ footer .copy{margin-top:32px;padding-top:16px;border-top:var(--border-w) solid v
   </div>
   <div class="copy">© Brand. All rights reserved.</div>
 </div></footer>
+<script>
+/* 글자/배경 대비가 3:1 미만이면 글자색을 검정 또는 흰색 중 더 잘 보이는 쪽으로 바꾼다 */
+(function(){
+  const rgb=s=>(s.match(/[\d.]+/g)||[]).map(Number);
+  const lum=c=>{const v=c.slice(0,3).map(x=>{x/=255;return x<=.03928?x/12.92:Math.pow((x+.055)/1.055,2.4)});return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+  const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+  const fix=(sel,v)=>{const el=document.querySelector(sel);if(!el)return;const cs=getComputedStyle(el),bg=rgb(cs.backgroundColor);
+    if(bg.length<3||bg[3]===0||ratio(rgb(cs.color),bg)>=3)return;
+    const c=ratio([17,17,17],bg)>ratio([255,255,255],bg)?'#111111':'#ffffff';
+    if(v)document.documentElement.style.setProperty(v,c);else document.querySelectorAll(sel).forEach(e=>e.style.color=c)};
+  fix('.hero','--on-hero');fix('.btn-p','--on-primary');fix('.cta');fix('.toast');fix('.tip span');
+  document.getAnimations().forEach(a=>a.finish());
+})();
+</script>
 </body>
 </html>
